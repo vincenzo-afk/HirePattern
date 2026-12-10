@@ -1,9 +1,3 @@
-Here is the complete, nothing-missed, startup-grade blueprint for **HirePattern**. 
-
-This is structured exactly like a high-quality GitHub README that will impress the judges, followed by the exact technical architecture and execution plan you need to win.
-
----
-
 # HirePattern 🎯
 **Stop prepping blindly. Reverse-engineer your next placement.**
 
@@ -78,9 +72,6 @@ A basic ChatGPT wrapper can't do this. The moat is the **Data Pipeline**. You ar
 
 ---
 
-## 📂 GitHub README Outline (For Submission)
-
-```markdown
 # HirePattern 🎯
 **Reverse-engineer your next placement.**
 
@@ -112,7 +103,3 @@ HirePattern uses AI to analyze thousands of real interview experiences. Upload y
 [Link to Vercel]
 **Demo Account:** `judge@hirepattern.com` / `password123`
 *(The demo account is pre-loaded with a resume and a generated plan for instant testing).*
-```
-
-### Why you will win with this:
-You are not just building an app; you are building a **data product**. The judges will ask, "How does this work?" and you will say, *"I built a pipeline to scrape and structure real interview data, and I use AI to map user resumes against that structured data."* That is a startup answer. That is a winner.
