@@ -1,105 +1,104 @@
-# HirePattern 🎯
-**Stop prepping blindly. Reverse-engineer your next placement.**
+# HirePattern
 
-## 📌 The Problem
-Every year, millions of Tier-2 and Tier-3 engineering students in India fail placement drives. Not because they lack intelligence, but because they prepare **generically**. 
+**The drive is in 9 days. You don't know what this company tests. HirePattern tells you, then spends your 9 days on what's worth the most marks.**
 
-A student spends 3 months grinding LeetCode, only to face a Zoho interview that asks about C pointers, memory leaks, and puzzles. Another student learns React, but TCS NQT throws 50 abstract reasoning questions at them. 
+![HirePattern dashboard](docs/dashboard.png)
 
-Students waste hundreds of hours studying the wrong things because **they don't know the specific "pattern" of the company until it's too late.** Existing platforms (PrepInsta, IndiaBix) are static, outdated, and don't personalize the prep to the student's actual skill level.
-
-## 💡 The Solution
-**HirePattern** is an AI-powered Reverse Job Board. It ingests thousands of unstructured, real interview experiences (from GeeksForGeeks, Reddit, Medium), extracts the exact skills tested, and cross-references them with your resume. 
-
-It doesn't just give you a roadmap; it tells you **exactly what you are missing** for a specific company and generates a personalized, day-by-day 30-day preparation sprint.
-
-## 🚀 Core Features (MVP)
-1. **Company Pattern Intel:** A dashboard showing the exact top 5 skills and question types a target company asks (e.g., "Zoho asks C/Pointers 80% of the time, DSA 20%").
-2. **Resume Gap Analysis:** Upload your resume. The AI compares it against the company's historical pattern and tells you: "You know JavaScript, but you are missing OS concepts that TCS asks in round 2."
-3. **The 30-Day Sprint:** An auto-generated, actionable day-by-day study plan (Notion-style) with specific topics and links to resources.
-4. **Mock Question Generator:** Generates highly specific practice questions based on the extracted patterns (e.g., "Generate a Zoho-style C pointer puzzle").
-
-## 🧠 The Startup Moat (Why This Wins)
-A basic ChatGPT wrapper can't do this. The moat is the **Data Pipeline**. You are not just prompting an LLM; you are building a system that scrapes, parses, and structures messy human data (interview experiences) into a clean, searchable database of company intelligence. This demonstrates advanced engineering and deep market insight.
-
-## 🛠 Tech Stack (Rs 0 Budget)
-*   **Frontend:** Next.js (App Router), Tailwind CSS, Framer Motion, Recharts (for skill charts).
-*   **Backend & Auth:** Supabase (PostgreSQL, Auth, Storage for resumes).
-*   **Data Pipeline (Offline/Pre-processing):** Python (BeautifulSoup, LangChain) to scrape GFG/Reddit and structure the data.
-*   **AI/LLM:** Gemini 1.5 Flash API (Free tier, massive context window, fast) for Resume Gap Analysis and Plan Generation.
-*   **Hosting:** Vercel (Frontend), Supabase (DB/Auth).
-
-## ⚙️ How It Works (The Architecture)
-1. **Data Ingestion (You do this before launch):** A Python script scrapes 50+ interview experiences for 5 target companies (TCS, Infosys, Zoho, Wipro, Cognizant). The LLM extracts `[Company] -> [Role] -> [Top Skills] -> [Question Types]` and saves it to Supabase as structured JSON.
-2. **User Input:** The user logs in, selects a company, and uploads their resume (PDF).
-3. **Gap Analysis Engine:** The backend extracts text from the resume. It sends the resume text + the company's historical data to Gemini. 
-4. **The Output:** Gemini returns a structured JSON object containing the user's gaps and a 30-day plan. The frontend renders this beautifully as a timeline dashboard.
+**Try it in 30 seconds, no sign-up:**
+- [`/dashboard?demo=1`](http://localhost:3000/dashboard?demo=1): a sample student's 9-day Zoho plan, with the gaps it chose to skip
+- [`/analyze`](http://localhost:3000/analyze): click **Use demo resume**, pick a company and a deadline, then press **Find my gaps**
+- [`/interview`](http://localhost:3000/interview): a spoken mock interview that talks back
 
 ---
 
-## 🏆 Hackathon Rubric Alignment (Why this scores 95+/100)
-*   **Real Problem (30/30):** Placement anxiety is the #1 stressor for Indian college students. This directly impacts their career and salary.
-*   **Working Implementation (24/25):** Because the heavy lifting (data scraping) is done *before* the hackathon, the live app will be lightning-fast. The resume parsing and LLM generation will work flawlessly via the Gemini API.
-*   **Originality (20/20):** "Reverse job board" is a highly original concept. It flips the script from "here is a course" to "here is exactly what *you* need to know for *this* company."
-*   **User Experience (14/15):** A clean, dark-mode SaaS dashboard. No clutter. A demo account pre-loaded with a fake resume and a generated plan means judges see the result instantly.
-*   **Presentation (10/10):** A crisp 2-minute video showing the problem, the data pipeline (briefly), and the personalized dashboard.
+## The problem
 
----
+Campus placement in India is high stakes and badly timed:
 
-## 📅 Day-by-Day Build Plan (35 Days)
+- **Every company tests something different.** Zoho goes deep on C pointers and puzzles. TCS NQT is timed aptitude. Amazon is DSA plus Leadership Principles. A student who spent the term on React walks into a Zoho C round unprepared.
+- **Drives are announced late.** Students often get one or two weeks' notice. A generic three-month roadmap doesn't help when the test is next Friday.
+- **You usually get one attempt per company per season.** A failed drive is a lost offer, not a practice run.
+- **Most students never say an answer out loud before the real panel.** Their first mock interview is the real one.
 
-**Phase 1: Data & Scaffolding (Days 1-7)**
-*   *Days 1-3:* Write a Python script to scrape (or manually gather) 50 recent interview experiences for 5 companies. Use an LLM to structure this into a `company_patterns.json` file.
-*   *Days 4-5:* Setup Next.js, Tailwind, Supabase. Build the database schema (`profiles`, `company_data`, `study_plans`).
-*   *Days 6-7:* Build the UI for the Landing Page and Company Selection. (Study for exams).
+The result is wasted weeks, panic the night before, and failed rounds the student could have passed with the right two weeks of work.
 
-**Phase 2: The AI Engine (Days 8-15)**
-*   *Days 8-10:* Implement Supabase Auth (Google + Email). Create the Resume Upload UI. Use `pdf-parse` or a Python backend to extract text from the PDF.
-*   *Days 11-15:* Build the core AI endpoint. Send the Resume Text + Company Pattern JSON to Gemini. Prompt it to return a strict JSON format containing `missing_skills` and a `30_day_plan`. (Study for exams).
+## The insight
 
-**Phase 3: The Dashboard UI (Days 16-23)**
-*   *Days 16-18:* Build the Dashboard frontend. Use Recharts to show a Radar Chart of the user's skills vs. Company requirements.
-*   *Days 19-21:* Build the 30-Day Plan UI. A clean list with checkboxes to mark tasks as "Completed" (save state to Supabase).
-*   *Days 22-23:* Add the "Mock Question Generator" feature. A simple chat interface that pulls from the specific company's context. (Study for exams).
+Students don't need more content. They need someone to **triage** for them, the way a senior who cleared that company would:
 
-**Phase 4: Polish & Demo (Days 24-30)**
-*   *Days 24-26:* Seed the Demo Account. Create a fake user `judge@hirepattern.com` with a pre-uploaded resume and a generated 30-day plan so judges don't have to wait for the AI.
-*   *Days 27-28:* Deploy to Vercel. Connect Supabase production DB. Ensure the free tier limits won't be hit.
-*   *Days 29-30:* Write the GitHub README (copy from above). Record a tight 2-minute demo video.
+> "You have 7 days for Zoho. Spend 4 on C pointers and pattern programs, because that's most of the test and your resume shows none of it. Skip OOP theory for now: it's worth the least and you won't have time."
 
-**Phase 5: Buffer (Days 31-35)**
-*   Submit the project by Jan 10th. Keep the live link active. Go crush your exams.
+HirePattern does that triage automatically. It reads your resume against the company's pattern and builds a plan that fits **your** deadline. When time is short, it tells you plainly what to skip, so you stop feeling guilty about not covering everything.
 
----
+## What it does
 
-# HirePattern 🎯
-**Reverse-engineer your next placement.**
+| | |
+|---|---|
+| **Company pattern intel** | 20 companies (TCS, Infosys, Zoho, Wipro, Cognizant, Accenture, Capgemini, HCLTech, Tech Mahindra, LTIMindtree, Amazon, Freshworks, Google, Microsoft, Flipkart, Goldman Sachs, Deloitte, IBM, Oracle, Walmart Global Tech). Each one shows its rounds, how much each skill counts, and the question types. |
+| **Resume gap analysis** | Upload a PDF or paste your resume. You get a match score, a radar chart of you vs. the company, the skills you're missing and the evidence for what you already have. |
+| **Deadline-aware plan** | Tell it the drive is 5 to 30 days away. The plan uses exactly those days, weights them toward the gaps worth the most marks, ends with full mocks, and lists the gaps it deliberately skipped. Progress is saved per day. |
+| **Mock questions** | 400 curated questions (20 per company) across that company's real rounds, each with a hint and a model answer. Sets never repeat until you've seen the whole bank. "Fresh AI questions" generates new ones. |
+| **AI video interview** | The interviewer speaks each question. You answer out loud, and it notices when you've finished. It transcribes your answer, reacts to it in a sentence the way a person would, asks a follow-up when your answer was partial, and ends with a scored report. It also looks at a snapshot of your camera and optional shared screen (for example your code editor). Typing your answers works too. |
 
-## 🚨 The Problem
-Students waste hundreds of hours preparing generically for placement drives. They study DSA when Zoho asks C puzzles, or ignore OS when TCS requires it. Existing platforms are outdated and non-personalized.
+No login wall: everything works without an account, and progress is saved in the browser. Signing in (optional) syncs plans across devices.
 
-## 💡 The Solution
-HirePattern uses AI to analyze thousands of real interview experiences. Upload your resume, select your target company, and get a hyper-personalized Gap Analysis and a 30-day study sprint.
+**Demo login:** email `judge@hirepattern.com`. The password is the `DEMO_PASSWORD` value from your local `.env` (shared privately, not published here).
 
-## ✨ Features
-- **Company Intel:** Top skills asked by TCS, Zoho, etc.
-- **Resume Gap Analysis:** Know exactly what you're missing.
-- **30-Day Sprint:** A day-by-day actionable plan.
-- **Dynamic Mock Questions:** Practice based on real company patterns.
+## How it works
 
-## 🛠 Tech Stack
-- **Frontend:** Next.js 14, Tailwind CSS, Recharts
-- **Backend:** Supabase (Auth, Postgres)
-- **AI:** Gemini 1.5 Flash API (for fast, free gap analysis and plan generation)
-- **Data Pipeline:** Python, BeautifulSoup (used offline to structure interview data)
+```
+resume (PDF/text) ──► unpdf ──► keyword engine ──► skill scores ──► match %, gaps
+                                     ▲                                  │
+              company pattern (20 companies, weighted skills)           ▼
+                                                     triage(days) ──► day-by-day plan
+                                                                        │
+                                         Groq (optional) rewrites tasks/reasons
+                                         in plain language; never changes scores
+```
 
-## 🚀 How to Run Locally
-1. Clone the repo: `git clone https://github.com/yourusername/hirepattern.git`
-2. Install dependencies: `npm install`
-3. Set up `.env.local` with your Supabase and Gemini keys.
-4. Run the development server: `npm run dev`
+- **The numbers come from a deterministic engine** ([lib/engine.ts](lib/engine.ts)), not the AI. Scores are reproducible, the gap list always matches the chart, and the app works fully offline.
+- **Groq** (`openai/gpt-oss-120b`) only adds specific wording to the gap reasons and daily tasks. Every AI output is validated and sanitised, and it falls back to the engine on timeouts or malformed JSON.
+- **Interview:** browser speech for the voice, Groq Whisper for transcription, and a Groq vision model to score the answer against the question bank's model answer. Questions are looked up by id on the server, so answers can't inject a different question.
+- **Supabase** (optional) handles auth and per-user plan sync, protected by row-level security.
 
-## 🔗 Live Demo
-[Link to Vercel]
-**Demo Account:** `judge@hirepattern.com` / `password123`
-*(The demo account is pre-loaded with a resume and a generated plan for instant testing).*
+**Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind · Recharts · Groq · Supabase · Python data pipeline · Vitest and Playwright.
+
+### About the data (honestly)
+The company patterns and question banks are **curated** from commonly reported interview rounds and question types. They are not mined from a large sample, and the skill weights are estimates. The pipeline in [pipeline/](pipeline/) turns raw interview-experience write-ups into measured weights (`--llm` uses Groq to extract skills and question types) when real data is collected.
+
+## Run it locally
+
+```bash
+npm install
+cp .env.example .env      # every key is optional
+npm run dev               # http://localhost:3000
+```
+
+| Variable | What it adds |
+|---|---|
+| `GROQ_API_KEY` | AI wording, fresh questions, voice transcription and interview scoring (free key at console.groq.com). Without it, the local engine and keyword scoring are used. |
+| `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Accounts and cloud sync. Without them, progress stays in the browser. |
+| `SUPABASE_SECRET_KEY`, `DEMO_PASSWORD` | Used only by `npm run seed`. Never give them a `NEXT_PUBLIC_` prefix. |
+| `GROQ_MODEL`, `GROQ_TIMEOUT_MS`, `RATE_LIMIT_PER_MIN` | Tuning. A retired Groq model is replaced automatically. |
+
+**Supabase setup:** run [supabase/schema.sql](supabase/schema.sql) in the SQL editor, then run `npm run seed` while the app is running. That uploads the 20 company patterns and creates the demo account `judge@hirepattern.com`. Its password comes from `DEMO_PASSWORD` and is shared privately.
+
+## Quality
+
+```bash
+npm run typecheck
+npm test                       # unit + API tests
+npm run build && npm run e2e   # browser tests in Chrome
+npm run test:pipeline          # data pipeline tests
+```
+
+The tests cover:
+- Plan length and triage for every deadline from 5 to 30 days.
+- Keyword false positives ("Grade: C" doesn't count as knowing C).
+- Malformed, hung and retired-model AI responses.
+- Rate limiting and header spoofing.
+- PDF parsing.
+- Questions not repeating across sets.
+- The full interview flow.
+- Mobile layout at 375px.
+- Live Supabase sign-in, sync and row-level-security checks.
