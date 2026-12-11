@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: dark; }
+  body { @apply bg-ink font-sans text-paper antialiased; }
+  /* The "pattern" motif: a faint dot grid with a soft top light. It sits on its own fixed,
+     composited layer, so scrolling never repaints it (background-attachment: fixed did, every frame). */
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background-image:
+      radial-gradient(ellipse 70% 45% at 50% -12%, rgba(94, 106, 210, 0.12), transparent 70%),
+      radial-gradient(rgba(247, 248, 248, 0.035) 1px, transparent 1px);
+    background-size: 100% 100%, 22px 22px;
+    transform: translateZ(0);
+  }
+  h1, h2, h3 { text-wrap: balance; }
+  ::selection { @apply bg-signal text-signal-ink; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-signal; }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-ink-2 p-5 sm:p-6;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03), 0 1px 1px rgba(0, 0, 0, 0.5);
+  }
+  .label { @apply font-mono text-[11px] uppercase tracking-label text-paper-faint; }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-signal px-4 py-2.5 text-sm font-medium text-signal-ink
+      transition duration-150 hover:bg-signal-hover active:scale-[.98] disabled:cursor-not-allowed disabled:bg-ink-3 disabled:text-paper-faint disabled:active:scale-100;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 14px -6px rgba(94, 106, 210, 0.6);
+  }
+  .btn:disabled { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+  .btn, .btn-ghost, .chip { outline: none; }
+  .btn:focus-visible, .btn-ghost:focus-visible, button.chip:focus-visible, a:focus-visible { outline: 2px solid #7170FF; outline-offset: 2px; }
+  .code { @apply overflow-x-auto rounded-lg border border-line bg-ink px-4 py-3 font-mono text-[13px] leading-relaxed text-paper; }
+  .btn:not(:disabled):hover { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 20px -6px rgba(113, 112, 255, 0.7); }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line-strong bg-ink-3 px-4 py-2.5 text-sm font-medium text-paper
+      transition duration-150 hover:bg-ink-4 hover:border-white/[0.12] active:scale-[.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .input {
+    @apply w-full rounded-lg border border-line-strong bg-ink px-3.5 py-2.5 text-sm text-paper placeholder:text-paper-faint
+      outline-none transition hover:border-white/[0.12] focus:border-signal focus:ring-2 focus:ring-signal/30;
+  }
+  /* Native dropdown lists: Windows Chrome can paint them light, hiding light text. Force readable colours. */
+  select.input option { background-color: #0F1011; color: #F7F8F8; }
+  select.input optgroup { background-color: #0F1011; color: #8A8F98; font-weight: 600; }
+  .chip { @apply inline-flex items-center rounded-md border border-line-strong bg-ink-3 px-2.5 py-1 text-xs text-paper-dim; }
+  .stat { @apply text-4xl font-semibold tabular-nums tracking-tight sm:text-5xl; }
+
+  /* Cursor spotlight on card borders: the edge nearest the pointer lights up (set by <Spotlight />). */
+  .glow { position: relative; isolation: isolate; }
+  .glow::before {
+    content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; pointer-events: none;
+    background: radial-gradient(280px circle at var(--mx, 50%) var(--my, 50%), rgba(113, 112, 255, 0.45), transparent 65%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude;
+    opacity: 0; transition: opacity 0.35s ease;
+  }
+  .glow:hover::before { opacity: 1; }
+}
+
+/* ---------- Motion. Only when the user hasn't asked for reduced motion, and only once JS runs
+   (html.anim is set by an inline script), so content is never stuck invisible. ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .anim .reveal {
+    opacity: 0; transform: translateY(18px);
+    transition: opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--d, 0ms);
+  }
+  .anim .reveal.is-in { opacity: 1; transform: none; }
+
+  .anim .bar-grow { transform-origin: left; transform: scaleX(0); transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 120ms); }
+  .anim .is-in .bar-grow, .anim .bar-grow.is-in { transform: scaleX(1); }
+
+  .rise > span { display: inline-block; animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: calc(var(--i) * 75ms); }
+  .fade-in { animation: fade 0.9s ease both; animation-delay: var(--d, 0ms); }
+  .page-enter { animation: page 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .pop { animation: pop 0.35s cubic-bezier(0.3, 1.6, 0.5, 1); }
+  .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(0.45em); } }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } }
+@keyframes page { from { opacity: 0; transform: translateY(6px); } }
+@keyframes pop { 50% { transform: scale(1.35); } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+/* ---------- AI interviewer orb ---------- */
+.orb .orb-dot { fill: #2E2F33; transform-box: fill-box; transform-origin: center; transition: fill 0.3s ease; }
+.orb .orb-diag { fill: #7170FF; }
+.orb[data-state="listening"] .orb-dot { transform: scale(calc(1 + var(--level) * 0.9)); transition: transform 0.08s linear, fill 0.3s; }
+.orb[data-state="listening"] .orb-diag { fill: #5E6AD2; }
+@media (prefers-reduced-motion: no-preference) {
+  .orb[data-state="idle"] .orb-diag { animation: orb-breathe 3.2s ease-in-out infinite; animation-delay: var(--dd); }
+  .orb[data-state="speaking"] .orb-dot { animation: orb-ripple 1.1s ease-in-out infinite; animation-delay: var(--dd); }
+  .orb[data-state="thinking"] .orb-dot { animation: orb-sweep 1.4s linear infinite; animation-delay: calc(var(--dx) * 90ms + var(--dy) * 90ms); }
+}
+@keyframes orb-breathe { 50% { opacity: 0.45; } }
+@keyframes orb-ripple { 0%, 100% { transform: scale(0.85); fill: #2E2F33; } 40% { transform: scale(1.25); fill: #5E6AD2; } }
+@keyframes orb-sweep { 0%, 100% { fill: #2E2F33; } 15% { fill: #5E6AD2; } 35% { fill: #2E2F33; } }
+
+/* Wrong-password nudge on the sign-in form. */
+@media (prefers-reduced-motion: no-preference) {
+  .shake { animation: shake 0.4s cubic-bezier(.36,.07,.19,.97); }
+}
+@keyframes shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
