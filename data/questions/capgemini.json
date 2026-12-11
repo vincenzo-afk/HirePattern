@@ -1,0 +1,182 @@
+[
+  {
+    "id": "capgemini-01",
+    "question": "What is the output of this pseudocode?\nInteger p = 3, q = 5, r\nr = p\np = q\nq = r\nr = p * q - (p + q)\nprint r",
+    "topic": "Pseudocode tracing",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Easy",
+    "hint": "The first three lines swap p and q.",
+    "answer": "7. After the swap p = 5 and q = 3, so r = 15 - 8 = 7."
+  },
+  {
+    "id": "capgemini-02",
+    "question": "What is the output of this pseudocode?\nInteger n = 5, f = 1, i\nfor (i = n down to 1 step -2)\n    f = f * i\nend for\nprint f",
+    "topic": "Pseudocode tracing",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Easy",
+    "hint": "List the values i takes.",
+    "answer": "15. i takes 5, 3 and 1, so f = 5 x 3 x 1 = 15."
+  },
+  {
+    "id": "capgemini-03",
+    "question": "What is the output of this pseudocode?\nInteger count = 0\nfor (i = 1 to 4)\n    for (j = i to 4)\n        count = count + 1\n    end for\nend for\nprint count",
+    "topic": "Pseudocode & Output Prediction",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Medium",
+    "hint": "Count the inner iterations for each i.",
+    "answer": "10. The inner loop runs 4, 3, 2 and 1 times, totalling 10."
+  },
+  {
+    "id": "capgemini-04",
+    "question": "What is the output of this pseudocode? (<< is left shift, >> is right shift)\nInteger x = 5, y\nx = x << 2\ny = x >> 1\nprint x + y",
+    "topic": "Pseudocode & Output Prediction",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Medium",
+    "hint": "Shifting left by k multiplies by 2^k.",
+    "answer": "30. x = 5 x 4 = 20 and y = 20 / 2 = 10, so x + y = 30."
+  },
+  {
+    "id": "capgemini-05",
+    "question": "What is the output of this pseudocode?\nInteger fun(Integer n)\n    if (n <= 1)\n        return n\n    return fun(n - 1) + fun(n - 2)\nend function\nprint fun(6)",
+    "topic": "Pseudocode tracing",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Hard",
+    "hint": "Build the values from fun(0) upward.",
+    "answer": "8. This is the Fibonacci function: 0, 1, 1, 2, 3, 5, 8 for n = 0 to 6."
+  },
+  {
+    "id": "capgemini-06",
+    "question": "Spot the error: \"The committee have submitted its report.\"",
+    "topic": "Written Communication",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Easy",
+    "hint": "The verb must agree with how the pronoun treats the noun.",
+    "answer": "\"The committee has submitted its report.\" Since 'its' treats the committee as a single unit, the verb should be singular."
+  },
+  {
+    "id": "capgemini-07",
+    "question": "A boat travels 24 km downstream in 2 hours and 16 km upstream in 2 hours. Find the speed of the boat in still water and the speed of the stream.",
+    "topic": "Aptitude",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Medium",
+    "hint": "Downstream speed = boat + stream; upstream = boat - stream.",
+    "answer": "Boat 10 km/h, stream 2 km/h. Downstream speed is 12 and upstream speed is 8, so boat = (12 + 8)/2 and stream = (12 - 8)/2."
+  },
+  {
+    "id": "capgemini-08",
+    "question": "Find the compound interest on Rs 10,000 at 10% per annum for 2 years, compounded annually.",
+    "topic": "Aptitude",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Easy",
+    "hint": "Amount = P(1 + r/100)^n.",
+    "answer": "Rs 2,100. Amount = 10000 x 1.1 x 1.1 = 12100, so CI = 2100."
+  },
+  {
+    "id": "capgemini-09",
+    "question": "Write an essay of 200 to 250 words on: \"Is remote work the future of the workplace?\"",
+    "topic": "Essay writing",
+    "round": "Pseudocode + English + Aptitude",
+    "difficulty": "Hard",
+    "hint": "Take a clear position and support it with two arguments.",
+    "answer": "A strong essay states a clear stance, supports it with arguments (flexibility and talent access versus collaboration and isolation), acknowledges the counterpoint, and concludes with a view such as hybrid work. Grammar, paragraphing and the word limit matter."
+  },
+  {
+    "id": "capgemini-10",
+    "question": "Switch challenge: input symbols in order A B C D pass through a switch and come out as C A D B. Each digit of the switch code tells which input position goes to that output position. What is the 4-digit code?",
+    "topic": "Game-based puzzles (grid, switch, deductive)",
+    "round": "Game-based Aptitude",
+    "difficulty": "Medium",
+    "hint": "For each output position, find where that symbol was in the input.",
+    "answer": "3142. Output 1 is C (input 3), output 2 is A (input 1), output 3 is D (input 4) and output 4 is B (input 2)."
+  },
+  {
+    "id": "capgemini-11",
+    "question": "Deductive challenge: \"If it rains, the match is cancelled. The match was not cancelled.\" What can you conclude?",
+    "topic": "Logical Reasoning",
+    "round": "Game-based Aptitude",
+    "difficulty": "Medium",
+    "hint": "Consider the contrapositive of the first statement.",
+    "answer": "It did not rain. 'If rain then cancelled' is equivalent to 'if not cancelled then no rain' (modus tollens)."
+  },
+  {
+    "id": "capgemini-12",
+    "question": "Inductive challenge: find the next number in 2, 3, 5, 9, 17, ?",
+    "topic": "Logical Reasoning",
+    "round": "Game-based Aptitude",
+    "difficulty": "Easy",
+    "hint": "Look at the differences, or relate each term to the previous one.",
+    "answer": "33. Each term is double the previous minus 1 (differences 1, 2, 4, 8, 16)."
+  },
+  {
+    "id": "capgemini-13",
+    "question": "The Behavioral Competency Profiler asks you to rate statements about how you work. How should you approach it?",
+    "topic": "Behavioral",
+    "round": "Behavioral Competency Profiler",
+    "difficulty": "Easy",
+    "hint": "Consistency matters more than looking perfect.",
+    "answer": "Answer honestly and consistently, because similar statements appear several times and contradictions are flagged. Avoid extreme answers everywhere, read each statement carefully, and keep in mind traits relevant to the role such as teamwork, ownership and adaptability."
+  },
+  {
+    "id": "capgemini-14",
+    "question": "Move all zeros in an array to the end while keeping the order of the other elements. Example: [0, 1, 0, 3, 12] -> [1, 3, 12, 0, 0].",
+    "topic": "Easy array/string coding",
+    "round": "Coding (Senior Analyst)",
+    "difficulty": "Easy",
+    "hint": "Keep a write pointer for the next non-zero value.",
+    "answer": "Copy each non-zero element to arr[write] and increment write, then fill the remaining positions with zeros. O(N) time and O(1) extra space."
+  },
+  {
+    "id": "capgemini-15",
+    "question": "Check whether two strings are anagrams of each other (same characters with the same counts). Example: \"listen\" and \"silent\" -> true.",
+    "topic": "Easy array/string coding",
+    "round": "Coding (Senior Analyst)",
+    "difficulty": "Easy",
+    "hint": "Compare character counts.",
+    "answer": "If the lengths differ, return false; otherwise increment a 26-size count array for the first string and decrement for the second, then check all counts are zero. O(N) time, O(1) space."
+  },
+  {
+    "id": "capgemini-16",
+    "question": "Print the elements of an M x N matrix in spiral order. Example: [[1, 2, 3], [4, 5, 6], [7, 8, 9]] -> 1 2 3 6 9 8 7 4 5.",
+    "topic": "Basic Coding",
+    "round": "Coding (Senior Analyst)",
+    "difficulty": "Hard",
+    "hint": "Maintain four boundaries: top, bottom, left and right.",
+    "answer": "Loop while top <= bottom and left <= right: print the top row and increment top, the right column and decrement right, then the bottom row (if top <= bottom) and decrement bottom, then the left column (if left <= right) and increment left. O(M x N) time."
+  },
+  {
+    "id": "capgemini-17",
+    "question": "What is the difference between encapsulation and abstraction?",
+    "topic": "OOP",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "One is about hiding data, the other about hiding complexity.",
+    "answer": "Encapsulation hides an object's internal data by making fields private and exposing controlled methods. Abstraction hides implementation complexity by exposing only essential behaviour through abstract classes or interfaces. Encapsulation is how data is protected; abstraction is what the user sees."
+  },
+  {
+    "id": "capgemini-18",
+    "question": "What is the difference between DELETE, TRUNCATE and DROP in SQL?",
+    "topic": "OOP & DBMS basics",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Consider rows versus structure, and rollback.",
+    "answer": "DELETE removes selected rows with an optional WHERE clause, is logged per row and can be rolled back. TRUNCATE removes all rows quickly with minimal logging and resets identity counters, keeping the table structure. DROP removes the whole table, including its structure."
+  },
+  {
+    "id": "capgemini-19",
+    "question": "Why do you want to join Capgemini?",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Easy",
+    "hint": "Be specific about the company and your goals.",
+    "answer": "A strong answer mentions Capgemini's global presence, its work in areas like cloud and digital transformation, and its training programs, and connects them to your skills and long-term goals."
+  },
+  {
+    "id": "capgemini-20",
+    "question": "Describe a time you went beyond what was expected of you.",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Show initiative and measurable impact.",
+    "answer": "A strong answer describes the expected task, the extra step you took on your own, why you did it, and the measurable impact on the team or result."
+  }
+]

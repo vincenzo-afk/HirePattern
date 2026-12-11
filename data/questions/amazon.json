@@ -1,0 +1,182 @@
+[
+  {
+    "id": "amazon-01",
+    "question": "Given an integer array nums of length n (1 <= k <= n <= 10^5) and an integer k, return the maximum sum of any contiguous subarray of length exactly k. Example: nums = [2,1,5,1,3,2], k = 3 -> 9.",
+    "topic": "Sliding Window",
+    "round": "Online Assessment: 2 coding problems + work simulation",
+    "difficulty": "Easy",
+    "hint": "Recomputing each window from scratch repeats work you already did.",
+    "answer": "Compute the first window's sum, then slide: add the entering element and subtract the leaving one, tracking the maximum. O(n) time, O(1) space."
+  },
+  {
+    "id": "amazon-02",
+    "question": "Given the root of a binary tree, return its level-order traversal as a list of lists, where each inner list holds the node values of one level from left to right. Up to 10^4 nodes.",
+    "topic": "Trees",
+    "round": "Technical Interview: DSA",
+    "difficulty": "Easy",
+    "hint": "Think about which data structure naturally processes nodes in the order they were discovered.",
+    "answer": "BFS with a queue: at each step record the current queue size, pop that many nodes into one level list and push their children. O(n) time, O(w) space where w is the maximum width."
+  },
+  {
+    "id": "amazon-03",
+    "question": "Given a string s of lowercase English letters (length up to 10^5), return the index of the first character that appears exactly once, or -1 if none exists. Example: 'leetcode' -> 0, 'aabb' -> -1.",
+    "topic": "Strings",
+    "round": "Online Assessment: 2 coding problems + work simulation",
+    "difficulty": "Easy",
+    "hint": "Two passes over the string are perfectly fine.",
+    "answer": "First pass counts frequencies in a 26-size array; second pass returns the first index whose count is 1. O(n) time, O(1) extra space (fixed alphabet)."
+  },
+  {
+    "id": "amazon-04",
+    "question": "Customer Obsession: tell me about a time you went out of your way to solve a problem for a user or customer, even when it was not strictly your responsibility.",
+    "topic": "Leadership Principles",
+    "round": "Bar Raiser: coding + Leadership Principles",
+    "difficulty": "Easy",
+    "hint": "Pick a story where the customer's need, not your convenience, drove the decision.",
+    "answer": "A strong STAR answer names a specific customer (internal users count), the pain they faced, the extra steps you personally took, and a measurable outcome such as fewer complaints or time saved. It should show you dug for the root need rather than the literal request, and what you learned."
+  },
+  {
+    "id": "amazon-05",
+    "question": "Given an unsorted array of n integers (n up to 10^5) and an integer k (1 <= k <= n), return the k-th largest element. Example: [3,2,1,5,6,4], k = 2 -> 5.",
+    "topic": "Heaps",
+    "round": "Technical Interview: DSA",
+    "difficulty": "Easy",
+    "hint": "You only ever need to remember k candidates at a time.",
+    "answer": "Maintain a min-heap of size k; push each element and pop when size exceeds k; the heap top is the answer. O(n log k) time, O(k) space (Quickselect gives O(n) average)."
+  },
+  {
+    "id": "amazon-06",
+    "question": "Given a string s (length up to 5*10^4, any ASCII characters), return the length of the longest substring containing no repeated characters. Example: 'abcabcbb' -> 3.",
+    "topic": "Sliding Window",
+    "round": "Online Assessment: 2 coding problems + work simulation",
+    "difficulty": "Medium",
+    "hint": "Keep a window that is always valid and move its left edge only when a duplicate enters.",
+    "answer": "Sliding window with a map of each character's last index; when s[r] was seen at index >= left, jump left to lastIndex+1, then update the best length r-left+1. O(n) time, O(min(n, alphabet)) space."
+  },
+  {
+    "id": "amazon-07",
+    "question": "Given an m x n grid of '1' (land) and '0' (water), count the number of islands, where an island is a maximal group of land cells connected horizontally or vertically. 1 <= m, n <= 300.",
+    "topic": "Graphs",
+    "round": "Technical Interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Each time you find unvisited land, how much of the grid can you claim in one go?",
+    "answer": "Scan cells; on each unvisited '1', increment the count and flood-fill (DFS/BFS) to mark the whole island visited. O(m*n) time, O(m*n) worst-case space for the recursion stack/queue."
+  },
+  {
+    "id": "amazon-08",
+    "question": "In an m x n grid each cell is 0 (empty), 1 (fresh orange) or 2 (rotten orange). Every minute, fresh oranges 4-directionally adjacent to a rotten one become rotten. Return the minimum minutes until no fresh orange remains, or -1 if impossible. 1 <= m, n <= 10.",
+    "topic": "Graphs",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Medium",
+    "hint": "All rotten oranges spread at the same time.",
+    "answer": "Multi-source BFS: enqueue every rotten orange at time 0, count fresh ones, and process level by level, decrementing the fresh count as oranges rot. Return elapsed levels if fresh reaches 0, else -1. O(m*n) time and space."
+  },
+  {
+    "id": "amazon-09",
+    "question": "Given the root of a binary tree (not a BST) with unique values and two nodes p and q that exist in the tree, return their lowest common ancestor. Up to 10^5 nodes.",
+    "topic": "Trees",
+    "round": "Technical Interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Ask each subtree what it found and let the answers bubble up.",
+    "answer": "Recursive post-order: return the node if it is null, p or q; recurse left and right; if both sides return non-null the current node is the LCA, otherwise return the non-null side. O(n) time, O(h) space."
+  },
+  {
+    "id": "amazon-10",
+    "question": "Given n points on a 2D plane (n up to 10^4) as [x, y] and an integer k, return the k points closest to the origin by Euclidean distance (any order).",
+    "topic": "Heaps",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Medium",
+    "hint": "You do not need the full sorted order, only the best k.",
+    "answer": "Keep a max-heap of size k keyed by squared distance x^2+y^2 (no square root needed); pop the farthest when the size exceeds k. O(n log k) time, O(k) space."
+  },
+  {
+    "id": "amazon-11",
+    "question": "Given the root of a binary tree with integer values, determine whether it is a valid binary search tree: every node's left subtree contains only smaller values and its right subtree only larger values. Up to 10^4 nodes.",
+    "topic": "Trees",
+    "round": "Technical Interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Checking only a node against its direct children is not enough.",
+    "answer": "Recurse with an allowed (low, high) range: each node must lie strictly inside it; pass (low, node.val) left and (node.val, high) right. An in-order traversal checking strict increase also works. O(n) time, O(h) space."
+  },
+  {
+    "id": "amazon-12",
+    "question": "There are numCourses courses labelled 0..numCourses-1 and a list of prerequisite pairs [a, b] meaning b must be taken before a. Return true if all courses can be finished. numCourses <= 2000, pairs <= 5000.",
+    "topic": "Graphs",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Medium",
+    "hint": "Finishing everything is impossible exactly when the dependency graph has a certain structure.",
+    "answer": "Build the directed graph and run Kahn's topological sort (or DFS with colouring); if every node gets processed there is no cycle and the answer is true. O(V+E) time and space."
+  },
+  {
+    "id": "amazon-13",
+    "question": "Given coin denominations coins (up to 12 types, each 1..2^31-1) and a target amount (0..10^4), return the fewest coins needed to make the amount using unlimited coins of each type, or -1 if impossible. Example: coins = [1,2,5], amount = 11 -> 3.",
+    "topic": "Dynamic Programming",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Medium",
+    "hint": "Greedy fails for some coin systems; think about the best answer for every smaller amount.",
+    "answer": "Bottom-up DP: dp[0]=0, dp[x] = min over coins c <= x of dp[x-c]+1, initialised to infinity; return dp[amount] or -1. O(amount * number_of_coins) time, O(amount) space."
+  },
+  {
+    "id": "amazon-14",
+    "question": "Have Backbone; Disagree and Commit: describe a time you disagreed with a teammate, senior or manager on a technical or project decision. What did you do and how did it end?",
+    "topic": "Leadership Principles",
+    "round": "Bar Raiser: coding + Leadership Principles",
+    "difficulty": "Medium",
+    "hint": "Interviewers want data-driven disagreement and genuine commitment afterwards.",
+    "answer": "A strong STAR answer states the decision and why you disagreed, shows you raised it respectfully with data or a prototype, and explains the outcome. If overruled, it shows you committed fully and helped the chosen plan succeed; if you persuaded them, it shows what evidence worked and the result."
+  },
+  {
+    "id": "amazon-15",
+    "question": "Design a Least Recently Used (LRU) cache with a fixed capacity supporting get(key) (return value or -1) and put(key, value) (insert or update, evicting the least recently used key when over capacity). Both operations must run in O(1) average time.",
+    "topic": "Design / OOP",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Medium",
+    "hint": "One structure gives fast lookup, another gives fast reordering.",
+    "answer": "Combine a hash map from key to node with a doubly linked list ordered by recency; get moves the node to the front, put inserts at the front and evicts from the tail when over capacity. O(1) per operation, O(capacity) space."
+  },
+  {
+    "id": "amazon-16",
+    "question": "Design a structure that receives integers from a stream via addNum(x) and answers findMedian() at any time (average of the two middle values for an even count). Up to 5*10^4 calls.",
+    "topic": "Heaps",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Hard",
+    "hint": "Split the numbers into a lower half and an upper half that you keep balanced.",
+    "answer": "Use a max-heap for the lower half and a min-heap for the upper half, rebalancing so sizes differ by at most 1; the median is the top of the larger heap or the average of both tops. addNum O(log n), findMedian O(1), O(n) space."
+  },
+  {
+    "id": "amazon-17",
+    "question": "Given strings s and t (lengths up to 10^5), return the shortest substring of s that contains every character of t including duplicates, or an empty string if none exists. Example: s = 'ADOBECODEBANC', t = 'ABC' -> 'BANC'.",
+    "topic": "Sliding Window",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Hard",
+    "hint": "Expand until the window is valid, then shrink as much as possible.",
+    "answer": "Count needed characters of t and track how many requirements are satisfied; move right to expand, and whenever all are met, move left to shrink while recording the minimum window. O(|s|+|t|) time, O(alphabet) space."
+  },
+  {
+    "id": "amazon-18",
+    "question": "Given k sorted linked lists (k up to 10^4) with N nodes in total, merge them into a single sorted linked list and return its head.",
+    "topic": "Heaps",
+    "round": "Technical Interview: DSA",
+    "difficulty": "Hard",
+    "hint": "At any moment the next output node is the smallest among k candidates.",
+    "answer": "Push each list's head into a min-heap; repeatedly pop the smallest, append it, and push its successor. O(N log k) time, O(k) heap space (divide-and-conquer pairwise merging has the same bound)."
+  },
+  {
+    "id": "amazon-19",
+    "question": "Given beginWord, endWord and a dictionary wordList (all words the same length L <= 10, up to 5000 words), return the number of words in the shortest transformation sequence from beginWord to endWord where each step changes exactly one letter and every intermediate word is in wordList, or 0 if impossible.",
+    "topic": "Graphs",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Hard",
+    "hint": "Treat each word as a node; what search finds the fewest steps in an unweighted graph?",
+    "answer": "BFS from beginWord, generating neighbours by trying all 26 letters at each position and keeping those in a hash set of unused words (remove on visit). Return the level when endWord is reached. That is O(N * L * 26) candidates, each costing O(L) to build and hash, so O(N * L^2 * 26) time and O(N * L) space."
+  },
+  {
+    "id": "amazon-20",
+    "question": "Design functions serialize(root) -> string and deserialize(string) -> root for a binary tree of up to 10^4 nodes with values in [-1000, 1000], such that deserialize(serialize(t)) reconstructs the exact tree structure.",
+    "topic": "Trees",
+    "round": "Technical Interview: DSA + problem solving",
+    "difficulty": "Hard",
+    "hint": "Recording null children makes the encoding unambiguous.",
+    "answer": "Pre-order DFS writing values separated by commas and a marker such as '#' for null; deserialize by reading tokens with an iterator and recursively rebuilding left then right. O(n) time and space for both directions."
+  }
+]

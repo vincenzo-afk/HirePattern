@@ -1,0 +1,182 @@
+[
+  {
+    "id": "cognizant-01",
+    "question": "The ratio of the ages of A and B is 4:5. After 5 years, the ratio will be 5:6. What are their present ages?",
+    "topic": "Aptitude",
+    "round": "Aptitude + Reasoning",
+    "difficulty": "Medium",
+    "hint": "Let the ages be 4x and 5x.",
+    "answer": "A is 20 and B is 25. (4x + 5)/(5x + 5) = 5/6 gives 24x + 30 = 25x + 25, so x = 5."
+  },
+  {
+    "id": "cognizant-02",
+    "question": "Two fair dice are thrown. What is the probability that the sum is 8?",
+    "topic": "Aptitude",
+    "round": "Aptitude + Reasoning",
+    "difficulty": "Easy",
+    "hint": "List the pairs that add up to 8.",
+    "answer": "5/36. The pairs are (2,6), (3,5), (4,4), (5,3), (6,2) out of 36 outcomes."
+  },
+  {
+    "id": "cognizant-03",
+    "question": "A 40-litre mixture contains milk and water in the ratio 3:1. How much water must be added to make the ratio 3:2?",
+    "topic": "Aptitude",
+    "round": "Aptitude + Reasoning",
+    "difficulty": "Medium",
+    "hint": "Milk stays constant.",
+    "answer": "10 litres. Milk = 30 L and water = 10 L; for 3:2 water must be 20 L, so add 10 L."
+  },
+  {
+    "id": "cognizant-04",
+    "question": "Find the odd one out: 121, 144, 169, 196, 210.",
+    "topic": "Aptitude",
+    "round": "Aptitude + Reasoning",
+    "difficulty": "Easy",
+    "hint": "Check what the other numbers have in common.",
+    "answer": "210. All the others are perfect squares (11^2, 12^2, 13^2, 14^2)."
+  },
+  {
+    "id": "cognizant-05",
+    "question": "A man walks 10 m north, turns right and walks 5 m, turns right and walks 10 m, then turns left and walks 5 m. How far and in which direction is he from the start?",
+    "topic": "Aptitude",
+    "round": "Aptitude + Reasoning",
+    "difficulty": "Easy",
+    "hint": "Track coordinates after each move.",
+    "answer": "10 m east. He ends at (10, 0) relative to the start (0, 0)."
+  },
+  {
+    "id": "cognizant-06",
+    "question": "Fix the bug in this function that should return the sum of an array:\nint sumArray(int arr[], int n) {\n    int sum = 0;\n    for (int i = 0; i <= n; i++)\n        sum += arr[i];\n    return sum;\n}",
+    "topic": "Fix the bug in given code",
+    "round": "Automata Fix / Coding",
+    "difficulty": "Easy",
+    "hint": "Check the loop boundary.",
+    "answer": "The condition i <= n reads arr[n], which is out of bounds. Change it to i < n."
+  },
+  {
+    "id": "cognizant-07",
+    "question": "This function is meant to swap two integers in the caller, but it does not work. Fix it.\nvoid swap(int a, int b) {\n    int t = a;\n    a = b;\n    b = t;\n}",
+    "topic": "Debugging (Automata Fix)",
+    "round": "Automata Fix / Coding",
+    "difficulty": "Medium",
+    "hint": "Arguments in C are passed by value.",
+    "answer": "Pass pointers: void swap(int *a, int *b) { int t = *a; *a = *b; *b = t; } and call it as swap(&x, &y). The original only swaps local copies."
+  },
+  {
+    "id": "cognizant-08",
+    "question": "This bubble sort sometimes reads past the end of the array. Fix it.\nvoid sort(int arr[], int n) {\n    for (int i = 0; i < n - 1; i++)\n        for (int j = 0; j < n - i; j++)\n            if (arr[j] > arr[j + 1]) {\n                int t = arr[j]; arr[j] = arr[j + 1]; arr[j + 1] = t;\n            }\n}",
+    "topic": "Debugging (Automata Fix)",
+    "round": "Automata Fix / Coding",
+    "difficulty": "Medium",
+    "hint": "Look at the largest index j + 1 can reach.",
+    "answer": "When i = 0, j reaches n - 1 and arr[j + 1] = arr[n] is out of bounds. Change the inner condition to j < n - i - 1."
+  },
+  {
+    "id": "cognizant-09",
+    "question": "Find the first non-repeating character in a string. Print -1 if none exists. Example: \"aabbcdc\" -> 'd'.",
+    "topic": "Arrays, sorting, hashing",
+    "round": "Automata Fix / Coding",
+    "difficulty": "Medium",
+    "hint": "Count frequencies first, then scan again in order.",
+    "answer": "Make one pass to count each character in a hash map or 256-size array, then a second pass returning the first character with count 1. O(N) time and O(1) extra space for a fixed alphabet."
+  },
+  {
+    "id": "cognizant-10",
+    "question": "Sort an array containing only 0s, 1s and 2s in a single pass without using a sort function. Example: [2, 0, 1, 2, 0] -> [0, 0, 1, 2, 2].",
+    "topic": "Arrays, sorting, hashing",
+    "round": "Automata Fix / Coding",
+    "difficulty": "Medium",
+    "hint": "Use three pointers: low, mid and high.",
+    "answer": "Use the Dutch national flag algorithm: if arr[mid] is 0 swap with low and advance both, if 1 advance mid, if 2 swap with high and decrement high. O(N) time, O(1) space."
+  },
+  {
+    "id": "cognizant-11",
+    "question": "Given an integer array (possibly with negatives) and an integer K, count the number of contiguous subarrays whose sum equals K. Example: [1, 1, 1], K = 2 -> 2.",
+    "topic": "DSA",
+    "round": "Automata Fix / Coding",
+    "difficulty": "Hard",
+    "hint": "Use prefix sums and a hash map of how often each prefix sum occurred.",
+    "answer": "Keep a running prefix sum and a map count with count[0] = 1; for each element add count[prefix - K] to the answer, then increment count[prefix]. O(N) time and O(N) space; a sliding window fails because of negative numbers."
+  },
+  {
+    "id": "cognizant-12",
+    "question": "From Employee(id, name, dept, salary), list departments that have more than 5 employees and an average salary above 50,000.",
+    "topic": "SQL group by / having",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Conditions on aggregates go in HAVING.",
+    "answer": "SELECT dept, COUNT(*) AS emp_count, AVG(salary) AS avg_sal FROM Employee GROUP BY dept HAVING COUNT(*) > 5 AND AVG(salary) > 50000;"
+  },
+  {
+    "id": "cognizant-13",
+    "question": "What is the difference between WHERE and HAVING in SQL?",
+    "topic": "DBMS & SQL",
+    "round": "Technical Interview",
+    "difficulty": "Easy",
+    "hint": "Think about when each filter is applied relative to grouping.",
+    "answer": "WHERE filters rows before grouping and cannot use aggregate functions. HAVING filters groups after GROUP BY and can use aggregates like COUNT or AVG."
+  },
+  {
+    "id": "cognizant-14",
+    "question": "How does a database index speed up queries, and when can adding an index hurt performance?",
+    "topic": "DBMS & SQL",
+    "round": "Technical Interview",
+    "difficulty": "Hard",
+    "hint": "Think about B-trees and the cost of writes.",
+    "answer": "An index (usually a B+ tree) keeps sorted keys with pointers to rows, so lookups take O(log N) instead of a full table scan. It hurts when there are frequent inserts, updates and deletes, because every index must be updated, and it wastes space on low-selectivity columns or small tables."
+  },
+  {
+    "id": "cognizant-15",
+    "question": "Compare REST and SOAP web services.",
+    "topic": "REST vs SOAP, HTTP methods",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Consider protocol, format and strictness.",
+    "answer": "SOAP is a protocol using XML envelopes with a strict contract (WSDL) and built-in standards like WS-Security, often used in enterprise systems. REST is an architectural style over HTTP using resources and verbs, usually with JSON, and is stateless, lighter and easier to cache, so it is preferred for web and mobile APIs."
+  },
+  {
+    "id": "cognizant-16",
+    "question": "Explain the HTTP methods GET, POST, PUT, PATCH and DELETE. Which of them are idempotent?",
+    "topic": "Web Fundamentals",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Idempotent means repeating the request has the same effect as doing it once.",
+    "answer": "GET reads a resource, POST creates one, PUT replaces it, PATCH partially updates it, and DELETE removes it. GET, PUT and DELETE are idempotent; POST is not, and PATCH is not guaranteed to be."
+  },
+  {
+    "id": "cognizant-17",
+    "question": "What do the HTTP status codes 200, 201, 301, 400, 401, 403, 404 and 500 mean?",
+    "topic": "Web Fundamentals",
+    "round": "Technical Interview",
+    "difficulty": "Easy",
+    "hint": "Group them by their first digit.",
+    "answer": "200 OK, 201 Created, 301 Moved Permanently, 400 Bad Request, 401 Unauthorized (not authenticated), 403 Forbidden (authenticated but not allowed), 404 Not Found, and 500 Internal Server Error. 2xx is success, 3xx redirect, 4xx client error, 5xx server error."
+  },
+  {
+    "id": "cognizant-18",
+    "question": "Draw and explain the architecture of your main project. Why did you choose that database, and what would break first if users grew 100 times?",
+    "topic": "Deep-dive on your project architecture",
+    "round": "Technical Interview",
+    "difficulty": "Hard",
+    "hint": "Walk through the request flow from client to database and back.",
+    "answer": "A strong answer sketches the client, server, database and any external services, explains the data flow of one key feature, justifies the database choice (relational versus NoSQL) with reasons, and identifies the bottleneck at scale (database load, a single server). It proposes fixes such as caching, indexing, load balancing or read replicas."
+  },
+  {
+    "id": "cognizant-19",
+    "question": "Why do you want to join Cognizant, and where do you see yourself in five years?",
+    "topic": "HR",
+    "round": "HR",
+    "difficulty": "Easy",
+    "hint": "Connect the company's work to a realistic growth path.",
+    "answer": "A strong answer cites specific things about Cognizant (digital engineering services, training programs, client domains) and describes a realistic path: becoming strong technically, owning modules, then leading a small team. It shows ambition aligned with staying and growing in the company."
+  },
+  {
+    "id": "cognizant-20",
+    "question": "Describe a time you had to deliver something under a tight deadline. How did you manage it?",
+    "topic": "HR",
+    "round": "HR",
+    "difficulty": "Medium",
+    "hint": "Use STAR and highlight prioritisation.",
+    "answer": "A strong answer explains the situation and deadline, how you broke work into priorities, communicated with others, and avoided sacrificing quality, and the outcome. It ends with what you would do differently."
+  }
+]

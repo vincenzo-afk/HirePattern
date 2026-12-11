@@ -1,0 +1,182 @@
+[
+  {
+    "id": "microsoft-01",
+    "question": "Given the head of a singly linked list (up to 5000 nodes), reverse the list and return the new head. Do it iteratively.",
+    "topic": "Linked Lists",
+    "round": "Online coding assessment",
+    "difficulty": "Easy",
+    "hint": "You need to remember the next node before you redirect a pointer.",
+    "answer": "Walk with prev = null and curr = head; save next, point curr.next to prev, advance both. Return prev. O(n) time, O(1) space."
+  },
+  {
+    "id": "microsoft-02",
+    "question": "Given the head of a singly linked list, determine whether it contains a cycle, using O(1) extra memory.",
+    "topic": "Linked Lists",
+    "round": "Technical interview: DSA",
+    "difficulty": "Easy",
+    "hint": "Two runners at different speeds on a circular track must meet.",
+    "answer": "Floyd's algorithm: move slow by one and fast by two; if they meet there is a cycle, if fast reaches null there is none. O(n) time, O(1) space."
+  },
+  {
+    "id": "microsoft-03",
+    "question": "Given a string s (length up to 2*10^5), return true if it is a palindrome after converting uppercase letters to lowercase and removing all non-alphanumeric characters. Example: 'A man, a plan, a canal: Panama' -> true.",
+    "topic": "Strings",
+    "round": "Online coding assessment",
+    "difficulty": "Easy",
+    "hint": "Compare from both ends while skipping what does not count.",
+    "answer": "Two pointers from both ends that skip non-alphanumeric characters and compare lowercase characters, moving inward. O(n) time, O(1) space."
+  },
+  {
+    "id": "microsoft-04",
+    "question": "Given the root of a binary tree (up to 10^4 nodes), return its maximum depth: the number of nodes on the longest root-to-leaf path.",
+    "topic": "Trees",
+    "round": "Technical interview: DSA",
+    "difficulty": "Easy",
+    "hint": "A tree's depth relates simply to its subtrees' depths.",
+    "answer": "Recursively return 0 for null, else 1 + max(depth(left), depth(right)); or count BFS levels. O(n) time, O(h) space."
+  },
+  {
+    "id": "microsoft-05",
+    "question": "Why Microsoft, and which product or team interests you most? Connect it to something you have built.",
+    "topic": "Behavioral",
+    "round": "AA (As Appropriate) / hiring manager round",
+    "difficulty": "Easy",
+    "hint": "Specific beats generic: name a product and a reason.",
+    "answer": "A strong answer references specific products or the company's mission, connects them to your skills or a project you built, and shows a growth mindset and willingness to learn. It ends with what you want to contribute in the first year."
+  },
+  {
+    "id": "microsoft-06",
+    "question": "Two non-negative integers are stored as linked lists with digits in reverse order (each up to 100 nodes). Return their sum as a linked list in the same format. Example: (2->4->3) + (5->6->4) -> 7->0->8.",
+    "topic": "Linked Lists",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "It is grade-school addition from the least significant digit.",
+    "answer": "Traverse both lists simultaneously with a carry, creating a node for (a + b + carry) % 10 and updating carry = sum / 10; append a final carry node if needed. O(max(m,n)) time, O(max(m,n)) output space."
+  },
+  {
+    "id": "microsoft-07",
+    "question": "Given the head of a linked list (1..30 nodes) and n (1 <= n <= length), remove the n-th node from the end in one pass and return the head.",
+    "topic": "Linked Lists",
+    "round": "Online coding assessment",
+    "difficulty": "Medium",
+    "hint": "Two pointers a fixed distance apart reach positions in sync.",
+    "answer": "Use a dummy head; advance fast n+1 steps, then move fast and slow together until fast is null; slow.next is the node to delete. O(L) time, O(1) space."
+  },
+  {
+    "id": "microsoft-08",
+    "question": "A linked list of n nodes (n <= 1000) has, in each node, a next pointer and a random pointer that can point to any node or null. Return a deep copy.",
+    "topic": "Linked Lists",
+    "round": "Technical interview: DSA + OOP/design",
+    "difficulty": "Medium",
+    "hint": "You need a way to find each original node's copy; either a map or a clever interleaving.",
+    "answer": "Interleave copies after each original (A->A'->B->B'), set copy.random = orig.random.next, then separate the lists. O(n) time, O(1) extra space (a hash map version is O(n) space)."
+  },
+  {
+    "id": "microsoft-09",
+    "question": "Given preorder and inorder traversal arrays of a binary tree with unique values (up to 3000 nodes), construct and return the tree.",
+    "topic": "Trees",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "The first preorder element splits the inorder array.",
+    "answer": "Map each value to its inorder index; recursively take the next preorder value as root and build the left subtree from the inorder range before it and the right from after it. O(n) time, O(n) space."
+  },
+  {
+    "id": "microsoft-10",
+    "question": "Given a string s (length up to 1000), return its longest palindromic substring. Example: 'babad' -> 'bab' (or 'aba').",
+    "topic": "Strings",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Every palindrome has a centre.",
+    "answer": "Expand around each of the 2n-1 centres (characters and gaps), tracking the longest expansion. O(n^2) time, O(1) space (Manacher's achieves O(n))."
+  },
+  {
+    "id": "microsoft-11",
+    "question": "Implement atoi: convert a string (length up to 200) to a 32-bit signed integer: skip leading spaces, read an optional sign, read digits until a non-digit, and clamp to [-2^31, 2^31-1]. Example: '   -42abc' -> -42; '91283472332' -> 2147483647.",
+    "topic": "Strings",
+    "round": "Online coding assessment",
+    "difficulty": "Medium",
+    "hint": "Most bugs here are edge cases: empty input, sign only, overflow.",
+    "answer": "Parse in stages with an index; accumulate digits and check before multiplying whether result > (INT_MAX - digit) / 10 to clamp on overflow; apply the sign at the end. O(n) time, O(1) space."
+  },
+  {
+    "id": "microsoft-12",
+    "question": "Design a URL shortening service: the API, how you generate short codes, the data model, and how redirects stay fast at high read volume.",
+    "topic": "Design Basics",
+    "round": "Technical interview: DSA + OOP/design",
+    "difficulty": "Medium",
+    "hint": "Reads vastly outnumber writes, and code generation must avoid collisions.",
+    "answer": "APIs: POST /shorten and GET /{code} returning a 301/302 redirect. Generate codes by base62-encoding a unique ID from a counter or ID generator (7 characters give 62^7, about 3.5 trillion codes), or hashing with collision checks. Store code -> URL in a key-value store, put a cache (e.g. Redis) in front for hot links, and discuss expiry, analytics and custom aliases."
+  },
+  {
+    "id": "microsoft-13",
+    "question": "Given the root of a binary tree (up to 2000 nodes), return its zigzag level-order traversal: the first level left-to-right, the next right-to-left, alternating.",
+    "topic": "Trees",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "It is ordinary level-order with a twist in how each level is recorded.",
+    "answer": "BFS by level, collecting values in a list (or deque) and reversing it on alternate levels; using two stacks also works. O(n) time, O(w) space."
+  },
+  {
+    "id": "microsoft-14",
+    "question": "Given an n x n matrix (n <= 20), rotate it 90 degrees clockwise in place. Example: [[1,2],[3,4]] -> [[3,1],[4,2]].",
+    "topic": "Arrays / Matrix",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "A rotation can be decomposed into two simpler reflections.",
+    "answer": "Transpose (swap a[i][j] with a[j][i] for j > i), then reverse each row. O(n^2) time, O(1) space."
+  },
+  {
+    "id": "microsoft-15",
+    "question": "Tell me about a time you had to learn a new technology quickly to deliver something under a deadline. What was your approach?",
+    "topic": "Behavioral",
+    "round": "AA (As Appropriate) / hiring manager round",
+    "difficulty": "Medium",
+    "hint": "Microsoft values a growth mindset; show how you learn.",
+    "answer": "A strong STAR answer covers the deadline and the gap in knowledge, a deliberate learning plan (docs, small prototypes, asking experts), how you managed risk and scope, and the delivered result. It ends with how you now approach learning differently."
+  },
+  {
+    "id": "microsoft-16",
+    "question": "Given the head of a linked list (up to 5000 nodes) and k, reverse the nodes k at a time and return the new head; if the remaining nodes are fewer than k, leave them as is. Use O(1) extra space. Example: 1->2->3->4->5, k = 2 -> 2->1->4->3->5.",
+    "topic": "Linked Lists",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Check that k nodes remain before reversing a group, and remember how to reconnect.",
+    "answer": "Use a dummy node and a pointer to the previous group's tail; count k nodes ahead, reverse that segment in place, link the previous tail to the new group head and the old group head to the next segment. O(n) time, O(1) space."
+  },
+  {
+    "id": "microsoft-17",
+    "question": "Given the root of a binary tree with integer values (possibly negative, up to 3*10^4 nodes), return the maximum path sum, where a path is any sequence of adjacent nodes with no node used twice (it need not pass through the root).",
+    "topic": "Trees",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Distinguish what a subtree reports upward from what it can complete locally.",
+    "answer": "DFS returns the best downward gain node.val + max(0, leftGain, rightGain); at each node update the global answer with node.val + max(0, leftGain) + max(0, rightGain). O(n) time, O(h) space."
+  },
+  {
+    "id": "microsoft-18",
+    "question": "Implement regex matching of a string s (length up to 20) against a pattern p (up to 30) supporting '.' (any single character) and '*' (zero or more of the preceding element). The match must cover the whole string. Example: s = 'aab', p = 'c*a*b' -> true.",
+    "topic": "Dynamic Programming",
+    "round": "Technical interview: DSA + OOP/design",
+    "difficulty": "Hard",
+    "hint": "Handle '*' by considering both 'use zero' and 'use one more' options.",
+    "answer": "dp[i][j] = whether s[i:] matches p[j:]. If p[j+1] is '*', dp[i][j] = dp[i][j+2] or (first chars match and dp[i+1][j]); otherwise dp[i][j] = first match and dp[i+1][j+1]. O(m*n) time and space."
+  },
+  {
+    "id": "microsoft-19",
+    "question": "Sort a singly linked list (up to 5*10^4 nodes) in O(n log n) time using O(1) extra space (no recursion stack).",
+    "topic": "Linked Lists",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Arrays prefer quicksort; linked lists favour a different classic sort.",
+    "answer": "Bottom-up merge sort: merge runs of size 1, 2, 4, ... by splitting off sublists and merging them iteratively, tracking the tail of the merged portion. O(n log n) time, O(1) space (top-down recursion uses O(log n) stack)."
+  },
+  {
+    "id": "microsoft-20",
+    "question": "Given an m x n board of letters (m, n <= 12) and a list of words (up to 3*10^4, each up to 10 letters), return all words that can be formed by sequentially adjacent (4-directional) cells, using each cell at most once per word.",
+    "topic": "Tries",
+    "round": "Technical interview: DSA + OOP/design",
+    "difficulty": "Hard",
+    "hint": "Searching each word separately repeats a lot of work; share common prefixes.",
+    "answer": "Insert all words into a trie, then DFS from each cell following trie edges, marking visited cells and recording words at terminal nodes (and pruning leaves already found). Worst case O(m*n*4*3^(L-1)) for max word length L, with O(total characters) trie space."
+  }
+]

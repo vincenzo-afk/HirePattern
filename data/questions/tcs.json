@@ -1,0 +1,182 @@
+[
+  {
+    "id": "tcs-01",
+    "question": "Find the next term in the series: 2, 6, 12, 20, 30, ?",
+    "topic": "Number series & percentages",
+    "round": "NQT: Numerical + Verbal + Reasoning",
+    "difficulty": "Easy",
+    "hint": "Look at the differences between consecutive terms.",
+    "answer": "42. Differences are 4, 6, 8, 10, so the next difference is 12 (terms are n(n+1)): 30 + 12 = 42."
+  },
+  {
+    "id": "tcs-02",
+    "question": "The price of sugar rises by 25%. By what percentage must a family reduce its sugar consumption so that its expenditure stays the same?",
+    "topic": "Number series & percentages",
+    "round": "NQT: Numerical + Verbal + Reasoning",
+    "difficulty": "Easy",
+    "hint": "Expenditure = price x consumption; find the reduction relative to the new price.",
+    "answer": "20%. Reduction = 25 / (100 + 25) x 100 = 20%."
+  },
+  {
+    "id": "tcs-03",
+    "question": "The average of 5 numbers is 24. When one number is removed, the average of the remaining 4 numbers becomes 22. What number was removed?",
+    "topic": "Aptitude",
+    "round": "NQT: Numerical + Verbal + Reasoning",
+    "difficulty": "Easy",
+    "hint": "Compare the totals before and after removal.",
+    "answer": "32. Total of 5 numbers = 120, total of 4 = 88, so the removed number is 120 - 88 = 32."
+  },
+  {
+    "id": "tcs-04",
+    "question": "A can finish a job in 12 days and B in 18 days. They work together for 4 days, then A leaves. How many more days does B need to finish the job?",
+    "topic": "Aptitude",
+    "round": "NQT: Numerical + Verbal + Reasoning",
+    "difficulty": "Medium",
+    "hint": "Find the fraction completed in 4 days of joint work first.",
+    "answer": "8 days. Together they do 1/12 + 1/18 = 5/36 per day, so 4 days give 20/36 = 5/9; the remaining 4/9 at 1/18 per day takes 8 days."
+  },
+  {
+    "id": "tcs-05",
+    "question": "Pointing to a man, Riya says: \"He is the son of my grandfather's only son.\" How is the man related to Riya?",
+    "topic": "Seating arrangement / blood relations",
+    "round": "NQT: Numerical + Verbal + Reasoning",
+    "difficulty": "Medium",
+    "hint": "Work out who 'my grandfather's only son' must be.",
+    "answer": "He is Riya's brother. The only son of Riya's grandfather is her father, and her father's son is her brother."
+  },
+  {
+    "id": "tcs-06",
+    "question": "Five people A, B, C, D and E sit in a row facing north. C is in the middle. A sits immediately to the right of C. E is at the extreme left end. D does not sit next to C. Who sits between E and C?",
+    "topic": "Seating arrangement / blood relations",
+    "round": "NQT: Numerical + Verbal + Reasoning",
+    "difficulty": "Medium",
+    "hint": "Fix the positions of E, C and A first, then place D.",
+    "answer": "B. Positions 1-5 from left: E=1, C=3, A=4; D cannot be 2 or 4, so D=5 and B=2, which is between E and C."
+  },
+  {
+    "id": "tcs-07",
+    "question": "Given an array of N integers, print the second largest distinct element. If it does not exist, print -1. Input: N followed by N integers. Example: [12, 35, 1, 10, 35, 1] -> 12.",
+    "topic": "Array & string coding",
+    "round": "NQT: Advanced Coding (2 problems)",
+    "difficulty": "Easy",
+    "hint": "Track the largest and second largest in a single pass.",
+    "answer": "Keep two variables first and second initialised to the minimum value; for each x, if x > first then second = first and first = x, else if x < first and x > second then second = x. Print second, or -1 if it was never updated. O(N) time, O(1) space."
+  },
+  {
+    "id": "tcs-08",
+    "question": "An array contains N-1 distinct integers taken from the range 1 to N. Find the missing number. Example: N = 6, array = [1, 2, 4, 6, 3] -> 5.",
+    "topic": "Array & string coding",
+    "round": "NQT: Advanced Coding (2 problems)",
+    "difficulty": "Easy",
+    "hint": "Use the formula for the sum of the first N natural numbers.",
+    "answer": "Compute N(N+1)/2 and subtract the array sum; the difference is the missing number (XOR of 1..N with all elements also works and avoids overflow). O(N) time, O(1) space."
+  },
+  {
+    "id": "tcs-09",
+    "question": "Rotate an array of N integers to the right by K steps and print it. Example: [1, 2, 3, 4, 5], K = 2 -> [4, 5, 1, 2, 3]. K can be larger than N.",
+    "topic": "Array & string coding",
+    "round": "NQT: Advanced Coding (2 problems)",
+    "difficulty": "Medium",
+    "hint": "Reduce K modulo N and think about reversing parts of the array.",
+    "answer": "Set K = K mod N, reverse the whole array, then reverse the first K elements and the remaining N-K elements. O(N) time and O(1) extra space."
+  },
+  {
+    "id": "tcs-10",
+    "question": "Given a string S, find the length of the longest substring that contains no repeating characters. Example: \"abcabcbb\" -> 3 (\"abc\").",
+    "topic": "Array & string coding",
+    "round": "NQT: Advanced Coding (2 problems)",
+    "difficulty": "Hard",
+    "hint": "Use a sliding window and remember the last index of each character.",
+    "answer": "Maintain a window [left, right] and a map of each character's last seen index; when S[right] was seen at an index >= left, move left to that index + 1. Update the maximum window length at each step. O(N) time, O(alphabet) space."
+  },
+  {
+    "id": "tcs-11",
+    "question": "Explain the four pillars of object-oriented programming with a real-world example for each.",
+    "topic": "OOP",
+    "round": "Technical Interview",
+    "difficulty": "Easy",
+    "hint": "Think of encapsulation, abstraction, inheritance and polymorphism using one familiar domain like a bank.",
+    "answer": "Encapsulation bundles data with methods and hides it (a BankAccount with private balance and deposit/withdraw methods). Abstraction exposes only what is needed (an ATM interface hides internals). Inheritance reuses a parent's behaviour (SavingsAccount extends Account). Polymorphism lets one interface take many forms (calculateInterest behaves differently for each account type)."
+  },
+  {
+    "id": "tcs-12",
+    "question": "What is the difference between method overloading and method overriding? Which one gives runtime polymorphism?",
+    "topic": "OOP",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Consider when each binding is decided: compile time or run time.",
+    "answer": "Overloading is the same method name with different parameter lists in the same class and is resolved at compile time. Overriding is a subclass redefining a parent method with the same signature and is resolved at runtime via dynamic dispatch, so overriding gives runtime polymorphism."
+  },
+  {
+    "id": "tcs-13",
+    "question": "Write an SQL query to find the second highest salary from an Employee(id, name, salary) table.",
+    "topic": "DBMS & SQL",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Find the maximum salary that is less than the overall maximum.",
+    "answer": "SELECT MAX(salary) FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee); this returns NULL if no second value exists. An alternative uses DENSE_RANK() OVER (ORDER BY salary DESC) and filters rank = 2."
+  },
+  {
+    "id": "tcs-14",
+    "question": "Explain INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN with a simple example of Students and Courses tables.",
+    "topic": "SQL joins & normalization",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Think about which side keeps unmatched rows.",
+    "answer": "INNER JOIN returns only rows matching in both tables. LEFT JOIN returns all rows from the left table plus matches, with NULLs where none exist; RIGHT JOIN does the same for the right table. FULL OUTER JOIN returns all rows from both, with NULLs on whichever side has no match."
+  },
+  {
+    "id": "tcs-15",
+    "question": "What is normalization? Explain 1NF, 2NF and 3NF with an example.",
+    "topic": "SQL joins & normalization",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Relate each normal form to the kind of dependency it removes.",
+    "answer": "Normalization organises tables to reduce redundancy and update anomalies. 1NF requires atomic values with no repeating groups; 2NF adds that no non-key attribute depends on only part of a composite key; 3NF adds that no non-key attribute depends on another non-key attribute (no transitive dependency). Example: splitting Order(order_id, product_id, product_name, customer_city) into Orders, Products and Customers."
+  },
+  {
+    "id": "tcs-16",
+    "question": "What is the difference between a process and a thread?",
+    "topic": "Operating Systems",
+    "round": "Technical Interview",
+    "difficulty": "Easy",
+    "hint": "Think about what is shared and what is separate in memory.",
+    "answer": "A process is an independent program in execution with its own address space and resources. Threads are lighter units within a process that share its code, data and open files but have their own stack and registers. Thread creation and context switching are cheaper, but a bug in one thread can affect the whole process."
+  },
+  {
+    "id": "tcs-17",
+    "question": "What is virtual memory, and how do paging and page faults work?",
+    "topic": "Operating Systems",
+    "round": "Technical Interview",
+    "difficulty": "Hard",
+    "hint": "Think about mapping logical addresses to physical frames.",
+    "answer": "Virtual memory lets a process use an address space larger than physical RAM by keeping only needed pages in memory. Logical memory is split into fixed-size pages mapped to physical frames through a page table. When a referenced page is not in RAM, a page fault occurs and the OS loads it from disk, possibly evicting another page using a replacement policy like LRU."
+  },
+  {
+    "id": "tcs-18",
+    "question": "Explain your final-year project: the problem, your role, the tech stack, and one challenge you solved.",
+    "topic": "Explain your final-year project",
+    "round": "Technical Interview",
+    "difficulty": "Hard",
+    "hint": "Structure it as problem, solution, your contribution, and outcome.",
+    "answer": "A strong answer states the problem and who it helps, the architecture and why each technology was chosen, the specific modules you built, and one concrete technical challenge with how you solved it. It ends with results or what you would improve, and stays ready for follow-up questions on any part."
+  },
+  {
+    "id": "tcs-19",
+    "question": "TCS may place you in any location, technology or shift. Are you comfortable with relocation and working in shifts?",
+    "topic": "HR",
+    "round": "Managerial + HR",
+    "difficulty": "Easy",
+    "hint": "Show flexibility while being honest.",
+    "answer": "A strong answer expresses willingness to relocate and work in shifts, links it to learning and exposure to different projects, and stays honest about any genuine constraint. It shows a long-term attitude rather than a reluctant yes."
+  },
+  {
+    "id": "tcs-20",
+    "question": "Tell me about a time you had a disagreement with a team member. How did you handle it?",
+    "topic": "HR",
+    "round": "Managerial + HR",
+    "difficulty": "Medium",
+    "hint": "Use the STAR format: Situation, Task, Action, Result.",
+    "answer": "A strong answer describes a real disagreement briefly, shows you listened to the other view, focused on facts and the shared goal, and reached a resolution or compromise. It ends with a positive result and what you learned about collaboration."
+  }
+]

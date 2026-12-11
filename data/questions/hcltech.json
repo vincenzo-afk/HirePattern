@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hcltech-01",
+    "question": "A car goes from A to B at 40 km/h and returns from B to A at 60 km/h. What is its average speed for the whole journey?",
+    "topic": "Quantitative aptitude",
+    "round": "Aptitude + Technical MCQ",
+    "difficulty": "Easy",
+    "hint": "For equal distances, average speed is the harmonic mean.",
+    "answer": "48 km/h. Average speed = 2 x 40 x 60 / (40 + 60) = 4800 / 100 = 48."
+  },
+  {
+    "id": "hcltech-02",
+    "question": "In an election between two candidates, the winner gets 55% of the votes and wins by 2,000 votes. How many votes were polled in total (all valid)?",
+    "topic": "Quantitative aptitude",
+    "round": "Aptitude + Technical MCQ",
+    "difficulty": "Easy",
+    "hint": "The margin equals the difference of the two percentages.",
+    "answer": "20,000. The margin is 55% - 45% = 10% of the total, so the total is 2000 / 0.10 = 20000."
+  },
+  {
+    "id": "hcltech-03",
+    "question": "A can do a job in 6 days and B in 8 days. With the help of C, they finish it in 3 days and are paid Rs 2,800. What is C's share?",
+    "topic": "Quantitative aptitude",
+    "round": "Aptitude + Technical MCQ",
+    "difficulty": "Medium",
+    "hint": "Shares are in proportion to the work each person did.",
+    "answer": "Rs 350. In 3 days A does 1/2 and B does 3/8, so C does 1 - 1/2 - 3/8 = 1/8 of the work, earning 2800 / 8 = 350."
+  },
+  {
+    "id": "hcltech-04",
+    "question": "Three bells ring at intervals of 12, 15 and 20 minutes. They ring together at 9:00 AM. When will they next ring together?",
+    "topic": "Aptitude",
+    "round": "Aptitude + Technical MCQ",
+    "difficulty": "Easy",
+    "hint": "Find the least common multiple.",
+    "answer": "10:00 AM. LCM(12, 15, 20) = 60 minutes."
+  },
+  {
+    "id": "hcltech-05",
+    "question": "Which data structure is used in breadth-first search, and which one is used implicitly by recursion?",
+    "topic": "Core CS MCQs",
+    "round": "Aptitude + Technical MCQ",
+    "difficulty": "Easy",
+    "hint": "Think about the order in which items are processed.",
+    "answer": "BFS uses a queue (first in, first out), and recursion uses the call stack (last in, first out)."
+  },
+  {
+    "id": "hcltech-06",
+    "question": "What is the time complexity of binary search, and what condition must the input satisfy?",
+    "topic": "Core CS MCQs",
+    "round": "Aptitude + Technical MCQ",
+    "difficulty": "Easy",
+    "hint": "Each step halves the search space.",
+    "answer": "O(log N). The array must be sorted (and allow random access)."
+  },
+  {
+    "id": "hcltech-07",
+    "question": "Given N, print a centred pyramid of stars with N rows. Example for N = 3:\n  *\n ***\n*****",
+    "topic": "Simple coding (patterns, primes)",
+    "round": "Coding",
+    "difficulty": "Easy",
+    "hint": "Row i has N - i spaces and 2i - 1 stars.",
+    "answer": "For i from 1 to N, print N - i spaces followed by 2i - 1 stars and a newline. O(N^2) time."
+  },
+  {
+    "id": "hcltech-08",
+    "question": "Check whether a number is a strong number, i.e. the sum of the factorials of its digits equals the number. Example: 145 -> yes (1! + 4! + 5! = 1 + 24 + 120).",
+    "topic": "Simple coding (patterns, primes)",
+    "round": "Coding",
+    "difficulty": "Easy",
+    "hint": "Precompute factorials of 0 to 9.",
+    "answer": "Precompute fact[0..9], extract each digit with % 10 and / 10, add fact[digit], and compare the sum with the original number. O(number of digits)."
+  },
+  {
+    "id": "hcltech-09",
+    "question": "Print the first N rows of Pascal's triangle. Example for N = 4:\n1\n1 1\n1 2 1\n1 3 3 1",
+    "topic": "Basic Coding",
+    "round": "Coding",
+    "difficulty": "Medium",
+    "hint": "Each value can be computed from the previous one in the same row.",
+    "answer": "For row r (starting at 0), start with value 1 and compute the next as value x (r - k) / (k + 1) for k = 0..r-1; alternatively build each row from the previous by summing adjacent elements. O(N^2) time."
+  },
+  {
+    "id": "hcltech-10",
+    "question": "Transpose a square N x N matrix in place. Example: [[1, 2], [3, 4]] -> [[1, 3], [2, 4]].",
+    "topic": "Basic Coding",
+    "round": "Coding",
+    "difficulty": "Medium",
+    "hint": "Only swap elements above the main diagonal with their mirror.",
+    "answer": "For i from 0 to N-1 and j from i+1 to N-1, swap a[i][j] with a[j][i]. O(N^2) time and O(1) extra space."
+  },
+  {
+    "id": "hcltech-11",
+    "question": "Given a list of intervals, merge all overlapping intervals. Example: [[1, 3], [2, 6], [8, 10], [15, 18]] -> [[1, 6], [8, 10], [15, 18]].",
+    "topic": "Basic Coding",
+    "round": "Coding",
+    "difficulty": "Hard",
+    "hint": "Sort by start time first.",
+    "answer": "Sort intervals by start, then scan: if the current start is <= the last merged end, extend that end to the maximum of both ends; otherwise append a new interval. O(N log N) time for sorting."
+  },
+  {
+    "id": "hcltech-12",
+    "question": "What is a deadlock? State the four necessary conditions and one way to prevent it.",
+    "topic": "Deadlocks & scheduling",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "The four Coffman conditions must all hold together.",
+    "answer": "A deadlock is when processes wait forever for resources held by each other. The conditions are mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one prevents it, for example by imposing a global ordering on resource requests to remove circular wait; the Banker's algorithm is used for avoidance."
+  },
+  {
+    "id": "hcltech-13",
+    "question": "Four processes all arrive at time 0 with burst times P1 = 6, P2 = 8, P3 = 7 and P4 = 3. Using non-preemptive Shortest Job First, what is the average waiting time?",
+    "topic": "Deadlocks & scheduling",
+    "round": "Technical Interview",
+    "difficulty": "Hard",
+    "hint": "Order the jobs by burst time and accumulate.",
+    "answer": "7 units. The order is P4, P1, P3, P2 with waiting times 0, 3, 9 and 16; the sum is 28 and 28 / 4 = 7."
+  },
+  {
+    "id": "hcltech-14",
+    "question": "Compare FCFS and Round Robin scheduling. What is starvation, and which algorithms can cause it?",
+    "topic": "Operating Systems",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Think about time quanta and priority.",
+    "answer": "FCFS runs processes in arrival order and can make short jobs wait behind long ones (convoy effect). Round Robin gives each process a fixed time quantum in turn, improving response time for interactive systems. Starvation is when a process waits indefinitely; it can occur in SJF and priority scheduling, and aging fixes it."
+  },
+  {
+    "id": "hcltech-15",
+    "question": "Explain super key, candidate key, primary key, alternate key and composite key with an example.",
+    "topic": "Keys & normalization",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Use a Student table with roll_no, email and name.",
+    "answer": "A super key is any set of attributes that uniquely identifies a row (roll_no, name). A candidate key is a minimal super key (roll_no or email). The primary key is the chosen candidate key (roll_no), and the others are alternate keys (email). A composite key uses more than one attribute, such as (student_id, course_id) in an Enrollment table."
+  },
+  {
+    "id": "hcltech-16",
+    "question": "Table Student(roll_no, name, course_id, instructor), with key (roll_no, course_id). Each course has exactly one instructor, and name depends only on roll_no. Which normal form does it violate and how would you decompose it?",
+    "topic": "Keys & normalization",
+    "round": "Technical Interview",
+    "difficulty": "Hard",
+    "hint": "Look for attributes depending on part of the composite key.",
+    "answer": "It violates 2NF, because name depends only on roll_no and instructor depends only on course_id (partial dependencies). Decompose into Student(roll_no, name), Course(course_id, instructor) and Enrollment(roll_no, course_id)."
+  },
+  {
+    "id": "hcltech-17",
+    "question": "What is the difference between a hub, a switch and a router?",
+    "topic": "Computer Networks",
+    "round": "Technical Interview",
+    "difficulty": "Easy",
+    "hint": "Think about which OSI layer each works at.",
+    "answer": "A hub (layer 1) broadcasts data to all ports. A switch (layer 2) forwards frames only to the destination port using MAC addresses. A router (layer 3) connects different networks and forwards packets using IP addresses."
+  },
+  {
+    "id": "hcltech-18",
+    "question": "What do DNS and DHCP do?",
+    "topic": "Computer Networks",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "One translates names, the other hands out addresses.",
+    "answer": "DNS translates domain names into IP addresses using a hierarchy of resolvers and servers. DHCP automatically assigns IP addresses, subnet mask, gateway and DNS server to devices joining a network."
+  },
+  {
+    "id": "hcltech-19",
+    "question": "Why HCLTech, and are you comfortable with rotational shifts?",
+    "topic": "HR",
+    "round": "HR",
+    "difficulty": "Easy",
+    "hint": "Show research and flexibility.",
+    "answer": "A strong answer mentions HCLTech's strengths in infrastructure, engineering and digital services and its learning opportunities, confirms flexibility with shifts, and connects the role to your career goals."
+  },
+  {
+    "id": "hcltech-20",
+    "question": "Tell me about a time a team member was not contributing to a group project. What did you do?",
+    "topic": "HR",
+    "round": "HR",
+    "difficulty": "Medium",
+    "hint": "Focus on constructive action, not blame.",
+    "answer": "A strong answer explains the situation, shows you spoke to the person privately to understand the issue, redistributed or clarified tasks, and escalated only if needed. It ends with the outcome and what you learned about teamwork."
+  }
+]

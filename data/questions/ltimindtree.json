@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ltimindtree-01",
+    "question": "Two trains 120 m and 180 m long run in opposite directions at 54 km/h and 36 km/h. How long do they take to cross each other completely?",
+    "topic": "Time-speed-distance, probability",
+    "round": "Aptitude + Reasoning + Verbal",
+    "difficulty": "Medium",
+    "hint": "For opposite directions, add the speeds.",
+    "answer": "12 seconds. Relative speed = 90 km/h = 25 m/s, and the total length 300 m / 25 = 12 s."
+  },
+  {
+    "id": "ltimindtree-02",
+    "question": "Walking at 5 km/h, a student reaches school 10 minutes late. Walking at 6 km/h, he reaches 5 minutes early. What is the distance to school?",
+    "topic": "Time-speed-distance, probability",
+    "round": "Aptitude + Reasoning + Verbal",
+    "difficulty": "Medium",
+    "hint": "The time difference between the two speeds is 15 minutes.",
+    "answer": "7.5 km. d/5 - d/6 = 15/60, so d/30 = 1/4 and d = 7.5."
+  },
+  {
+    "id": "ltimindtree-03",
+    "question": "A bag has 5 red and 3 blue balls. Two balls are drawn without replacement. What is the probability that both are red?",
+    "topic": "Time-speed-distance, probability",
+    "round": "Aptitude + Reasoning + Verbal",
+    "difficulty": "Medium",
+    "hint": "Multiply the probabilities of each draw.",
+    "answer": "5/14. (5/8) x (4/7) = 20/56 = 5/14."
+  },
+  {
+    "id": "ltimindtree-04",
+    "question": "A fair coin is tossed 3 times. What is the probability of getting at least one head?",
+    "topic": "Time-speed-distance, probability",
+    "round": "Aptitude + Reasoning + Verbal",
+    "difficulty": "Easy",
+    "hint": "Use the complement.",
+    "answer": "7/8. P(no heads) = 1/8, so 1 - 1/8 = 7/8."
+  },
+  {
+    "id": "ltimindtree-05",
+    "question": "The population of a town is 10,000 and increases by 10% each year. What will it be after 2 years?",
+    "topic": "Aptitude",
+    "round": "Aptitude + Reasoning + Verbal",
+    "difficulty": "Easy",
+    "hint": "Apply the increase twice.",
+    "answer": "12,100. 10000 x 1.1 x 1.1 = 12100."
+  },
+  {
+    "id": "ltimindtree-06",
+    "question": "A is taller than B. C is shorter than D but taller than A. E is the shortest. Who is the tallest?",
+    "topic": "Data arrangement puzzles",
+    "round": "Aptitude + Reasoning + Verbal",
+    "difficulty": "Easy",
+    "hint": "Write the order from the given comparisons.",
+    "answer": "D. The order from tallest is D, C, A, B, E."
+  },
+  {
+    "id": "ltimindtree-07",
+    "question": "Five people M, N, O, P and Q live on floors 1 (ground) to 5 of a building, one per floor. M lives on the top floor. N lives directly below M. O lives on an odd-numbered floor but not the ground floor. P lives above Q. Who lives on floor 2?",
+    "topic": "Data arrangement puzzles",
+    "round": "Aptitude + Reasoning + Verbal",
+    "difficulty": "Medium",
+    "hint": "Place M and N first, then O.",
+    "answer": "P. M = 5 and N = 4, O must be 3, and P above Q leaves P = 2 and Q = 1."
+  },
+  {
+    "id": "ltimindtree-08",
+    "question": "Given an array and a target, return the indices of the two numbers that add up to the target (exactly one solution exists). Example: [2, 7, 11, 15], target 9 -> [0, 1].",
+    "topic": "Arrays, hashing, two pointers",
+    "round": "Coding (2 problems)",
+    "difficulty": "Easy",
+    "hint": "Store each value's index as you scan.",
+    "answer": "For each element x, check if target - x is in a hash map of seen values; if yes, return both indices, otherwise store x with its index. O(N) time and O(N) space."
+  },
+  {
+    "id": "ltimindtree-09",
+    "question": "Remove duplicates in place from a sorted array and return the number of unique elements. Example: [1, 1, 2, 3, 3] -> 3 (array starts with 1, 2, 3).",
+    "topic": "Arrays, hashing, two pointers",
+    "round": "Coding (2 problems)",
+    "difficulty": "Easy",
+    "hint": "Use a slow pointer for the next unique slot.",
+    "answer": "Keep k = 1; for i from 1 to N-1, if arr[i] != arr[k-1], set arr[k] = arr[i] and increment k. Return k. O(N) time, O(1) space."
+  },
+  {
+    "id": "ltimindtree-10",
+    "question": "Find all unique triplets in an array whose sum is zero. Example: [-1, 0, 1, 2, -1, -4] -> [[-1, -1, 2], [-1, 0, 1]].",
+    "topic": "Arrays, hashing, two pointers",
+    "round": "Coding (2 problems)",
+    "difficulty": "Hard",
+    "hint": "Sort the array and fix one element, then use two pointers.",
+    "answer": "Sort the array; for each index i (skipping duplicate values), run two pointers from i + 1 and the end, moving them based on whether the sum is below or above zero and skipping duplicates after a match. O(N^2) time and O(1) extra space besides the output."
+  },
+  {
+    "id": "ltimindtree-11",
+    "question": "Given an unsorted array, find the length of the longest sequence of consecutive integers in O(N) time. Example: [100, 4, 200, 1, 3, 2] -> 4 (1, 2, 3, 4).",
+    "topic": "DSA",
+    "round": "Coding (2 problems)",
+    "difficulty": "Hard",
+    "hint": "Only start counting from numbers that begin a sequence.",
+    "answer": "Put all numbers in a hash set; for each x where x - 1 is not in the set, count upward while x + 1, x + 2 ... exist and track the maximum. Each number is visited a constant number of times, so O(N) time and O(N) space."
+  },
+  {
+    "id": "ltimindtree-12",
+    "question": "Find the majority element (appearing more than N/2 times) in an array using O(1) extra space. Example: [2, 2, 1, 1, 2, 2, 3] -> 2.",
+    "topic": "DSA",
+    "round": "Coding (2 problems)",
+    "difficulty": "Medium",
+    "hint": "Pair off different elements against each other.",
+    "answer": "Use the Boyer-Moore voting algorithm: keep a candidate and a count; if count is 0 take the current element as candidate, then increment for a match and decrement otherwise. The final candidate is the majority (verify with a second pass if one is not guaranteed). O(N) time, O(1) space."
+  },
+  {
+    "id": "ltimindtree-13",
+    "question": "From Employee(id, name, salary, manager_id), write a query to list employees who earn more than their manager.",
+    "topic": "SQL queries",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Join the table with itself.",
+    "answer": "SELECT e.name FROM Employee e JOIN Employee m ON e.manager_id = m.id WHERE e.salary > m.salary; this is a self join."
+  },
+  {
+    "id": "ltimindtree-14",
+    "question": "Given Customers(id, name) and Orders(id, customer_id, amount), list every customer with their number of orders, including customers with zero orders.",
+    "topic": "SQL queries",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "An inner join would drop customers without orders.",
+    "answer": "SELECT c.name, COUNT(o.id) AS order_count FROM Customers c LEFT JOIN Orders o ON o.customer_id = c.id GROUP BY c.id, c.name; COUNT(o.id) ignores NULLs, so customers with no orders get 0."
+  },
+  {
+    "id": "ltimindtree-15",
+    "question": "What is the difference between UNION and UNION ALL?",
+    "topic": "DBMS & SQL",
+    "round": "Technical Interview",
+    "difficulty": "Easy",
+    "hint": "Think about duplicates and performance.",
+    "answer": "UNION combines results and removes duplicate rows, which needs extra sorting or hashing. UNION ALL keeps all rows including duplicates and is faster."
+  },
+  {
+    "id": "ltimindtree-16",
+    "question": "How does a hash map work internally, and how are collisions handled?",
+    "topic": "DSA",
+    "round": "Technical Interview",
+    "difficulty": "Medium",
+    "hint": "Think about buckets and the hash function.",
+    "answer": "A hash map computes a hash of the key to choose a bucket in an array and stores key-value pairs there, giving average O(1) lookup. Collisions are handled by chaining (a list or, in Java 8+, a balanced tree per bucket) or open addressing, and the table is resized when the load factor is exceeded."
+  },
+  {
+    "id": "ltimindtree-17",
+    "question": "What are the differences between an array and a linked list?",
+    "topic": "Basic Coding",
+    "round": "Technical Interview",
+    "difficulty": "Easy",
+    "hint": "Compare access time and insertion cost.",
+    "answer": "An array stores elements contiguously, giving O(1) random access but costly insertions and deletions in the middle and a fixed size (for static arrays). A linked list stores nodes with pointers, so insertions and deletions at a known position are O(1), but access is O(N) and each node uses extra memory."
+  },
+  {
+    "id": "ltimindtree-18",
+    "question": "Walk me through your project's architecture. What were the main failure points, and how did you handle security and errors? What would you change if you rebuilt it?",
+    "topic": "Project architecture deep-dive",
+    "round": "Technical Interview",
+    "difficulty": "Hard",
+    "hint": "Cover components, data flow, risks, and lessons.",
+    "answer": "A strong answer explains the components and how data flows between them, names real failure points (external API outages, invalid input, database errors) and how they were handled, and describes security measures such as input validation, authentication and secrets management. It ends with specific improvements, such as better testing or a different design choice, with reasons."
+  },
+  {
+    "id": "ltimindtree-19",
+    "question": "Why do you want to join LTIMindtree?",
+    "topic": "HR",
+    "round": "HR",
+    "difficulty": "Easy",
+    "hint": "Show you know the company and connect it to your goals.",
+    "answer": "A strong answer mentions LTIMindtree's work in cloud, data and digital transformation for global clients, connects it to your skills and interests, and expresses a desire to grow with the company."
+  },
+  {
+    "id": "ltimindtree-20",
+    "question": "Tell me about a time you received critical feedback. How did you respond?",
+    "topic": "HR",
+    "round": "HR",
+    "difficulty": "Medium",
+    "hint": "Show openness and action.",
+    "answer": "A strong answer describes the feedback, shows you listened without being defensive, explains the concrete changes you made, and gives the improved result."
+  }
+]

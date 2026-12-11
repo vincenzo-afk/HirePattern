@@ -1,0 +1,182 @@
+[
+  {
+    "id": "tech-mahindra-01",
+    "question": "Find the next number in the series: 5, 11, 23, 47, 95, ?",
+    "topic": "Number series, ratios",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Easy",
+    "hint": "Compare each term with double the previous one.",
+    "answer": "191. Each term is double the previous plus 1: 95 x 2 + 1 = 191."
+  },
+  {
+    "id": "tech-mahindra-02",
+    "question": "Divide Rs 1,200 among A, B and C in the ratio 2:3:5.",
+    "topic": "Number series, ratios",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Easy",
+    "hint": "Find the value of one part.",
+    "answer": "A = 240, B = 360, C = 600. There are 10 parts, so one part is 120."
+  },
+  {
+    "id": "tech-mahindra-03",
+    "question": "Two numbers are in the ratio 3:5. If 10 is added to each, the ratio becomes 5:7. Find the numbers.",
+    "topic": "Number series, ratios",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Medium",
+    "hint": "Let the numbers be 3x and 5x.",
+    "answer": "15 and 25. (3x + 10)/(5x + 10) = 5/7 gives 21x + 70 = 25x + 50, so x = 5."
+  },
+  {
+    "id": "tech-mahindra-04",
+    "question": "If CAT is coded as 24 (sum of letter positions: 3 + 1 + 20), what is the code for DOG?",
+    "topic": "Coding-decoding, syllogisms",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Easy",
+    "hint": "Use the alphabet position of each letter.",
+    "answer": "26. D = 4, O = 15, G = 7, and 4 + 15 + 7 = 26."
+  },
+  {
+    "id": "tech-mahindra-05",
+    "question": "Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. II. Some bags are books. Which conclusion follows?",
+    "topic": "Coding-decoding, syllogisms",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Medium",
+    "hint": "Draw Venn diagrams and look for a case where a conclusion fails.",
+    "answer": "Only II follows. 'Some books are bags' converts to 'some bags are books', but the bags may lie outside the pens, so I is not certain."
+  },
+  {
+    "id": "tech-mahindra-06",
+    "question": "Choose the antonym of \"Benevolent\".",
+    "topic": "Aptitude",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Easy",
+    "hint": "Benevolent means kind and well-meaning.",
+    "answer": "Malevolent (wishing harm to others)."
+  },
+  {
+    "id": "tech-mahindra-07",
+    "question": "What is the angle between the hour and minute hands of a clock at 3:40?",
+    "topic": "Logical Reasoning",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Medium",
+    "hint": "Use |30H - 5.5M|.",
+    "answer": "130 degrees. |30 x 3 - 5.5 x 40| = |90 - 220| = 130."
+  },
+  {
+    "id": "tech-mahindra-08",
+    "question": "If 1 January 2023 was a Sunday, what day of the week was 1 January 2024?",
+    "topic": "Logical Reasoning",
+    "round": "Aptitude + Logical + Verbal",
+    "difficulty": "Medium",
+    "hint": "Count the odd days in a non-leap year.",
+    "answer": "Monday. 2023 is not a leap year, so it has 365 days = 52 weeks + 1 day."
+  },
+  {
+    "id": "tech-mahindra-09",
+    "question": "Write an essay of about 200 to 250 words on: \"The role of technology in rural development.\"",
+    "topic": "Essay on a social/tech topic",
+    "round": "Essay Writing",
+    "difficulty": "Hard",
+    "hint": "Cover a few concrete areas and finish with a clear conclusion.",
+    "answer": "A strong essay introduces the topic, discusses concrete areas (digital payments, telemedicine, online education, agricultural apps), notes barriers such as connectivity and literacy, and concludes with a practical suggestion. It uses clear paragraphs and correct grammar within the word limit."
+  },
+  {
+    "id": "tech-mahindra-10",
+    "question": "In the psychometric test you see statements such as \"I prefer to plan my work in detail before starting\" and rate how strongly you agree. How should you answer?",
+    "topic": "Psychometric personality items",
+    "round": "Psychometric Test",
+    "difficulty": "Easy",
+    "hint": "There are no right answers, but consistency is checked.",
+    "answer": "Answer honestly and quickly, since the test checks consistency across similar items and has no right answers. Avoid trying to guess the 'ideal' profile, and avoid always choosing neutral."
+  },
+  {
+    "id": "tech-mahindra-11",
+    "question": "Scenario item: A teammate repeatedly misses deadlines, which delays your shared work. Which response is best? (a) Complain to the manager immediately (b) Do their work silently (c) Talk to them privately to understand the issue and agree on a plan (d) Ignore it",
+    "topic": "Psychometric personality items",
+    "round": "Psychometric Test",
+    "difficulty": "Medium",
+    "hint": "Pick the option that is direct, respectful and solves the problem.",
+    "answer": "(c). Talking privately first addresses the root cause and keeps the relationship intact; escalation is appropriate only if the problem continues."
+  },
+  {
+    "id": "tech-mahindra-12",
+    "question": "Given an integer, reverse its digits and print whether the number is a palindrome. Example: 1221 -> reversed 1221, palindrome.",
+    "topic": "String & number coding",
+    "round": "Coding (2 easy)",
+    "difficulty": "Easy",
+    "hint": "Build the reversed number using % 10 and / 10.",
+    "answer": "Repeatedly take n % 10, append it to rev = rev x 10 + digit, and divide n by 10; then compare rev with the original. O(number of digits)."
+  },
+  {
+    "id": "tech-mahindra-13",
+    "question": "Remove all vowels (upper and lower case) from a string. Example: \"Tech Mahindra\" -> \"Tch Mhndr\".",
+    "topic": "String & number coding",
+    "round": "Coding (2 easy)",
+    "difficulty": "Easy",
+    "hint": "Copy only the characters that are not vowels.",
+    "answer": "Iterate over the string and append each character to the result unless it is in \"aeiouAEIOU\". O(N) time."
+  },
+  {
+    "id": "tech-mahindra-14",
+    "question": "Given a sentence, print each distinct word with the number of times it appears, in order of first appearance. Example: \"to be or not to be\" -> to 2, be 2, or 1, not 1.",
+    "topic": "Basic Coding",
+    "round": "Coding (2 easy)",
+    "difficulty": "Medium",
+    "hint": "Use a hash map plus a list to keep the order.",
+    "answer": "Split on spaces, count words in a hash map, and record each new word in a list (or use an insertion-ordered map); then print words from the list with their counts. O(N) time."
+  },
+  {
+    "id": "tech-mahindra-15",
+    "question": "Convert a number between 0 and 9999 into English words. Example: 1305 -> \"one thousand three hundred five\".",
+    "topic": "Basic Coding",
+    "round": "Coding (2 easy)",
+    "difficulty": "Hard",
+    "hint": "Handle thousands, hundreds and the last two digits separately.",
+    "answer": "Use arrays for 0-19 and for tens (twenty to ninety). Process thousands, then hundreds, then the last two digits: below 20 use the direct word, otherwise tens word plus units word. Treat 0 as \"zero\" separately. O(1) time."
+  },
+  {
+    "id": "tech-mahindra-16",
+    "question": "Write an SQL query to list employees whose names start with 'A' from Employee(id, name, salary).",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR",
+    "difficulty": "Easy",
+    "hint": "Use pattern matching.",
+    "answer": "SELECT * FROM Employee WHERE name LIKE 'A%'; the % wildcard matches any sequence of characters."
+  },
+  {
+    "id": "tech-mahindra-17",
+    "question": "What is a view in SQL, and how is it different from a table? What is the difference between a stored procedure and a function?",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Think about storage and return values.",
+    "answer": "A view is a saved query that acts like a virtual table and does not store data (unless materialised); it simplifies queries and restricts access. A stored procedure can perform multiple operations, including DML, and may return zero or more values, while a function must return a value and can be used inside a SELECT."
+  },
+  {
+    "id": "tech-mahindra-18",
+    "question": "Explain cloud computing to someone with no technical background, in under one minute.",
+    "topic": "Communication",
+    "round": "Technical + HR",
+    "difficulty": "Hard",
+    "hint": "Use an everyday analogy.",
+    "answer": "A strong answer uses an analogy such as renting electricity instead of running your own generator: you use computing power and storage over the internet and pay for what you use. It gives one familiar example like Google Drive and avoids jargon."
+  },
+  {
+    "id": "tech-mahindra-19",
+    "question": "Why do you want to join Tech Mahindra?",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Easy",
+    "hint": "Mention specific areas of the company's work.",
+    "answer": "A strong answer mentions Tech Mahindra's strengths in telecom, networks and digital transformation and links them to your interests and skills, showing you researched the company."
+  },
+  {
+    "id": "tech-mahindra-20",
+    "question": "Tell me about a time you took the lead without being asked.",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Use STAR and show initiative and result.",
+    "answer": "A strong answer describes a situation where something was stalled, the initiative you took to organise or solve it, how you involved others, and the measurable result."
+  }
+]

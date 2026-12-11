@@ -1,0 +1,182 @@
+[
+  {
+    "id": "goldman-sachs-01",
+    "question": "Two fair six-sided dice are rolled. What is the probability that their sum is 7?",
+    "topic": "Probability",
+    "round": "Online assessment: coding + quant/math",
+    "difficulty": "Easy",
+    "hint": "Count favourable ordered pairs out of all ordered pairs.",
+    "answer": "There are 6 favourable ordered pairs (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) out of 36, so the probability is 6/36 = 1/6."
+  },
+  {
+    "id": "goldman-sachs-02",
+    "question": "A fair six-sided die is rolled repeatedly until a 6 appears. What is the expected number of rolls, including the final one?",
+    "topic": "Probability",
+    "round": "Online assessment: coding + quant/math",
+    "difficulty": "Easy",
+    "hint": "The count follows a well-known distribution with success probability 1/6.",
+    "answer": "The number of rolls is geometric with p = 1/6, so the expected value is 1/p = 6."
+  },
+  {
+    "id": "goldman-sachs-03",
+    "question": "An array contains n-1 distinct integers from the range 1..n (n up to 10^5) with exactly one missing. Find the missing number in O(n) time and O(1) space.",
+    "topic": "Arrays",
+    "round": "Technical interview: DSA",
+    "difficulty": "Easy",
+    "hint": "Compare what the array should sum or XOR to with what it does.",
+    "answer": "XOR all numbers 1..n with all array elements; pairs cancel, leaving the missing number. The sum formula n(n+1)/2 minus the array sum also works (watch overflow). O(n) time, O(1) space."
+  },
+  {
+    "id": "goldman-sachs-04",
+    "question": "Why Goldman Sachs, and why technology in financial services rather than a pure tech company?",
+    "topic": "Behavioral",
+    "round": "Hiring manager / HR round",
+    "difficulty": "Easy",
+    "hint": "Show you understand what engineers do in a financial firm.",
+    "answer": "A strong answer cites specific aspects such as low-latency trading, risk systems, large-scale data and regulatory engineering, and links them to your interests or projects. It shows you understand the firm's values (client focus, integrity, teamwork) and gives a concrete reason rather than prestige."
+  },
+  {
+    "id": "goldman-sachs-05",
+    "question": "How many trailing zeros does 100! (100 factorial) have?",
+    "topic": "Math",
+    "round": "Online assessment: coding + quant/math",
+    "difficulty": "Easy",
+    "hint": "Trailing zeros come from factors of 10, and one prime factor is scarcer than the other.",
+    "answer": "Count factors of 5: floor(100/5) + floor(100/25) = 20 + 4 = 24 trailing zeros."
+  },
+  {
+    "id": "goldman-sachs-06",
+    "question": "There are 25 horses and a track that races 5 at a time. There are no timers, only finishing order. What is the minimum number of races needed to find the 3 fastest horses?",
+    "topic": "Puzzles",
+    "round": "Technical interview: CS fundamentals + puzzles",
+    "difficulty": "Medium",
+    "hint": "After racing everyone once, think about which horses can still possibly be in the top 3.",
+    "answer": "7 races: 5 group races, a 6th race of the 5 group winners (whose winner is fastest overall), and a 7th race among the only remaining candidates (2nd and 3rd of the fastest horse's group, 1st and 2nd of the second-place winner's group, and the third-place winner), taking its top 2."
+  },
+  {
+    "id": "goldman-sachs-07",
+    "question": "A fair six-sided die is rolled 4 times. What is the probability of getting at least one 6?",
+    "topic": "Probability",
+    "round": "Online assessment: coding + quant/math",
+    "difficulty": "Medium",
+    "hint": "Compute the complement.",
+    "answer": "1 - (5/6)^4 = 1 - 625/1296 = 671/1296, which is about 0.518."
+  },
+  {
+    "id": "goldman-sachs-08",
+    "question": "In a room of 23 people with birthdays uniformly random over 365 days (ignore leap years), what is the probability that at least two share a birthday? Give an approximate value.",
+    "topic": "Probability",
+    "round": "Technical interview: CS fundamentals + puzzles",
+    "difficulty": "Medium",
+    "hint": "Compute the probability that all birthdays are distinct, then take the complement.",
+    "answer": "P(all distinct) = (365*364*...*343)/365^23, which is about 0.4927, so P(at least one shared) is about 0.507, just over one half."
+  },
+  {
+    "id": "goldman-sachs-09",
+    "question": "Given an integer array nums (up to 2*10^4, values can be negative) and an integer k, return the number of contiguous subarrays whose sum equals k. Example: [1,1,1], k = 2 -> 2.",
+    "topic": "Hashing / Prefix Sums",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "A subarray sum is the difference of two prefix sums.",
+    "answer": "Track running prefix sums in a hash map of counts (seeded with {0: 1}); for each prefix p add count[p - k] to the answer, then increment count[p]. O(n) time, O(n) space; sliding window fails because of negatives."
+  },
+  {
+    "id": "goldman-sachs-10",
+    "question": "An array of n+1 integers contains values in 1..n (n up to 10^5), and exactly one value is repeated (possibly several times). Find it without modifying the array and using O(1) extra space.",
+    "topic": "Arrays",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Treat each value as a pointer to an index.",
+    "answer": "Interpret i -> nums[i] as a linked list: the duplicate is the entry of a cycle. Use Floyd's tortoise and hare to meet inside the cycle, then reset one pointer to the start and move both one step at a time until they meet. O(n) time, O(1) space."
+  },
+  {
+    "id": "goldman-sachs-11",
+    "question": "Explain how a hash map works internally (e.g. Java's HashMap): hashing, buckets, collision handling, load factor and resizing, and what happens to performance with poor hash functions.",
+    "topic": "CS Fundamentals",
+    "round": "Technical interview: CS fundamentals + puzzles",
+    "difficulty": "Medium",
+    "hint": "Follow a put() call from the key's hash to where the entry finally lives.",
+    "answer": "The key's hashCode is spread and masked to pick a bucket in an array; collisions are chained in a list (Java 8+ converts long chains to red-black trees once a bucket holds 8+ entries and the table is large enough). When size exceeds capacity * load factor (default 0.75) the table doubles and entries are redistributed. Average operations are O(1), but a poor hash degrades them toward O(n), or O(log n) with treeified buckets; equals and hashCode must be consistent."
+  },
+  {
+    "id": "goldman-sachs-12",
+    "question": "You have 2 identical eggs and a 100-floor building. An egg breaks if dropped from floor F or above and survives below F. What is the minimum number of drops that guarantees finding F in the worst case?",
+    "topic": "Puzzles",
+    "round": "Technical interview: CS fundamentals + puzzles",
+    "difficulty": "Medium",
+    "hint": "If the first egg breaks, the second must search linearly; balance the worst cases.",
+    "answer": "14 drops. With d drops you can cover d(d+1)/2 floors by dropping the first egg at floors d, d+(d-1), ...; the smallest d with d(d+1)/2 >= 100 is 14 (14*15/2 = 105)."
+  },
+  {
+    "id": "goldman-sachs-13",
+    "question": "Given integers numerator and denominator (denominator != 0, within 32-bit range), return their fraction as a decimal string, enclosing any repeating part in parentheses. Example: 1/2 -> '0.5', 2/3 -> '0.(6)', 4/333 -> '0.(012)'.",
+    "topic": "Hashing / Math",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "A repeating decimal starts exactly when a remainder repeats.",
+    "answer": "Handle the sign and use 64-bit values to avoid overflow; write the integer part, then do long division on remainders, storing each remainder's position in the output in a map. When a remainder repeats, insert '(' at its stored position and append ')'. O(d) time and space where d is bounded by the denominator."
+  },
+  {
+    "id": "goldman-sachs-14",
+    "question": "Tell me about a time you made a significant mistake. How did you handle it and what changed afterwards?",
+    "topic": "Behavioral",
+    "round": "Hiring manager / HR round",
+    "difficulty": "Medium",
+    "hint": "Integrity and ownership matter more than the size of the mistake.",
+    "answer": "A strong STAR answer admits a real mistake without blaming others, shows you flagged it quickly and transparently, explains how you limited the impact and fixed the root cause, and describes a lasting process change (tests, checklists, reviews) that prevented recurrence."
+  },
+  {
+    "id": "goldman-sachs-15",
+    "question": "A fair coin is tossed repeatedly. What is the expected number of tosses until two consecutive heads appear?",
+    "topic": "Probability",
+    "round": "Technical interview: CS fundamentals + puzzles",
+    "difficulty": "Medium",
+    "hint": "Set up expectations conditioned on the current state of the streak.",
+    "answer": "Let E be expected tosses from scratch: E = 1/2(E+1) + 1/4(E+2) + 1/4(2), which gives E/4 = 3/2, so E = 6."
+  },
+  {
+    "id": "goldman-sachs-16",
+    "question": "Given daily stock prices (up to 1000 days) and an integer k (up to 100), return the maximum profit with at most k transactions (each a buy then a sell; you cannot hold more than one share at a time). Example: k = 2, [3,2,6,5,0,3] -> 7.",
+    "topic": "Dynamic Programming",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Track the best balance after each possible buy and sell count.",
+    "answer": "Keep buy[j] and sell[j] for j = 1..k: buy[j] = max(buy[j], sell[j-1] - p) and sell[j] = max(sell[j], buy[j] + p) for each price. If k >= n/2, it is unlimited transactions (sum positive differences). O(n*k) time, O(k) space."
+  },
+  {
+    "id": "goldman-sachs-17",
+    "question": "A stick of length 1 is broken at two points chosen independently and uniformly at random. What is the probability that the three pieces can form a triangle?",
+    "topic": "Probability",
+    "round": "Technical interview: CS fundamentals + puzzles",
+    "difficulty": "Hard",
+    "hint": "A triangle is possible exactly when no piece is at least half the length.",
+    "answer": "The pieces form a triangle iff every piece is shorter than 1/2. In the unit square of the two break points this region has area 1/4, so the probability is 1/4."
+  },
+  {
+    "id": "goldman-sachs-18",
+    "question": "Given an n x n matrix (n up to 300) where each row and each column is sorted ascending, return the k-th smallest element. Example: [[1,5,9],[10,11,13],[12,13,15]], k = 8 -> 13.",
+    "topic": "Binary Search",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Search over values rather than positions, counting how many are <= a candidate.",
+    "answer": "Binary search on the value range [min, max]; for each mid count elements <= mid in O(n) by walking from the bottom-left corner. Narrow to the smallest value whose count >= k. O(n log(max - min)) time, O(1) space (a heap is O(k log n))."
+  },
+  {
+    "id": "goldman-sachs-19",
+    "question": "Given an integer array nums (up to 10^5, values may be negative) and an integer k, return the length of the shortest non-empty contiguous subarray with sum at least k, or -1 if none exists. Example: [2,-1,2], k = 3 -> 3.",
+    "topic": "Monotonic Queue",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Negative numbers break the usual two-pointer window; work with prefix sums.",
+    "answer": "Compute prefix sums P and keep a deque of indices with increasing P. For each j, pop from the front while P[j] - P[front] >= k (recording j - front), and pop from the back while P[back] >= P[j]. O(n) time, O(n) space."
+  },
+  {
+    "id": "goldman-sachs-20",
+    "question": "A gambler starts with 3 dollars and bets 1 dollar on each toss of a fair coin, winning or losing 1 dollar per toss. He stops when he reaches 0 or 10 dollars. What is the probability that he reaches 10?",
+    "topic": "Probability",
+    "round": "Technical interview: CS fundamentals + puzzles",
+    "difficulty": "Hard",
+    "hint": "With a fair game, his expected wealth never changes.",
+    "answer": "By the martingale (fair-game) argument, 3 = 10 * p + 0 * (1 - p), so p = 3/10 = 0.3."
+  }
+]

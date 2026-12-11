@@ -1,0 +1,182 @@
+[
+  {
+    "id": "deloitte-01",
+    "question": "A train 150 metres long runs at 54 km/h. How many seconds does it take to pass a stationary pole?",
+    "topic": "Quantitative Aptitude",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Easy",
+    "hint": "Convert the speed into metres per second first.",
+    "answer": "54 km/h = 54 * 5/18 = 15 m/s, so the time is 150 / 15 = 10 seconds."
+  },
+  {
+    "id": "deloitte-02",
+    "question": "The price of an item is increased by 20% and then the new price is decreased by 20%. What is the net percentage change from the original price?",
+    "topic": "Quantitative Aptitude",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Easy",
+    "hint": "Successive percentage changes multiply; they do not simply add.",
+    "answer": "1.2 * 0.8 = 0.96, so the price falls by a net 4%."
+  },
+  {
+    "id": "deloitte-03",
+    "question": "Choose the correct verb: 'Neither of the candidates ___ selected for the final round.' (was / were)",
+    "topic": "Verbal Ability",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Easy",
+    "hint": "Look at what the subject 'neither' refers to grammatically.",
+    "answer": "'was'. 'Neither' is singular, so it takes a singular verb: 'Neither of the candidates was selected.'"
+  },
+  {
+    "id": "deloitte-04",
+    "question": "In the 'repeat the sentence' and 'sentence builds' sections of a spoken-English test like Versant, what is assessed, and how should you approach them?",
+    "topic": "Communication",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Easy",
+    "hint": "Think about listening accuracy, fluency and pronunciation.",
+    "answer": "These sections test listening comprehension, short-term memory, pronunciation and fluency. Listen fully before speaking, repeat at a natural pace with clear pronunciation, keep word order intact and avoid long pauses or self-corrections. If you miss a word, say the rest fluently rather than stopping."
+  },
+  {
+    "id": "deloitte-05",
+    "question": "What is the difference between a compiler and an interpreter? Give one language usually associated with each.",
+    "topic": "Technical Basics",
+    "round": "Technical + HR interview",
+    "difficulty": "Easy",
+    "hint": "Consider when translation happens and what is produced.",
+    "answer": "A compiler translates the whole program into machine code (or another target) before execution, reporting errors upfront and usually producing faster code, as in C or C++. An interpreter translates and executes statement by statement at runtime, which eases debugging but is usually slower, as in classic Python. Java uses both: compiled to bytecode, then interpreted or JIT-compiled by the JVM."
+  },
+  {
+    "id": "deloitte-06",
+    "question": "Introduce yourself in about one minute as you would at the start of a Deloitte interview.",
+    "topic": "HR",
+    "round": "Technical + HR interview",
+    "difficulty": "Easy",
+    "hint": "Structure it: present, past, future.",
+    "answer": "A strong introduction gives your name and degree, two or three highlights (a project, an internship or a leadership role) with one concrete result, your relevant strengths, and why consulting or technology at Deloitte is the next step. Keep it concise and confident, without reciting the resume."
+  },
+  {
+    "id": "deloitte-07",
+    "question": "A table Orders has 10 rows; the column discount is NULL in 4 of them. What do SELECT COUNT(*) FROM Orders and SELECT COUNT(discount) FROM Orders return?",
+    "topic": "DBMS & SQL",
+    "round": "Online test: basic coding / technical MCQs",
+    "difficulty": "Easy",
+    "hint": "Aggregate functions over a column treat NULLs specially.",
+    "answer": "COUNT(*) returns 10 because it counts rows; COUNT(discount) returns 6 because it ignores NULL values."
+  },
+  {
+    "id": "deloitte-08",
+    "question": "A can finish a job in 12 days and B in 18 days. Working together, how many days will they take?",
+    "topic": "Quantitative Aptitude",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Medium",
+    "hint": "Add their rates of work per day.",
+    "answer": "Combined rate = 1/12 + 1/18 = 3/36 + 2/36 = 5/36 per day, so the time is 36/5 = 7.2 days."
+  },
+  {
+    "id": "deloitte-09",
+    "question": "For Rs 10,000 at 10% per annum for 2 years, what is the compound interest (compounded annually), and how much more is it than the simple interest?",
+    "topic": "Quantitative Aptitude",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Medium",
+    "hint": "Compound interest earns interest on the first year's interest.",
+    "answer": "Amount = 10000 * 1.1^2 = 12100, so CI = Rs 2,100. SI = 10000 * 0.10 * 2 = Rs 2,000, so the difference is Rs 100."
+  },
+  {
+    "id": "deloitte-10",
+    "question": "GD topic: 'Artificial intelligence will create more jobs than it destroys.' How would you open and structure your contribution?",
+    "topic": "Group Discussion",
+    "round": "Group discussion or JAM (varies)",
+    "difficulty": "Medium",
+    "hint": "Show balance and use concrete examples rather than slogans.",
+    "answer": "A strong contribution opens by defining the scope, then presents both sides: automation of routine tasks versus new roles in AI, data, maintenance and upskilling, with examples. It then proposes a nuanced conclusion (outcomes depend on reskilling and policy), builds on others' points, invites quieter members and helps summarise, while avoiding interruptions and aggression."
+  },
+  {
+    "id": "deloitte-11",
+    "question": "GD topic: 'Work from home is better than working from the office.' What points would you raise, and how would you help the group reach a conclusion?",
+    "topic": "Group Discussion",
+    "round": "Group discussion or JAM (varies)",
+    "difficulty": "Medium",
+    "hint": "Consider several stakeholders: employees, employers, teams and productivity.",
+    "answer": "Cover employee flexibility, commute savings and wellbeing; employer cost savings and talent reach; and the downsides for collaboration, mentoring of freshers, isolation and blurred boundaries. Propose hybrid models as a synthesis. Good GD behaviour includes citing evidence, acknowledging others by name and summarising the consensus near the end."
+  },
+  {
+    "id": "deloitte-12",
+    "question": "Explain the four pillars of object-oriented programming with a simple real-world example for each.",
+    "topic": "OOP",
+    "round": "Technical + HR interview",
+    "difficulty": "Medium",
+    "hint": "Encapsulation, abstraction, inheritance and polymorphism each solve a different problem.",
+    "answer": "Encapsulation bundles data with methods and hides internals (a BankAccount with a private balance and deposit/withdraw methods). Abstraction exposes only essential behaviour (a Car's drive() hides engine details). Inheritance reuses and extends a base class (SavingsAccount extends Account). Polymorphism lets one interface take many forms (overriding area() in Circle and Square, or method overloading)."
+  },
+  {
+    "id": "deloitte-13",
+    "question": "What is normalization? Explain 1NF, 2NF and 3NF with a short example of a violation of each.",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR interview",
+    "difficulty": "Medium",
+    "hint": "Each normal form removes a specific type of redundancy or dependency.",
+    "answer": "Normalization organises tables to reduce redundancy and update anomalies. 1NF requires atomic values (no comma-separated phone numbers in one column). 2NF requires no partial dependency on part of a composite key (in (studentId, courseId) -> studentName, the name depends only on studentId). 3NF requires no transitive dependency (empId -> deptId -> deptName should be split into a Department table)."
+  },
+  {
+    "id": "deloitte-14",
+    "question": "Write (or describe) a professional email to your manager requesting two days of leave next week, including what a good structure looks like.",
+    "topic": "Communication",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Medium",
+    "hint": "Think subject line, purpose, details, coverage and courtesy.",
+    "answer": "A good email has a clear subject (e.g. 'Leave request: 12-13 March'), a polite greeting, the dates and a brief reason, assurance that work is covered (handover or colleague), availability for urgent matters, and a courteous close. It should be concise, error-free and professional in tone."
+  },
+  {
+    "id": "deloitte-15",
+    "question": "Why do you want to join Deloitte, and are you comfortable with relocation, shifts and client-facing work?",
+    "topic": "HR",
+    "round": "Technical + HR interview",
+    "difficulty": "Medium",
+    "hint": "Show you understand the consulting model and are flexible.",
+    "answer": "A strong answer references Deloitte's service lines (consulting, technology, risk advisory), the variety of client exposure and the learning culture, and ties them to your goals. It honestly confirms flexibility on location and shifts and gives an example of handling stakeholders or communicating with non-technical people."
+  },
+  {
+    "id": "deloitte-16",
+    "question": "Two cards are drawn at random from a standard 52-card deck without replacement. What is the probability that both are aces?",
+    "topic": "Probability",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Medium",
+    "hint": "Multiply the probability of the first ace by the conditional probability of the second.",
+    "answer": "(4/52) * (3/51) = 12/2652 = 1/221."
+  },
+  {
+    "id": "deloitte-17",
+    "question": "In how many distinct ways can the letters of the word LEADER be arranged so that all the vowels are together?",
+    "topic": "Permutations & Combinations",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Hard",
+    "hint": "Treat the vowel group as one unit, then remember the repeated letter inside it.",
+    "answer": "Vowels E, A, E form one block, giving 4 units (block, L, D, R) arranged in 4! = 24 ways; inside, E, A, E arrange in 3!/2! = 3 ways, so the total is 24 * 3 = 72."
+  },
+  {
+    "id": "deloitte-18",
+    "question": "Table Employee(id, name, salary, managerId), where managerId references another employee's id. Write a SQL query to list the names of employees who earn more than their managers.",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR interview",
+    "difficulty": "Hard",
+    "hint": "The table must be compared with itself.",
+    "answer": "SELECT e.name FROM Employee e JOIN Employee m ON e.managerId = m.id WHERE e.salary > m.salary; the self join pairs each employee with their manager row, and the inner join automatically excludes employees without a manager."
+  },
+  {
+    "id": "deloitte-19",
+    "question": "Pipe A fills a tank in 10 hours and pipe B fills it in 15 hours, while pipe C empties the full tank in 20 hours. If all three are opened together on an empty tank, how long does it take to fill?",
+    "topic": "Quantitative Aptitude",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Hard",
+    "hint": "Add the filling rates and subtract the emptying rate.",
+    "answer": "Net rate = 1/10 + 1/15 - 1/20 = (6 + 4 - 3)/60 = 7/60 per hour, so the time is 60/7, about 8.57 hours (8 hours 34 minutes)."
+  },
+  {
+    "id": "deloitte-20",
+    "question": "Six people A, B, C, D, E and F sit in a row of six seats. B and C must sit next to each other, and A must not sit at either end. How many arrangements are possible?",
+    "topic": "Logical Reasoning",
+    "round": "Online test: aptitude, reasoning, verbal",
+    "difficulty": "Hard",
+    "hint": "Count arrangements with B and C together first, then remove those that place A at an end.",
+    "answer": "With B and C as one block: 5! * 2 = 240. A at a specific end: the remaining 4 units arrange in 4! * 2 = 48 ways, so 96 for both ends. The answer is 240 - 96 = 144."
+  }
+]

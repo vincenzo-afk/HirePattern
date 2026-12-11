@@ -1,0 +1,182 @@
+[
+  {
+    "id": "oracle-01",
+    "question": "Explain the differences between DELETE, TRUNCATE and DROP in SQL (what they remove, rollback behaviour, triggers and speed).",
+    "topic": "DBMS & SQL",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Easy",
+    "hint": "Consider rows versus structure, and DML versus DDL.",
+    "answer": "DELETE is DML: it removes chosen rows (with WHERE), fires triggers and can be rolled back. TRUNCATE is DDL: it removes all rows quickly by deallocating storage and keeps the structure; in Oracle it commits implicitly and cannot be rolled back. DROP removes the table itself, including structure, indexes and data (in Oracle it may go to the recycle bin)."
+  },
+  {
+    "id": "oracle-02",
+    "question": "Describe the typical states of a process (new, ready, running, waiting/blocked, terminated) and the events that cause each transition.",
+    "topic": "Operating Systems",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Easy",
+    "hint": "Think about what the scheduler and I/O do to a process.",
+    "answer": "New -> ready when admitted; ready -> running when dispatched by the scheduler; running -> ready on preemption or time-slice expiry; running -> waiting on I/O or event wait; waiting -> ready when the event completes; running -> terminated on exit."
+  },
+  {
+    "id": "oracle-03",
+    "question": "Given a sorted integer array (up to 3*10^4), remove duplicates in place so that each unique value appears once, and return the number of unique values k (the first k slots hold them). Example: [0,0,1,1,1,2,2,3,3,4] -> 5.",
+    "topic": "Arrays",
+    "round": "Online assessment: aptitude + CS MCQs + coding",
+    "difficulty": "Easy",
+    "hint": "A slow pointer marks where the next unique value should go.",
+    "answer": "Keep a write index; for each element that differs from the last written value, write it and advance. O(n) time, O(1) space."
+  },
+  {
+    "id": "oracle-04",
+    "question": "A car travels from city X to city Y at 60 km/h and returns along the same route at 40 km/h. What is the average speed for the round trip?",
+    "topic": "Quantitative Aptitude",
+    "round": "Online assessment: aptitude + CS MCQs + coding",
+    "difficulty": "Easy",
+    "hint": "Average speed is total distance over total time, not the average of the speeds.",
+    "answer": "For equal distances the harmonic mean applies: 2 * 60 * 40 / (60 + 40) = 4800 / 100 = 48 km/h."
+  },
+  {
+    "id": "oracle-05",
+    "question": "Why do you want to work at Oracle, and where do you see yourself in a few years?",
+    "topic": "HR",
+    "round": "HR / managerial round",
+    "difficulty": "Easy",
+    "hint": "Tie Oracle's products to your interests and give a realistic growth path.",
+    "answer": "A strong answer mentions Oracle's areas such as databases, Oracle Cloud Infrastructure and enterprise applications, and connects them to your coursework or projects (e.g. DBMS or cloud). It outlines a realistic path of deepening technical expertise and taking on ownership without sounding scripted."
+  },
+  {
+    "id": "oracle-06",
+    "question": "Implement a FIFO queue using only two stacks, supporting push, pop, peek and empty. What is the complexity of each operation?",
+    "topic": "Stacks & Queues",
+    "round": "Technical interview: DSA",
+    "difficulty": "Easy",
+    "hint": "One stack receives elements, the other serves them.",
+    "answer": "Push onto an input stack; for pop or peek, if the output stack is empty move all elements from input to output (reversing the order), then pop or peek from output. Each element moves at most once, so operations are amortized O(1) (worst case O(n) for a single pop), with O(n) space."
+  },
+  {
+    "id": "oracle-07",
+    "question": "What do the ACID properties of a database transaction mean? Give a one-line example for each using a bank transfer.",
+    "topic": "DBMS & SQL",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Easy",
+    "hint": "Atomicity, consistency, isolation, durability.",
+    "answer": "Atomicity: the debit and credit both happen or neither does. Consistency: the transfer keeps constraints valid, such as total money conserved and no disallowed negative balance. Isolation: concurrent transfers do not see each other's partial state. Durability: once committed, the transfer survives a crash (via logs)."
+  },
+  {
+    "id": "oracle-08",
+    "question": "Table Person(id INT PRIMARY KEY, email VARCHAR). Write SQL to delete duplicate emails, keeping only the row with the smallest id for each email.",
+    "topic": "DBMS & SQL",
+    "round": "Online assessment: aptitude + CS MCQs + coding",
+    "difficulty": "Medium",
+    "hint": "Compare the table with itself, or rank rows within each email group.",
+    "answer": "MySQL: DELETE p1 FROM Person p1 JOIN Person p2 ON p1.email = p2.email AND p1.id > p2.id. Portable alternative: DELETE FROM Person WHERE id NOT IN (SELECT MIN(id) FROM Person GROUP BY email) (MySQL needs this wrapped in a derived table), or ROW_NUMBER() OVER (PARTITION BY email ORDER BY id) keeping rank 1."
+  },
+  {
+    "id": "oracle-09",
+    "question": "What is a deadlock? State the four necessary (Coffman) conditions and describe one technique each for prevention, avoidance and detection.",
+    "topic": "Operating Systems",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Medium",
+    "hint": "All four conditions must hold at the same time.",
+    "answer": "A deadlock is a set of processes each waiting for a resource held by another. The conditions are mutual exclusion, hold and wait, no preemption, and circular wait. Prevention breaks a condition (e.g. a global lock ordering stops circular wait); avoidance uses the Banker's algorithm to grant only safe-state requests; detection finds cycles in a wait-for graph and recovers by aborting or preempting."
+  },
+  {
+    "id": "oracle-10",
+    "question": "Three processes arrive at time 0 in the order P1, P2, P3 with CPU bursts 24, 3 and 3 ms. Compute the average waiting time under FCFS and under non-preemptive SJF.",
+    "topic": "Operating Systems",
+    "round": "Online assessment: aptitude + CS MCQs + coding",
+    "difficulty": "Medium",
+    "hint": "Waiting time is how long each process sits before it runs (all arrive at 0).",
+    "answer": "FCFS waits are 0, 24 and 27, averaging 51/3 = 17 ms. SJF runs P2, P3, P1 with waits 0, 3 and 6 for an average of 9/3 = 3 ms, showing the convoy effect in FCFS."
+  },
+  {
+    "id": "oracle-11",
+    "question": "Why do databases use B+ trees for indexes rather than binary search trees or hash tables? When would an index not be used by a query?",
+    "topic": "DBMS & SQL",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Medium",
+    "hint": "Think about disk blocks, range queries and selectivity.",
+    "answer": "B+ trees have high fan-out, so the tree is shallow and needs few disk I/Os; all keys sit in linked leaves, which makes range scans and ORDER BY efficient (hash indexes only help equality lookups). An index may be skipped when the predicate is not selective, when a function is applied to the column (e.g. UPPER(name) without a function-based index), with a leading-wildcard LIKE '%x', or with implicit type conversion."
+  },
+  {
+    "id": "oracle-12",
+    "question": "Given the root of a binary search tree (up to 10^4 nodes) and k, return the k-th smallest value.",
+    "topic": "Trees",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Which traversal visits BST values in sorted order?",
+    "answer": "In-order traversal (iteratively with a stack), counting visited nodes and stopping at the k-th. O(h + k) time, O(h) space; augmenting nodes with subtree sizes allows O(h) queries under frequent updates."
+  },
+  {
+    "id": "oracle-13",
+    "question": "Given the heads of two singly linked lists (up to 3*10^4 nodes each) that may merge into a common tail, return the node where they intersect, or null, using O(1) extra memory.",
+    "topic": "Linked Lists",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Equalise the distance each pointer travels.",
+    "answer": "Run two pointers; when one reaches the end, redirect it to the other list's head. They meet at the intersection after at most m + n steps, or both reach null together if there is none. O(m+n) time, O(1) space."
+  },
+  {
+    "id": "oracle-14",
+    "question": "Explain the transaction isolation levels (read uncommitted, read committed, repeatable read, serializable) and which of dirty reads, non-repeatable reads and phantom reads each prevents.",
+    "topic": "DBMS & SQL",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Medium",
+    "hint": "Each stronger level blocks one more anomaly.",
+    "answer": "Read uncommitted allows all three anomalies. Read committed prevents dirty reads (Oracle's default). Repeatable read also prevents non-repeatable reads, though phantoms are possible under the SQL standard. Serializable prevents all three. Stronger isolation reduces concurrency, implemented via locking or MVCC snapshots."
+  },
+  {
+    "id": "oracle-15",
+    "question": "Explain your main project's database design: the key tables, relationships, indexes and one query you optimised. What would change at 100x the data?",
+    "topic": "Project Depth",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Medium",
+    "hint": "Interviewers look for reasoning behind schema and indexing choices.",
+    "answer": "A strong answer sketches the ER model and normal form, justifies keys and indexes by access patterns, and walks through one slow query with its execution plan and the fix (index, rewrite or denormalisation). It discusses scaling options such as partitioning, read replicas, caching and archiving."
+  },
+  {
+    "id": "oracle-16",
+    "question": "Given an array containing only 0s, 1s and 2s (up to 300 elements), sort it in place in one pass with O(1) extra space. Example: [2,0,2,1,1,0] -> [0,0,1,1,2,2].",
+    "topic": "Arrays",
+    "round": "Online assessment: aptitude + CS MCQs + coding",
+    "difficulty": "Medium",
+    "hint": "Maintain three regions with three pointers.",
+    "answer": "Dutch national flag: pointers low, mid, high; a 0 at mid is swapped to low (advance both), a 1 just advances mid, and a 2 is swapped with high (decrement high, keep mid). O(n) time, O(1) space."
+  },
+  {
+    "id": "oracle-17",
+    "question": "Return the number of distinct ways to place n queens on an n x n chessboard (1 <= n <= 9) so that no two attack each other. Example: n = 4 -> 2.",
+    "topic": "Backtracking",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Place one queen per row and track which columns and diagonals are taken.",
+    "answer": "Backtrack row by row using sets (or bitmasks) for columns, r - c diagonals and r + c anti-diagonals, counting complete placements. Pruning keeps it practical; the worst case is about O(n!) time, with O(n) space."
+  },
+  {
+    "id": "oracle-18",
+    "question": "Solve the bounded-buffer producer-consumer problem with semaphores: give pseudo-code for the producer and the consumer with a buffer of size N, and explain why the order of wait operations matters.",
+    "topic": "Operating Systems",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Hard",
+    "hint": "You need one semaphore for mutual exclusion and two for counting.",
+    "answer": "Use empty = N, full = 0 and mutex = 1. Producer: wait(empty); wait(mutex); add item; signal(mutex); signal(full). Consumer: wait(full); wait(mutex); remove item; signal(mutex); signal(empty). Waiting on mutex before empty/full can deadlock, because a producer holding the mutex on a full buffer blocks the consumer that would free a slot."
+  },
+  {
+    "id": "oracle-19",
+    "question": "Given a connected undirected weighted graph with V vertices and E edges (V up to 10^4), find the total weight of a minimum spanning tree using Kruskal's algorithm, and explain the data structure that makes it efficient.",
+    "topic": "Graphs",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Process edges from cheapest upward and skip any that would form a cycle.",
+    "answer": "Sort edges by weight and add each edge whose endpoints are in different components, tracked with a disjoint-set union using path compression and union by rank; stop after V-1 edges. O(E log E) time for sorting (DSU operations are nearly O(1)), O(V) space."
+  },
+  {
+    "id": "oracle-20",
+    "question": "Design a normalized (3NF) schema for a library system with members, books (multiple copies), authors (many-to-many with books) and loans, then write a SQL query listing members with overdue loans (due date passed, not returned) and the number of days overdue.",
+    "topic": "DBMS & SQL",
+    "round": "Technical interview: DBMS, OS, OOP",
+    "difficulty": "Hard",
+    "hint": "Separate a book's title-level data from its physical copies.",
+    "answer": "Tables: Member(id, name), Book(id, title, isbn), Author(id, name), BookAuthor(bookId, authorId), Copy(id, bookId), Loan(id, copyId, memberId, issueDate, dueDate, returnDate). Query: SELECT m.name, b.title, CURRENT_DATE - l.dueDate AS daysOverdue FROM Loan l JOIN Member m ON m.id = l.memberId JOIN Copy c ON c.id = l.copyId JOIN Book b ON b.id = c.bookId WHERE l.returnDate IS NULL AND l.dueDate < CURRENT_DATE (in Oracle, TRUNC(SYSDATE) - l.dueDate). Index Loan(returnDate, dueDate) and the foreign keys for performance."
+  }
+]

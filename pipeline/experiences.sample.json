@@ -1,0 +1,6 @@
+[
+  {"company": "Zoho", "text": "Round 1 had C output questions on pointer arithmetic and printf. Round 3: design a railway booking system."},
+  {"company": "Zoho", "text": "Lots of pointer and malloc questions, then a puzzle. Advanced round: booking system with classes."},
+  {"company": "TCS", "text": "NQT had aptitude (percentage, time and work) and reasoning puzzles. Interview asked OOP inheritance and SQL joins."},
+  {"company": "TCS", "text": "Aptitude was tough. Coding: array rotation. Interview: explain polymorphism and normalization."}
+]

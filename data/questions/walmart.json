@@ -1,0 +1,182 @@
+[
+  {
+    "id": "walmart-01",
+    "question": "Given two strings s and t (lengths up to 5*10^4, lowercase letters), return true if t is an anagram of s. Example: 'anagram', 'nagaram' -> true.",
+    "topic": "Hashing",
+    "round": "Online coding assessment",
+    "difficulty": "Easy",
+    "hint": "Equal letter counts are all you need.",
+    "answer": "Count characters of s in a 26-size array, decrement for t, and check that every count is 0 (lengths must match). O(n) time, O(1) space."
+  },
+  {
+    "id": "walmart-02",
+    "question": "Merge two sorted singly linked lists (up to 50 nodes each) into one sorted list by splicing their nodes, and return the head.",
+    "topic": "Linked Lists",
+    "round": "Technical interview: DSA",
+    "difficulty": "Easy",
+    "hint": "A dummy head node simplifies edge cases.",
+    "answer": "Use a dummy node and a tail pointer; repeatedly attach the smaller head and advance, then attach whatever list remains. O(m+n) time, O(1) extra space."
+  },
+  {
+    "id": "walmart-03",
+    "question": "Given two integer arrays (up to 1000 elements each), return their intersection where each element appears as many times as it occurs in both. Example: [1,2,2,1], [2,2] -> [2,2].",
+    "topic": "Hashing",
+    "round": "Online coding assessment",
+    "difficulty": "Easy",
+    "hint": "Count one array, then consume counts while scanning the other.",
+    "answer": "Build a frequency map of the smaller array; for each element of the other, if its count is positive, add it to the result and decrement. O(m+n) time, O(min(m,n)) space (sorting with two pointers works if extra space is tight)."
+  },
+  {
+    "id": "walmart-04",
+    "question": "Why Walmart Global Tech? What interests you about engineering for retail at large scale?",
+    "topic": "Behavioral",
+    "round": "Hiring manager round",
+    "difficulty": "Easy",
+    "hint": "Connect scale-related problems to your interests.",
+    "answer": "A strong answer mentions problems such as supply chain and inventory at massive scale, e-commerce traffic peaks, pricing and personalisation, and links them to a project or interest. It shows customer focus and eagerness to work on systems with real-world impact."
+  },
+  {
+    "id": "walmart-05",
+    "question": "Briefly explain the SOLID principles with a one-line example of each.",
+    "topic": "Design Principles",
+    "round": "Technical interview: CS fundamentals + design",
+    "difficulty": "Easy",
+    "hint": "Five letters, each a guideline for maintainable classes.",
+    "answer": "S: single responsibility, e.g. separate InvoicePrinter from InvoiceCalculator. O: open/closed, adding a new DiscountStrategy without editing existing code. L: Liskov substitution, a subclass must work wherever its base is expected. I: interface segregation, prefer small interfaces like Printable over one fat interface. D: dependency inversion, depend on a PaymentGateway interface rather than a concrete class."
+  },
+  {
+    "id": "walmart-06",
+    "question": "Design the classes for a store inventory management system: products, stock across multiple warehouses, reserving stock when an order is placed, releasing on cancellation, and low-stock alerts.",
+    "topic": "Low-Level Design",
+    "round": "Technical interview: CS fundamentals + design",
+    "difficulty": "Medium",
+    "hint": "Separate the catalog, stock levels and event notifications.",
+    "answer": "Entities: Product, Warehouse, InventoryItem(productId, warehouseId, available, reserved), Order; an InventoryService with reserve/commit/release operations made atomic (per-item locks or optimistic versioning) and a warehouse-selection strategy. Low-stock alerts use the Observer pattern triggered when available falls below a threshold. Discuss idempotent reservations and expiring abandoned reservations."
+  },
+  {
+    "id": "walmart-07",
+    "question": "Design a shopping cart with pluggable promotions: percentage off a product, buy-one-get-one-free, and flat discount on carts above a threshold. Show how a new promotion type can be added without modifying existing code and how conflicts between promotions are resolved.",
+    "topic": "Low-Level Design",
+    "round": "Technical interview: CS fundamentals + design",
+    "difficulty": "Medium",
+    "hint": "Encapsulate each promotion behind a common interface.",
+    "answer": "Classes: Cart, CartItem, Product and a Promotion interface with isApplicable(cart) and apply(cart) returning a discount; concrete PercentageOff, BuyOneGetOne and CartThreshold implementations. A PricingEngine applies promotions using a configurable policy (priority order, best single offer, or stacking rules). This follows the Strategy pattern and the open/closed principle; use money types instead of floats."
+  },
+  {
+    "id": "walmart-08",
+    "question": "Given an integer array nums (length up to 10^5), return an array where each element is the product of all other elements, without using division, in O(n) time. Example: [1,2,3,4] -> [24,12,8,6].",
+    "topic": "Arrays",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Each answer is a product of everything to the left times everything to the right.",
+    "answer": "First pass stores prefix products in the output array; second pass from the right multiplies by a running suffix product. O(n) time, O(1) extra space besides the output."
+  },
+  {
+    "id": "walmart-09",
+    "question": "Given an array where nums[i] is the maximum jump length from index i (length up to 10^4), determine whether you can reach the last index from index 0. Example: [2,3,1,1,4] -> true; [3,2,1,0,4] -> false.",
+    "topic": "Greedy",
+    "round": "Online coding assessment",
+    "difficulty": "Medium",
+    "hint": "Track the furthest index reachable so far.",
+    "answer": "Scan left to right maintaining reach = max(reach, i + nums[i]); if i ever exceeds reach return false, and return true once reach >= n-1. O(n) time, O(1) space."
+  },
+  {
+    "id": "walmart-10",
+    "question": "Given a string s (length up to 300) and a dictionary of words, determine whether s can be segmented into a sequence of dictionary words. Example: 'applepenapple', ['apple','pen'] -> true.",
+    "topic": "Dynamic Programming",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Ask whether each prefix of s is segmentable.",
+    "answer": "dp[i] is true if some j < i has dp[j] true and s[j:i] in the dictionary set, with dp[0] = true; limit j by the maximum word length. O(n^2) substring checks (each costing up to O(n) to hash), O(n) space."
+  },
+  {
+    "id": "walmart-11",
+    "question": "Given an integer array (up to 10^5) and k, return the k most frequent elements (any order; the answer is unique). Example: [1,1,1,2,2,3], k = 2 -> [1,2].",
+    "topic": "Heaps / Bucket Sort",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Frequencies are bounded by n, which allows a linear-time bucketing approach.",
+    "answer": "Count frequencies with a hash map, place values into buckets indexed by frequency (0..n), and collect from the highest bucket down until k elements are gathered. O(n) time, O(n) space (a size-k min-heap gives O(n log k))."
+  },
+  {
+    "id": "walmart-12",
+    "question": "Given an array of positive integers (up to 200 elements, each up to 100), determine whether it can be split into two subsets with equal sums. Example: [1,5,11,5] -> true.",
+    "topic": "Dynamic Programming",
+    "round": "Technical interview: DSA",
+    "difficulty": "Medium",
+    "hint": "Reduce it to finding a subset with a specific target sum.",
+    "answer": "If the total is odd return false; otherwise run subset-sum DP for target = total/2 using a boolean array iterated backwards for each number (or a bitset). O(n * sum) time, O(sum) space."
+  },
+  {
+    "id": "walmart-13",
+    "question": "Design a vending machine that accepts coins and notes, lets users select a product, dispenses it with change, and handles cancellation and out-of-stock items.",
+    "topic": "Low-Level Design",
+    "round": "Technical interview: CS fundamentals + design",
+    "difficulty": "Medium",
+    "hint": "The machine's behaviour depends heavily on what state it is in.",
+    "answer": "Use the State pattern with Idle, HasMoney, Dispensing and OutOfService states behind a VendingMachineState interface, along with Inventory, Product and Denomination classes. The change-making step (greedy for canonical denominations, otherwise DP) must check feasibility before dispensing and refund otherwise; also make transactions thread-safe and log them."
+  },
+  {
+    "id": "walmart-14",
+    "question": "Tell me about a time you identified and fixed a production issue or improved an inefficient process. What was the impact?",
+    "topic": "Behavioral",
+    "round": "Hiring manager round",
+    "difficulty": "Medium",
+    "hint": "Quantify the before and after.",
+    "answer": "A strong STAR answer describes the symptom and its business impact, how you investigated (logs, metrics, reproduction), the root cause and fix, and measurable results (latency, error rate, hours saved). It ends with a preventive step such as monitoring, tests or a runbook."
+  },
+  {
+    "id": "walmart-15",
+    "question": "There are n gas stations on a circular route (n up to 10^5) with gas[i] fuel available and cost[i] fuel needed to reach the next station. Starting with an empty tank, return the starting index that lets you complete the circuit once, or -1 (the answer is unique if it exists).",
+    "topic": "Greedy",
+    "round": "Online coding assessment",
+    "difficulty": "Medium",
+    "hint": "If the total gas is at least the total cost, a valid start exists; find where the running tank fails.",
+    "answer": "Track the total surplus and a running tank; whenever the tank goes negative at i, set start = i+1 and reset the tank to 0. Return start if total gas - total cost >= 0, else -1. O(n) time, O(1) space."
+  },
+  {
+    "id": "walmart-16",
+    "question": "Given an m x n integer matrix (m, n <= 200), return the length of the longest strictly increasing path moving in four directions (no diagonals, no wrap-around). Example: [[9,9,4],[6,6,8],[2,1,1]] -> 4 (1-2-6-9).",
+    "topic": "Graphs / DP",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Strictly increasing paths cannot form cycles, so results can be cached.",
+    "answer": "DFS from every cell with memoization: memo[r][c] = 1 + max over larger neighbours. Each cell is computed once, giving O(m*n) time and space (topological peeling by out-degree is an alternative)."
+  },
+  {
+    "id": "walmart-17",
+    "question": "Design a notification service that sends order updates via email, SMS and push. It must support user channel preferences, templates, retries with backoff on provider failure, fallback to another channel, and rate limiting per user.",
+    "topic": "Low-Level Design",
+    "round": "Technical interview: CS fundamentals + design",
+    "difficulty": "Hard",
+    "hint": "Decouple producing a notification from delivering it.",
+    "answer": "Components: a NotificationRequest, a PreferenceService, a TemplateEngine and a Channel interface (EmailChannel, SmsChannel, PushChannel) with provider adapters; a dispatcher consumes from a queue. Retries use exponential backoff with a dead-letter queue, fallback follows a per-user channel order, and idempotency keys prevent duplicate sends. Mention a per-user rate limiter, delivery-status tracking and the Strategy, Factory and Observer patterns."
+  },
+  {
+    "id": "walmart-18",
+    "question": "A car with startFuel litres travels to a target T miles away, burning 1 litre per mile. Stations (position_i, fuel_i) are sorted by position (up to 500). Return the minimum number of refuelling stops to reach the target, or -1 if impossible. Example: target = 100, startFuel = 10, stations = [[10,60],[20,30],[30,30],[60,40]] -> 2.",
+    "topic": "Heaps / Greedy",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Drive as far as you can, and only decide to 'have stopped' at a passed station when you need fuel.",
+    "answer": "Move forward adding every reachable station's fuel to a max-heap; when the fuel cannot reach the next station or target, pop the largest fuel (counting a stop), returning -1 if the heap is empty. O(n log n) time, O(n) space."
+  },
+  {
+    "id": "walmart-19",
+    "question": "Given n servers (up to 10^5) connected by undirected connections, return all critical connections: edges whose removal disconnects some servers from others.",
+    "topic": "Graphs",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Look for edges that no back edge spans in a DFS tree.",
+    "answer": "Tarjan's bridge-finding algorithm: DFS assigning discovery times and low-links (the lowest discovery time reachable via back edges); an edge (u, v) is a bridge if low[v] > disc[u]. O(V+E) time and space (use iterative DFS to avoid deep recursion)."
+  },
+  {
+    "id": "walmart-20",
+    "question": "Given a string s (length up to 2000), return the minimum number of cuts needed to partition it so that every substring is a palindrome. Example: 'aab' -> 1 ('aa' | 'b').",
+    "topic": "Dynamic Programming",
+    "round": "Technical interview: DSA",
+    "difficulty": "Hard",
+    "hint": "Precompute which substrings are palindromes, then optimise cuts over prefixes.",
+    "answer": "Build isPal[i][j] with DP; then cuts[j] = 0 if s[0..j] is a palindrome, else the min of cuts[i-1] + 1 over i with isPal[i][j]. O(n^2) time and space (O(n) space with centre expansion updating cuts directly)."
+  }
+]

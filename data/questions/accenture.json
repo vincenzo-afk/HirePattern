@@ -1,0 +1,182 @@
+[
+  {
+    "id": "accenture-01",
+    "question": "Statement: \"Use our toothpaste for whiter teeth.\" Assumption I: People want whiter teeth. Assumption II: No other toothpaste whitens teeth. Which assumption is implicit?",
+    "topic": "Abstract & critical reasoning",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Medium",
+    "hint": "An implicit assumption must be true for the statement to make sense.",
+    "answer": "Only I is implicit. The advertisement assumes people want whiter teeth, but it does not need other toothpastes to be ineffective."
+  },
+  {
+    "id": "accenture-02",
+    "question": "Find the next number: 3, 7, 15, 31, 63, ?",
+    "topic": "Aptitude",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Easy",
+    "hint": "Look at how each term relates to the previous one.",
+    "answer": "127. Each term is double the previous plus 1: 63 x 2 + 1 = 127."
+  },
+  {
+    "id": "accenture-03",
+    "question": "What is the output of this pseudocode?\nInteger i, s = 0\nfor (i = 1 to 10)\n    if (i mod 3 == 0)\n        continue\n    end if\n    s = s + i\nend for\nprint s",
+    "topic": "Pseudocode output MCQs",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Medium",
+    "hint": "Find which values of i are skipped.",
+    "answer": "37. The sum 1 to 10 is 55; skipping 3, 6 and 9 removes 18, leaving 37."
+  },
+  {
+    "id": "accenture-04",
+    "question": "What is the output of this pseudocode? (/ is integer division)\nInteger a = 7, b = 2\na = a mod b + a / b\nprint a",
+    "topic": "Pseudocode & Output Prediction",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Easy",
+    "hint": "Evaluate the remainder and the quotient separately.",
+    "answer": "4. 7 mod 2 = 1 and 7 / 2 = 3, so a = 4."
+  },
+  {
+    "id": "accenture-05",
+    "question": "What is the output of this pseudocode? (/ is integer division)\nInteger f(Integer n)\n    if (n == 0)\n        return 0\n    return (n mod 10) + f(n / 10)\nend function\nprint f(4721)",
+    "topic": "Pseudocode & Output Prediction",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Medium",
+    "hint": "Each call strips off the last digit.",
+    "answer": "14. The function returns the sum of digits: 1 + 2 + 7 + 4 = 14."
+  },
+  {
+    "id": "accenture-06",
+    "question": "Explain what happens, step by step, when you type https://www.example.com into a browser and press Enter.",
+    "topic": "Networking & security basics",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Hard",
+    "hint": "Think DNS, TCP, TLS, HTTP and rendering.",
+    "answer": "The browser checks caches, then resolves the domain to an IP address through DNS. It opens a TCP connection (three-way handshake) to port 443, performs a TLS handshake to verify the certificate and agree on keys, and sends an HTTP GET request. The server responds with HTML, and the browser parses it, fetches CSS, JS and images, and renders the page."
+  },
+  {
+    "id": "accenture-07",
+    "question": "What is the difference between symmetric and asymmetric encryption? Where is each used?",
+    "topic": "Networking & security basics",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Medium",
+    "hint": "Count the keys involved.",
+    "answer": "Symmetric encryption uses one shared secret key for both encryption and decryption (AES) and is fast, used for bulk data. Asymmetric encryption uses a public/private key pair (RSA, ECC) and is slower, used for key exchange and digital signatures. HTTPS uses asymmetric cryptography to set up a symmetric session key."
+  },
+  {
+    "id": "accenture-08",
+    "question": "What is the difference between HTTP and HTTPS, and which default ports do they use?",
+    "topic": "Computer Networks",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Easy",
+    "hint": "Think about what the 'S' adds.",
+    "answer": "HTTPS is HTTP over TLS, which encrypts traffic and authenticates the server through certificates, protecting against eavesdropping and tampering. HTTP uses port 80 by default and HTTPS uses port 443."
+  },
+  {
+    "id": "accenture-09",
+    "question": "Explain IaaS, PaaS and SaaS with one example of each.",
+    "topic": "Cloud service models (IaaS/PaaS/SaaS)",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Easy",
+    "hint": "Think about how much of the stack the customer manages.",
+    "answer": "IaaS provides virtual machines, storage and networks while you manage the OS and apps (AWS EC2). PaaS provides a managed runtime where you just deploy code (Google App Engine, Azure App Service). SaaS delivers a complete application over the internet (Gmail, Salesforce)."
+  },
+  {
+    "id": "accenture-10",
+    "question": "What are the public, private and hybrid cloud deployment models?",
+    "topic": "Cloud Fundamentals",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Easy",
+    "hint": "Think about who owns and shares the infrastructure.",
+    "answer": "A public cloud is shared infrastructure run by a provider and offered to many customers. A private cloud is dedicated to one organisation, on-premises or hosted. A hybrid cloud combines both, so sensitive workloads can stay private while others use public capacity."
+  },
+  {
+    "id": "accenture-11",
+    "question": "What is virtualization, and what is the difference between Type 1 and Type 2 hypervisors?",
+    "topic": "Cloud Fundamentals",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Medium",
+    "hint": "Consider what the hypervisor runs on.",
+    "answer": "Virtualization lets multiple virtual machines share one physical machine, each with its own OS. A Type 1 (bare-metal) hypervisor runs directly on hardware (VMware ESXi, Hyper-V) and is used in data centres. A Type 2 hypervisor runs on a host OS (VirtualBox) and is used mainly on desktops."
+  },
+  {
+    "id": "accenture-12",
+    "question": "What is the difference between vertical scaling, horizontal scaling and elasticity?",
+    "topic": "Cloud Fundamentals",
+    "round": "Cognitive + Technical Assessment (MCQ)",
+    "difficulty": "Medium",
+    "hint": "Bigger machine versus more machines.",
+    "answer": "Vertical scaling adds resources (CPU, RAM) to one machine and has a hardware limit. Horizontal scaling adds more machines behind a load balancer and suits stateless services. Elasticity is automatically scaling resources up and down with demand, such as auto-scaling groups in the cloud."
+  },
+  {
+    "id": "accenture-13",
+    "question": "Given an array of N integers, return the absolute difference between the sum of elements at even indices and the sum of elements at odd indices (0-based). Example: [1, 2, 3, 4, 5] -> |9 - 6| = 3.",
+    "topic": "Basic Coding",
+    "round": "Coding (2 problems)",
+    "difficulty": "Easy",
+    "hint": "Use a single loop and check the index parity.",
+    "answer": "Loop over the array, adding arr[i] to evenSum if i is even and to oddSum otherwise, then return |evenSum - oddSum|. O(N) time, O(1) space."
+  },
+  {
+    "id": "accenture-14",
+    "question": "Given a string, replace each letter with the next letter in the alphabet (z becomes a, Z becomes A), keeping case and leaving other characters unchanged. Example: \"Zebra-1\" -> \"Afcsb-1\".",
+    "topic": "Basic Coding",
+    "round": "Coding (2 problems)",
+    "difficulty": "Medium",
+    "hint": "Handle 'z' and 'Z' separately or use modulo 26.",
+    "answer": "For each character, if it is lowercase compute (c - 'a' + 1) mod 26 + 'a'; if uppercase do the same with 'A'; otherwise keep it. O(N) time."
+  },
+  {
+    "id": "accenture-15",
+    "question": "Given N (up to 10^12), count how many integers from 1 to N have exactly three divisors. Example: N = 50 -> 4 (4, 9, 25, 49).",
+    "topic": "Basic Coding",
+    "round": "Coding (2 problems)",
+    "difficulty": "Hard",
+    "hint": "Think about which numbers have exactly three divisors.",
+    "answer": "Only squares of primes have exactly three divisors (1, p, p^2). So count primes p with p^2 <= N using a sieve up to sqrt(N) (10^6 here). O(sqrt N log log sqrt N) time."
+  },
+  {
+    "id": "accenture-16",
+    "question": "Listen to this passage and summarise it in two sentences: \"Many companies now let employees work from home for part of the week. Workers save commuting time and report better focus, but managers worry about collaboration and team culture. Some firms are trying fixed office days to balance both concerns.\"",
+    "topic": "Spoken English: repeat & summarize",
+    "round": "Communication Assessment",
+    "difficulty": "Hard",
+    "hint": "Capture the main idea, the two sides, and the outcome.",
+    "answer": "Model summary: Many companies now allow partial work from home, which saves commuting time and helps focus but raises concerns about collaboration. To balance this, some firms are introducing fixed office days. A strong response is clear, uses your own words, and keeps the key points in order."
+  },
+  {
+    "id": "accenture-17",
+    "question": "Choose the correct option: \"If I ___ you, I would accept the offer.\" (was / were)",
+    "topic": "Communication",
+    "round": "Communication Assessment",
+    "difficulty": "Easy",
+    "hint": "This is a hypothetical (subjunctive) condition.",
+    "answer": "\"were\". In hypothetical conditional sentences the subjunctive 'were' is used for all subjects."
+  },
+  {
+    "id": "accenture-18",
+    "question": "Explain your main project in two minutes to a manager who is not technical.",
+    "topic": "Project explanation",
+    "round": "Technical + HR Interview",
+    "difficulty": "Medium",
+    "hint": "Focus on the problem, the users and the outcome, not the code.",
+    "answer": "A strong answer explains the problem in plain words, who benefits, what the solution does, and the result (time saved, accuracy, users). It uses an analogy instead of jargon and mentions your specific role and one challenge."
+  },
+  {
+    "id": "accenture-19",
+    "question": "Why do you want to join Accenture, and are you open to working on any technology you are assigned?",
+    "topic": "HR",
+    "round": "Technical + HR Interview",
+    "difficulty": "Easy",
+    "hint": "Show research and flexibility.",
+    "answer": "A strong answer references Accenture's breadth across cloud, data and consulting, and its learning programs. It expresses openness to any technology as a chance to learn, with an example of picking up something new quickly."
+  },
+  {
+    "id": "accenture-20",
+    "question": "Tell me about a time you had to learn a new technology quickly to complete a task.",
+    "topic": "HR",
+    "round": "Technical + HR Interview",
+    "difficulty": "Medium",
+    "hint": "Use STAR and give a concrete learning method.",
+    "answer": "A strong answer names the technology and the deadline, describes how you learned it (documentation, small prototypes, asking peers), shows the delivered result, and mentions how you would apply the same approach at work."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "zoho-01",
+    "question": "What is the output of this C code?\n#include <stdio.h>\nint main() {\n    int a[] = {10, 20, 30, 40};\n    int *p = a;\n    printf(\"%d \", *p++);\n    printf(\"%d \", *++p);\n    printf(\"%d\", ++*p);\n    return 0;\n}",
+    "topic": "Predict output of pointer arithmetic",
+    "round": "Written: C output / aptitude",
+    "difficulty": "Medium",
+    "hint": "Check whether each expression changes the pointer or the value it points to.",
+    "answer": "10 30 31. *p++ prints 10 and moves p to a[1]; *++p moves p to a[2] and prints 30; ++*p increments a[2] to 31 and prints it."
+  },
+  {
+    "id": "zoho-02",
+    "question": "What is the output of this C code?\n#include <stdio.h>\nint main() {\n    char s[] = \"ZOHO\";\n    char *p = s;\n    printf(\"%c\", *(p + 2));\n    printf(\"%d\", (int)sizeof(s));\n    return 0;\n}",
+    "topic": "C & Pointers",
+    "round": "Written: C output / aptitude",
+    "difficulty": "Easy",
+    "hint": "Remember the hidden character at the end of a string literal.",
+    "answer": "H5. *(p + 2) is s[2] = 'H', and sizeof(s) is 5 because the array includes the terminating null character."
+  },
+  {
+    "id": "zoho-03",
+    "question": "What does this C code print?\n#include <stdio.h>\nint main() {\n    int x = 5;\n    printf(\"%d %d\", x++, ++x);\n    return 0;\n}",
+    "topic": "C & Pointers",
+    "round": "Written: C output / aptitude",
+    "difficulty": "Medium",
+    "hint": "Ask whether the order of evaluating function arguments is defined.",
+    "answer": "The behaviour is undefined: x is modified twice without a sequence point between the argument evaluations, so the standard does not define the output. Compilers may print different results (for example 6 7 or 5 7); the correct answer is to identify the undefined behaviour and avoid such code."
+  },
+  {
+    "id": "zoho-04",
+    "question": "What is the output of this C code?\n#include <stdio.h>\nint main() {\n    int a[2][3] = {{1, 2, 3}, {4, 5, 6}};\n    printf(\"%d\", *(*(a + 1) + 2));\n    printf(\" %d\", **a + 1);\n    return 0;\n}",
+    "topic": "Predict output of pointer arithmetic",
+    "round": "Written: C output / aptitude",
+    "difficulty": "Medium",
+    "hint": "a + 1 points to the second row; ** gives the first element.",
+    "answer": "6 2. *(*(a + 1) + 2) is a[1][2] = 6, and **a + 1 is a[0][0] + 1 = 2."
+  },
+  {
+    "id": "zoho-05",
+    "question": "What is the output of this C code?\n#include <stdio.h>\nint f() {\n    static int c = 0;\n    c += 2;\n    return c;\n}\nint main() {\n    f();\n    f();\n    printf(\"%d\", f());\n    return 0;\n}",
+    "topic": "C & Pointers",
+    "round": "Written: C output / aptitude",
+    "difficulty": "Easy",
+    "hint": "A static local variable keeps its value between calls.",
+    "answer": "6. The static variable c is initialised once and becomes 2, 4 and then 6 on the third call, which is printed."
+  },
+  {
+    "id": "zoho-06",
+    "question": "You have 8 identical-looking balls; one is slightly heavier. Using a two-pan balance, what is the minimum number of weighings needed to always find the heavy ball?",
+    "topic": "Lateral-thinking puzzles",
+    "round": "Written: C output / aptitude",
+    "difficulty": "Medium",
+    "hint": "Each weighing has three possible outcomes.",
+    "answer": "2. Weigh 3 vs 3: if balanced, the heavy ball is among the remaining 2 and one more weighing finds it; if not, take the heavier 3 and weigh 1 vs 1 (if balanced, it is the third)."
+  },
+  {
+    "id": "zoho-07",
+    "question": "You have two ropes that each take exactly 60 minutes to burn, but they burn unevenly. How do you measure exactly 45 minutes?",
+    "topic": "Lateral-thinking puzzles",
+    "round": "Written: C output / aptitude",
+    "difficulty": "Medium",
+    "hint": "Lighting a rope from both ends halves its burn time.",
+    "answer": "Light rope A at both ends and rope B at one end together. When A burns out (30 minutes), light the other end of B; it burns out after 15 more minutes, giving 45 minutes in total."
+  },
+  {
+    "id": "zoho-08",
+    "question": "Given N, print Floyd's triangle with N rows. Example for N = 3:\n1\n2 3\n4 5 6",
+    "topic": "Pattern printing & string manipulation without libraries",
+    "round": "Basic Programming (5 problems, no library functions)",
+    "difficulty": "Easy",
+    "hint": "Keep a counter that continues across rows.",
+    "answer": "Use an outer loop for rows i = 1..N and an inner loop printing i numbers from a running counter that increments after each print. O(N^2) time."
+  },
+  {
+    "id": "zoho-09",
+    "question": "Without using any library string functions, reverse the order of words in a sentence. Example: \"zoho is hiring\" -> \"hiring is zoho\". Assume single spaces between words.",
+    "topic": "Pattern printing & string manipulation without libraries",
+    "round": "Basic Programming (5 problems, no library functions)",
+    "difficulty": "Medium",
+    "hint": "Reverse the whole string, then reverse each word.",
+    "answer": "Find the length with a manual loop, reverse the entire character array, then scan and reverse each word between spaces. This works in place in O(N) time and O(1) extra space."
+  },
+  {
+    "id": "zoho-10",
+    "question": "Without library functions, remove duplicate characters from a string, keeping the first occurrence of each. Example: \"programming\" -> \"progamin\".",
+    "topic": "Pattern printing & string manipulation without libraries",
+    "round": "Basic Programming (5 problems, no library functions)",
+    "difficulty": "Medium",
+    "hint": "Use a 256-size array to remember which characters you have seen.",
+    "answer": "Keep a seen[256] array of zeros and a write index; for each character, if not seen, mark it and copy it to the write index. Terminate the string at the write index. O(N) time and O(1) extra space."
+  },
+  {
+    "id": "zoho-11",
+    "question": "Given an odd-length word, print it in an X shape. Example for \"PROGRAM\": the first line is P followed by spaces and M, the second line has R and A one step inward, and so on, with the middle character G alone on the middle line.",
+    "topic": "Pattern printing & string manipulation without libraries",
+    "round": "Basic Programming (5 problems, no library functions)",
+    "difficulty": "Medium",
+    "hint": "Row i prints the character at index i and at index n-1-i.",
+    "answer": "Use a grid of n rows and n columns; in row i print word[i] at column i and word[n-1-i] at column n-1-i, and spaces elsewhere. O(N^2) time for N characters."
+  },
+  {
+    "id": "zoho-12",
+    "question": "Sort an array so that elements at odd positions (1st, 3rd, 5th ... using 1-based positions) are in descending order and elements at even positions are in ascending order. Example: [13, 2, 4, 15, 12, 10, 5] -> [13, 2, 12, 10, 5, 15, 4].",
+    "topic": "Problem Solving (Patterns/Strings)",
+    "round": "Basic Programming (5 problems, no library functions)",
+    "difficulty": "Hard",
+    "hint": "Separate the two groups, sort each, and merge them back.",
+    "answer": "Collect elements at odd positions into one list and even positions into another. Sort the first in descending order and the second in ascending order, then write them back alternately. Implement your own sort if libraries are disallowed; O(N log N) with a good sort."
+  },
+  {
+    "id": "zoho-13",
+    "question": "Design and code a console railway ticket booking system with 63 confirmed berths (lower, middle, upper, side-upper), 18 RAC seats and 10 waiting-list tickets. Support booking with berth preference, cancellation that promotes RAC and waiting list, printing booked tickets, and printing available tickets.",
+    "topic": "Build a CLI booking/inventory system",
+    "round": "Advanced Programming (design a mini app, e.g. railway booking)",
+    "difficulty": "Hard",
+    "hint": "Model passengers, berth lists and queues, and handle cancellation promotion carefully.",
+    "answer": "Use a Passenger class (id, name, age, berth preference, allotted berth) and separate lists for available berths of each type, an RAC queue and a waiting-list queue. On booking, give the preferred berth if free, else any free berth, else RAC, else waiting list, else reject. On cancellation, free the berth, move the first RAC passenger to it and the first waiting-list passenger into RAC; keep each module in a separate function and validate all inputs."
+  },
+  {
+    "id": "zoho-14",
+    "question": "Design a taxi booking application with 4 taxis on a straight route of points A to F (15 km apart, 60 minutes between adjacent points). For each booking, allocate the free taxi nearest to the pickup point; on ties, choose the one with lower earnings. Charge Rs 100 for the first 5 km and Rs 10 per extra km. Print each taxi's trip history and earnings.",
+    "topic": "Low-Level Design",
+    "round": "Advanced Programming (design a mini app, e.g. railway booking)",
+    "difficulty": "Hard",
+    "hint": "Store each taxi's current point, free time and earnings.",
+    "answer": "Keep a Taxi class with current point, next free time, total earnings and a trip list. For a booking, filter taxis free at the pickup time, pick the one with minimum distance to the pickup (tie broken by lower earnings), compute fare = 100 + (km - 5) x 10, update its location and free time, and log the trip. Reject the booking if no taxi is free."
+  },
+  {
+    "id": "zoho-15",
+    "question": "What are a dangling pointer and a memory leak in C? Give an example of each and how to prevent them.",
+    "topic": "Memory leaks & dangling pointers",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "One refers to freed memory, the other to memory nobody can free.",
+    "answer": "A dangling pointer points to memory that has been freed or gone out of scope, such as using p after free(p) or returning the address of a local variable; prevent it by setting p = NULL after free. A memory leak happens when malloc'd memory is never freed, such as overwriting the only pointer to it; prevent it by freeing every allocation and using tools like Valgrind."
+  },
+  {
+    "id": "zoho-16",
+    "question": "Explain the differences between malloc, calloc and realloc, and between stack and heap memory.",
+    "topic": "Memory Management",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Compare initialisation and lifetime.",
+    "answer": "malloc allocates uninitialised memory, calloc allocates zero-initialised memory for n elements, and realloc resizes an existing block, possibly moving it. Stack memory holds local variables and is freed automatically when a function returns; heap memory is allocated at runtime and lives until freed explicitly."
+  },
+  {
+    "id": "zoho-17",
+    "question": "Why does C not support function overloading while C++ does?",
+    "topic": "OOP",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Think about how the compiler names functions in the object file.",
+    "answer": "C++ compilers use name mangling, encoding parameter types into the symbol name, so functions with the same name but different parameters get distinct symbols. C uses the plain function name as the symbol, so two functions with the same name would conflict at link time."
+  },
+  {
+    "id": "zoho-18",
+    "question": "There are 100 closed doors. In pass 1 you toggle every door, in pass 2 every 2nd door, and so on until pass 100 toggles only door 100. Which doors are open at the end?",
+    "topic": "Puzzles",
+    "round": "Technical + HR",
+    "difficulty": "Hard",
+    "hint": "A door is toggled once for every divisor of its number.",
+    "answer": "Doors 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100 are open (10 doors). Only perfect squares have an odd number of divisors, so only they end up toggled an odd number of times."
+  },
+  {
+    "id": "zoho-19",
+    "question": "Why do you want to join Zoho rather than a larger services company?",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Easy",
+    "hint": "Talk about product work and ownership.",
+    "answer": "A strong answer mentions interest in building products end to end, Zoho's in-house technology and focus on skills over pedigree, and how that fits your learning goals. It shows genuine research about the products rather than generic praise."
+  },
+  {
+    "id": "zoho-20",
+    "question": "Describe something you built on your own outside your coursework and the hardest bug you faced in it.",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Pick a project you can discuss in depth.",
+    "answer": "A strong answer describes the project's purpose and design, explains the bug in concrete terms, and shows a systematic debugging process (reproducing, isolating, fixing, testing). It ends with what you learned and how it changed your coding habits."
+  }
+]

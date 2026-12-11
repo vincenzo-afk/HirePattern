@@ -1,0 +1,182 @@
+[
+  {
+    "id": "freshworks-01",
+    "question": "Given a sentence s (length up to 10^4) that may contain leading, trailing or multiple spaces between words, return the words in reverse order joined by a single space. Example: '  the sky  is blue ' -> 'blue is sky the'.",
+    "topic": "Strings",
+    "round": "Online Coding Test",
+    "difficulty": "Easy",
+    "hint": "Splitting carefully already removes most of the messy whitespace.",
+    "answer": "Split on whitespace ignoring empty tokens, reverse the list and join with single spaces; an in-place variant reverses the whole string then each word. O(n) time, O(n) space."
+  },
+  {
+    "id": "freshworks-02",
+    "question": "Given a string containing only the characters ()[]{} (length up to 10^4), determine whether every bracket is closed by the same type in the correct order. Example: '([]{})' -> true, '(]' -> false.",
+    "topic": "Stacks",
+    "round": "Online Coding Test",
+    "difficulty": "Easy",
+    "hint": "The most recent unmatched opener must be closed first.",
+    "answer": "Push openers on a stack; on a closer, check that the stack is non-empty and its top is the matching opener, then pop. Valid iff the stack ends empty. O(n) time, O(n) space."
+  },
+  {
+    "id": "freshworks-03",
+    "question": "Table Employee(id INT, salary INT). Write a SQL query returning the second highest distinct salary as SecondHighestSalary, or NULL if it does not exist.",
+    "topic": "DBMS & SQL",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Easy",
+    "hint": "Find the maximum among values strictly below another maximum.",
+    "answer": "SELECT MAX(salary) AS SecondHighestSalary FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee); the outer MAX returns NULL when no row qualifies. Alternatively use DENSE_RANK() and pick rank 2."
+  },
+  {
+    "id": "freshworks-04",
+    "question": "Explain the differences between HTTP GET and POST requests in terms of purpose, where data is sent, caching, idempotency and typical use.",
+    "topic": "Web Fundamentals",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Easy",
+    "hint": "Think about what is safe to repeat and what is visible in a URL.",
+    "answer": "GET retrieves data, sends parameters in the URL query string, is safe and idempotent, and can be cached and bookmarked. POST submits data in the request body, typically creates or changes server state, is not idempotent by default, and is not cached by default. Use GET for reads and POST for form submissions or creation."
+  },
+  {
+    "id": "freshworks-05",
+    "question": "Compare an abstract class and an interface (e.g. in Java): what can each contain, how many can a class extend or implement, and when would you choose each?",
+    "topic": "OOP",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Easy",
+    "hint": "One models 'is-a with shared code', the other a capability contract.",
+    "answer": "An abstract class can hold state, constructors and both abstract and concrete methods, and a class can extend only one. An interface defines a contract (with default/static methods since Java 8, no instance state), and a class can implement many. Choose an abstract class to share code among closely related types and an interface for capabilities across unrelated types."
+  },
+  {
+    "id": "freshworks-06",
+    "question": "Why do you want to join Freshworks, and how does one of your projects relate to building SaaS products for businesses?",
+    "topic": "Behavioral",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Easy",
+    "hint": "Connect something specific about the company to something specific you have built.",
+    "answer": "A strong answer shows real research (SaaS products such as customer support/CRM tools, product-first engineering) and links it to a concrete project you built, its users and your role. Close with what you hope to learn and contribute, avoiding generic praise."
+  },
+  {
+    "id": "freshworks-07",
+    "question": "Given an integer array nums (length up to 10^4), move all zeros to the end while keeping the relative order of the non-zero elements, in place. Example: [0,1,0,3,12] -> [1,3,12,0,0].",
+    "topic": "Arrays",
+    "round": "Online Coding Test",
+    "difficulty": "Easy",
+    "hint": "Think of a write pointer for where the next non-zero belongs.",
+    "answer": "Keep a write index; for each non-zero element, swap it into nums[write] and increment write. O(n) time, O(1) space, with the minimum necessary writes."
+  },
+  {
+    "id": "freshworks-08",
+    "question": "Given an array of strings (up to 10^4 strings, each up to 100 lowercase letters), group the anagrams together and return the groups in any order. Example: ['eat','tea','tan','ate','nat','bat'] -> [['eat','tea','ate'],['tan','nat'],['bat']].",
+    "topic": "Hashing",
+    "round": "DSA Interview",
+    "difficulty": "Medium",
+    "hint": "All anagrams share some canonical key.",
+    "answer": "Map each word to a key (its sorted letters, or a 26-count tuple) in a hash map of lists. O(n * k log k) time with sorting or O(n * k) with counts, O(n * k) space."
+  },
+  {
+    "id": "freshworks-09",
+    "question": "Design a rate limiter that allows each user at most N requests per T seconds (e.g. 100 per minute) for an API gateway. Specify the classes, the algorithm you choose and how allowRequest(userId) works; mention thread safety.",
+    "topic": "Low-Level Design",
+    "round": "Machine Coding / Low-Level Design",
+    "difficulty": "Medium",
+    "hint": "Compare fixed windows, sliding windows and bucket-based algorithms on burst behaviour.",
+    "answer": "A clean design has a RateLimiter interface with strategies such as TokenBucket (capacity N, refill N/T per second, lazily refilled on each call) stored per user in a concurrent map. allowRequest refills, then consumes a token if available. Discuss fixed-window boundary bursts vs sliding log/window accuracy, per-user locking or atomic operations, and Redis for a distributed setup."
+  },
+  {
+    "id": "freshworks-10",
+    "question": "Machine coding: build an in-memory customer support ticketing system. Agents and customers exist; customers create tickets with priority; tickets are auto-assigned to the available agent with the fewest open tickets; agents can update status (OPEN, IN_PROGRESS, RESOLVED); support listing tickets by status and agent.",
+    "topic": "Low-Level Design",
+    "round": "Machine Coding / Low-Level Design",
+    "difficulty": "Medium",
+    "hint": "Separate entities, the assignment policy and the service layer.",
+    "answer": "Entities: Ticket, Agent, Customer, enums for Status and Priority; a TicketService handling create/update/query, and an AssignmentStrategy interface with a LeastLoadedStrategy (min-heap or scan by open count). Validate status transitions, keep code modular and testable, and show how a new strategy (e.g. skill-based) plugs in without changing the service."
+  },
+  {
+    "id": "freshworks-11",
+    "question": "Tables Employee(id, name, salary, departmentId) and Department(id, name). Write a SQL query returning, for each department, employees whose salary is among the top 3 distinct salaries in that department (columns: Department, Employee, Salary).",
+    "topic": "DBMS & SQL",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Medium",
+    "hint": "A window function that does not skip ranks on ties is useful here.",
+    "answer": "Use DENSE_RANK() OVER (PARTITION BY departmentId ORDER BY salary DESC) in a CTE or subquery, join with Department, and keep rows with rank <= 3. DENSE_RANK keeps ties and counts distinct salaries, which RANK and ROW_NUMBER would not."
+  },
+  {
+    "id": "freshworks-12",
+    "question": "Walk through what happens, step by step, when a user types https://example.com into a browser and presses Enter, until the page is displayed.",
+    "topic": "Web Fundamentals",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Medium",
+    "hint": "Go layer by layer: name resolution, connections, request, response, rendering.",
+    "answer": "Cover the browser/OS cache and DNS resolution to an IP, the TCP handshake (or QUIC) and TLS handshake, the HTTP request and server/CDN processing, and the response with status, headers and HTML. Then the browser parses HTML into the DOM, fetches CSS/JS, builds the CSSOM and render tree, and does layout and paint, with caching and keep-alive along the way."
+  },
+  {
+    "id": "freshworks-13",
+    "question": "Given an m x n matrix (1 <= m, n <= 10), return all elements in spiral order, starting top-left and moving right, then down, left and up repeatedly. Example: [[1,2,3],[4,5,6],[7,8,9]] -> [1,2,3,6,9,8,7,4,5].",
+    "topic": "Arrays / Matrix",
+    "round": "DSA Interview",
+    "difficulty": "Medium",
+    "hint": "Track four shrinking boundaries.",
+    "answer": "Keep top, bottom, left, right; traverse the top row, right column, bottom row (if top <= bottom) and left column (if left <= right), shrinking a boundary after each. O(m*n) time, O(1) extra space besides the output."
+  },
+  {
+    "id": "freshworks-14",
+    "question": "Given an integer array nums (length 3..3000), return all unique triplets [a, b, c] with a + b + c = 0. No duplicate triplets in the output. Example: [-1,0,1,2,-1,-4] -> [[-1,-1,2],[-1,0,1]].",
+    "topic": "Two Pointers",
+    "round": "DSA Interview",
+    "difficulty": "Medium",
+    "hint": "Fix one number and the rest becomes a familiar two-number problem on sorted data.",
+    "answer": "Sort, then for each i (skipping duplicate values) run two pointers on the remainder, moving them based on the sum and skipping duplicates after a match. O(n^2) time, O(1) extra space besides sorting/output."
+  },
+  {
+    "id": "freshworks-15",
+    "question": "What is CORS? Explain why a browser blocks a fetch from https://app.example.com to https://api.other.com, what a preflight request is, and how the server should respond to allow it.",
+    "topic": "Web Fundamentals",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Medium",
+    "hint": "It is a browser-enforced relaxation of the same-origin policy.",
+    "answer": "CORS lets a server opt in to cross-origin reads that the same-origin policy would block. For non-simple requests (custom headers, methods like PUT, JSON content type) the browser first sends an OPTIONS preflight with Origin and Access-Control-Request-* headers. The server must reply with Access-Control-Allow-Origin (and Allow-Methods/Headers, plus Allow-Credentials if cookies are used, which forbids the '*' wildcard)."
+  },
+  {
+    "id": "freshworks-16",
+    "question": "Pick your most significant project. Explain its architecture, one hard technical problem you faced, the trade-offs you considered, and what you would change now.",
+    "topic": "Project Depth",
+    "round": "Hiring Manager + HR",
+    "difficulty": "Medium",
+    "hint": "Interviewers probe for your personal contribution and reasoning, not the feature list.",
+    "answer": "A strong answer gives a short architecture overview, clearly separates your work from the team's, and dives into one hard problem with the options considered and why one was chosen. It includes measurable results and an honest retrospective on what you would redesign and why."
+  },
+  {
+    "id": "freshworks-17",
+    "question": "Given n non-negative integers (n up to 2*10^4) representing an elevation map where each bar has width 1, compute how much rain water is trapped. Example: [0,1,0,2,1,0,1,3,2,1,2,1] -> 6.",
+    "topic": "Two Pointers",
+    "round": "DSA Interview",
+    "difficulty": "Hard",
+    "hint": "Water above a bar depends on the tallest bars to its left and right.",
+    "answer": "Two pointers from both ends with leftMax and rightMax: move the side with the smaller max, adding max - height[i] at each step. O(n) time, O(1) space (prefix/suffix max arrays give O(n) space)."
+  },
+  {
+    "id": "freshworks-18",
+    "question": "Machine coding: implement an in-memory key-value store supporting SET k v, GET k, DELETE k, COUNT v (number of keys with value v), and nested transactions with BEGIN, ROLLBACK (undo the latest open transaction) and COMMIT (make all open transactions permanent). All operations should be close to O(1).",
+    "topic": "Low-Level Design",
+    "round": "Machine Coding / Low-Level Design",
+    "difficulty": "Hard",
+    "hint": "Each open transaction only needs to remember how to undo what it changed.",
+    "answer": "Keep a main map plus a value->count map for O(1) COUNT; maintain a stack of transaction logs storing each key's previous value (or absence) on first modification. ROLLBACK replays the top log in reverse, COMMIT clears the stack, and both return an error with no open transaction. Highlight clean command parsing and tests."
+  },
+  {
+    "id": "freshworks-19",
+    "question": "Given an array of bar heights (n up to 10^5) of a histogram where each bar has width 1, return the area of the largest rectangle that fits inside the histogram. Example: [2,1,5,6,2,3] -> 10.",
+    "topic": "Stacks",
+    "round": "DSA Interview",
+    "difficulty": "Hard",
+    "hint": "For each bar, find how far it can extend left and right while staying the shortest.",
+    "answer": "Use a monotonic increasing stack of indices; when a shorter bar arrives, pop and compute the area with the popped height and width between the new stack top and the current index. Add a sentinel 0 at the end. O(n) time, O(n) space."
+  },
+  {
+    "id": "freshworks-20",
+    "question": "Design an autocomplete system: given historical sentences with frequencies, as a user types characters one by one, return the top 3 sentences that start with the typed prefix, sorted by frequency then lexicographically. When '#' is typed, store the typed sentence (incrementing its frequency) and reset.",
+    "topic": "Tries",
+    "round": "Machine Coding / Low-Level Design",
+    "difficulty": "Hard",
+    "hint": "Store something at each prefix node so queries need not scan the whole dictionary.",
+    "answer": "Build a trie where each node maps to the sentences passing through it (or caches its top 3); on each character move down from the current node and sort or pick the top 3 by (-freq, sentence). On '#' insert/update the sentence along its path. Query cost is roughly O(p + m log m) for m candidates, or O(1) per character with cached top-k at the cost of update work."
+  }
+]

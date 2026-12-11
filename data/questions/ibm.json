@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ibm-01",
+    "question": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+    "topic": "Cognitive Ability",
+    "round": "Cognitive ability games",
+    "difficulty": "Easy",
+    "hint": "Look at the differences between consecutive terms, or factor each term.",
+    "answer": "The terms are n(n+1): 1*2, 2*3, 3*4, 4*5, 5*6, so the next is 6*7 = 42 (the differences 4, 6, 8, 10, 12 also confirm it)."
+  },
+  {
+    "id": "ibm-02",
+    "question": "Correct the sentence: 'He don't know where the meeting are being held.'",
+    "topic": "English Language",
+    "round": "English language test",
+    "difficulty": "Easy",
+    "hint": "Check subject-verb agreement twice.",
+    "answer": "'He doesn't know where the meeting is being held.' A third-person singular subject takes 'doesn't', and 'meeting' is singular, so it takes 'is'."
+  },
+  {
+    "id": "ibm-03",
+    "question": "Write a function that reverses the digits of a 32-bit signed integer, preserving the sign, and returns 0 if the result overflows the 32-bit range. Example: -123 -> -321; 120 -> 21.",
+    "topic": "Coding Basics",
+    "round": "Coding assessment (1-2 problems)",
+    "difficulty": "Easy",
+    "hint": "Build the result digit by digit and check bounds before each step.",
+    "answer": "Repeatedly take the last digit, append it to the result (result * 10 + digit) and drop it from x, checking before each multiplication that the result stays within [-2^31, 2^31-1]. O(number of digits) time, O(1) space."
+  },
+  {
+    "id": "ibm-04",
+    "question": "Given a sentence (length up to 1000), determine whether it is a pangram, i.e. contains every letter a-z at least once, ignoring case. Example: 'The quick brown fox jumps over the lazy dog' -> true.",
+    "topic": "Coding Basics",
+    "round": "Coding assessment (1-2 problems)",
+    "difficulty": "Easy",
+    "hint": "You only need to know which letters you have seen.",
+    "answer": "Lowercase the string and mark letters in a 26-entry boolean array or set; it is a pangram iff all 26 are marked. O(n) time, O(1) space."
+  },
+  {
+    "id": "ibm-05",
+    "question": "Tell me about yourself and why you want to work at IBM.",
+    "topic": "HR",
+    "round": "Technical + HR interview",
+    "difficulty": "Easy",
+    "hint": "Keep it structured and connect your interests to what IBM does.",
+    "answer": "A strong answer briefly covers your education, one or two projects or skills with results, and your interests. It then links them to IBM's areas such as hybrid cloud, AI, consulting or enterprise systems, ending with what you hope to learn and contribute."
+  },
+  {
+    "id": "ibm-06",
+    "question": "Statements: All bloops are razzies. All razzies are lazzies. Conclusion: All bloops are lazzies. Does the conclusion follow?",
+    "topic": "Logical Reasoning",
+    "round": "Cognitive ability games",
+    "difficulty": "Easy",
+    "hint": "Draw the sets as nested circles.",
+    "answer": "Yes. Bloops lie inside razzies, which lie inside lazzies, so every bloop is a lazzie (a valid syllogism)."
+  },
+  {
+    "id": "ibm-07",
+    "question": "Explain IaaS, PaaS and SaaS with one example each and who manages what in each model.",
+    "topic": "Cloud Basics",
+    "round": "Technical + HR interview",
+    "difficulty": "Easy",
+    "hint": "Think about how much of the stack the provider manages.",
+    "answer": "IaaS provides virtual machines, storage and networks while you manage the OS and apps (e.g. IBM Cloud virtual servers or AWS EC2). PaaS adds a managed runtime and platform so you deploy only code (e.g. Heroku or Google App Engine). SaaS is a complete application used over the internet (e.g. Gmail or Salesforce). Provider responsibility increases from IaaS to SaaS."
+  },
+  {
+    "id": "ibm-08",
+    "question": "Using three different digits from 1 to 9 (each at most once), fill in the blanks so that the equation holds with normal operator precedence: _ + _ * _ = 20. Give one valid solution.",
+    "topic": "Cognitive Ability",
+    "round": "Cognitive ability games",
+    "difficulty": "Medium",
+    "hint": "Multiplication happens first, so choose the product, then the remainder.",
+    "answer": "One solution is 2 + 3 * 6 = 2 + 18 = 20. Others include 8 + 2 * 6 and 4 + 2 * 8."
+  },
+  {
+    "id": "ibm-09",
+    "question": "Convert to passive voice: 'The committee approved the new policy after a long debate.' Then convert 'Close the door.' into passive voice.",
+    "topic": "English Language",
+    "round": "English language test",
+    "difficulty": "Medium",
+    "hint": "Move the object to the subject position and use the right form of 'be' + past participle.",
+    "answer": "'The new policy was approved by the committee after a long debate.' The imperative becomes 'Let the door be closed.'"
+  },
+  {
+    "id": "ibm-10",
+    "question": "Given an integer array (up to 10^5) and a target sum, count the number of pairs (i < j) whose elements add up to the target. Example: [1,5,7,-1,5], target 6 -> 3.",
+    "topic": "Hashing",
+    "round": "Coding assessment (1-2 problems)",
+    "difficulty": "Medium",
+    "hint": "As you scan, remember how many times each value has appeared.",
+    "answer": "Use a hash map of counts; for each element x add count[target - x] to the answer, then increment count[x]. O(n) time, O(n) space."
+  },
+  {
+    "id": "ibm-11",
+    "question": "Compress a string (length up to 10^5) by replacing each run of identical characters with the character followed by the run length. Example: 'aaabbc' -> 'a3b2c1'.",
+    "topic": "Strings",
+    "round": "Coding assessment (1-2 problems)",
+    "difficulty": "Medium",
+    "hint": "Track where the current run started.",
+    "answer": "Scan with an index, count consecutive equal characters, and append the character and its count to a StringBuilder or list before moving to the next run. O(n) time, O(n) output space."
+  },
+  {
+    "id": "ibm-12",
+    "question": "Rotate an array of n integers (up to 10^5) to the right by k steps in place using O(1) extra space. Example: [1,2,3,4,5,6,7], k = 3 -> [5,6,7,1,2,3,4].",
+    "topic": "Arrays",
+    "round": "Coding assessment (1-2 problems)",
+    "difficulty": "Medium",
+    "hint": "Three reversals can do the job.",
+    "answer": "Set k = k % n, reverse the whole array, then reverse the first k elements and the remaining n-k elements. O(n) time, O(1) space."
+  },
+  {
+    "id": "ibm-13",
+    "question": "Explain INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN with two tables Students and Enrollments, describing which rows appear in each result.",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR interview",
+    "difficulty": "Medium",
+    "hint": "Think in terms of matched rows and unmatched rows from each side.",
+    "answer": "INNER JOIN returns only students with matching enrollments. LEFT JOIN returns all students, with NULLs for those not enrolled. RIGHT JOIN returns all enrollments, with NULLs where no student matches. FULL OUTER JOIN returns all rows from both sides, filling NULLs where there is no match."
+  },
+  {
+    "id": "ibm-14",
+    "question": "What is the difference between a primary key and a foreign key, and how does an index speed up queries? Mention one cost of adding indexes.",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR interview",
+    "difficulty": "Medium",
+    "hint": "Think about uniqueness, referential integrity and lookup structure.",
+    "answer": "A primary key uniquely identifies each row and cannot be NULL; a foreign key references another table's key to enforce referential integrity. An index (usually a B+ tree) lets the database find rows in O(log n) instead of a full scan. The cost is extra storage and slower inserts, updates and deletes because the index must be maintained."
+  },
+  {
+    "id": "ibm-15",
+    "question": "Describe a time you worked in a team with people of different backgrounds or skill levels. How did you make it work?",
+    "topic": "Behavioral",
+    "round": "Technical + HR interview",
+    "difficulty": "Medium",
+    "hint": "Focus on communication and how you leveraged differences.",
+    "answer": "A strong STAR answer describes the team and goal, the friction caused by differences (skills, time zones, styles), the specific steps you took (clear roles, regular check-ins, pairing), and the result. It shows inclusiveness and what you learned about collaboration."
+  },
+  {
+    "id": "ibm-16",
+    "question": "What is the angle between the hour and minute hands of a clock at 3:15?",
+    "topic": "Cognitive Ability",
+    "round": "Cognitive ability games",
+    "difficulty": "Medium",
+    "hint": "The hour hand also moves as the minutes pass.",
+    "answer": "The minute hand is at 90 degrees; the hour hand is at 3 * 30 + 15 * 0.5 = 97.5 degrees, so the angle is 7.5 degrees."
+  },
+  {
+    "id": "ibm-17",
+    "question": "Given an unsorted integer array (up to 10^5, may contain negatives and duplicates), return the smallest missing positive integer in O(n) time and O(1) extra space. Example: [3,4,-1,1] -> 2; [7,8,9] -> 1.",
+    "topic": "Arrays",
+    "round": "Coding assessment (1-2 problems)",
+    "difficulty": "Hard",
+    "hint": "The answer lies in 1..n+1, so the array itself can serve as a lookup table.",
+    "answer": "Cyclically place each value v in 1..n at index v-1 by swapping until positions settle; then the first index i with nums[i] != i+1 gives i+1, or n+1 if all match. O(n) time, O(1) space."
+  },
+  {
+    "id": "ibm-18",
+    "question": "Given n (1 <= n <= 8), generate all combinations of n pairs of well-formed parentheses. Example: n = 3 -> ['((()))','(()())','(())()','()(())','()()()'].",
+    "topic": "Recursion / Backtracking",
+    "round": "Coding assessment (1-2 problems)",
+    "difficulty": "Hard",
+    "hint": "At each step only some characters are allowed, depending on counts so far.",
+    "answer": "Backtrack building the string: add '(' if open < n and ')' if close < open; record the string at length 2n. The output size is the n-th Catalan number, so the time is about O(4^n / sqrt(n)) and the space is O(n) besides the output."
+  },
+  {
+    "id": "ibm-19",
+    "question": "Explain virtual memory and paging: what a page table does, what happens on a page fault, and what thrashing is.",
+    "topic": "Operating Systems",
+    "round": "Technical + HR interview",
+    "difficulty": "Hard",
+    "hint": "Follow a memory access from a virtual address to physical memory.",
+    "answer": "Virtual memory gives each process its own address space, possibly larger than physical RAM, mapped in fixed-size pages to frames through a page table (cached by the TLB). On a page fault, the OS traps, finds the page on disk, picks a victim frame with a replacement policy (e.g. LRU), loads the page, updates the table and restarts the instruction. Thrashing happens when working sets do not fit in memory, so the system spends most of its time paging."
+  },
+  {
+    "id": "ibm-20",
+    "question": "In how many ways can 5 people be seated around a round table if two particular people must not sit next to each other?",
+    "topic": "Permutations & Combinations",
+    "round": "Cognitive ability games",
+    "difficulty": "Hard",
+    "hint": "Count all circular arrangements, then subtract those where the two are adjacent.",
+    "answer": "Total circular arrangements = (5-1)! = 24. With the two together as a block: (4-1)! * 2 = 12. The answer is 24 - 12 = 12."
+  }
+]

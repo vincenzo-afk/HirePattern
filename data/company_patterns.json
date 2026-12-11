@@ -1,0 +1,1130 @@
+[
+  {
+    "slug": "tcs",
+    "name": "TCS",
+    "role": "Ninja / Digital (NQT)",
+    "summary": "TCS NQT filters heavily on aptitude and reasoning, then a light coding round. Interviews probe OOP, DBMS and one project in depth.",
+    "rounds": [
+      "NQT: Numerical + Verbal + Reasoning",
+      "NQT: Advanced Coding (2 problems)",
+      "Technical Interview",
+      "Managerial + HR"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 30,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Logical Reasoning",
+        "weight": 20,
+        "keywords": [
+          "reasoning",
+          "puzzle",
+          "puzzles",
+          "logical reasoning"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 18,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 12,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 12,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Operating Systems",
+        "weight": 8,
+        "keywords": [
+          "operating system",
+          "operating systems",
+          "os concepts",
+          "linux",
+          "multithreading",
+          "process scheduling",
+          "deadlock"
+        ]
+      }
+    ],
+    "question_types": [
+      "Number series & percentages",
+      "Seating arrangement / blood relations",
+      "Array & string coding",
+      "OOP pillars with examples",
+      "SQL joins & normalization",
+      "Explain your final-year project"
+    ],
+    "sample_questions": [
+      "Find the second largest element in an array without sorting.",
+      "Explain the four pillars of OOP with a real-world example.",
+      "Write a SQL query to get the 3rd highest salary.",
+      "A train 240 m long passes a pole in 24 s. How long to cross a 650 m platform?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "infosys",
+    "name": "Infosys",
+    "role": "Systems Engineer / SP / DSE",
+    "summary": "Infosys tests pseudocode reading, puzzles and moderate DSA for higher roles. Interviews lean on DBMS, OOP and communication.",
+    "rounds": [
+      "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+      "Coding (SP/DSE: 3 problems, medium-hard)",
+      "Technical + HR Interview"
+    ],
+    "skills": [
+      {
+        "name": "Pseudocode & Output Prediction",
+        "weight": 22,
+        "keywords": [
+          "lang:c",
+          "c++",
+          "java",
+          "python",
+          "pseudocode"
+        ]
+      },
+      {
+        "name": "Logical Reasoning",
+        "weight": 20,
+        "keywords": [
+          "reasoning",
+          "puzzle",
+          "puzzles",
+          "logical reasoning"
+        ]
+      },
+      {
+        "name": "DSA",
+        "weight": 20,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 14,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 12,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "Communication",
+        "weight": 12,
+        "keywords": [
+          "presentation",
+          "communication",
+          "public speaking",
+          "debate",
+          "lead"
+        ]
+      }
+    ],
+    "question_types": [
+      "Predict-the-output pseudocode",
+      "Cryptarithmetic & data sufficiency",
+      "Greedy / DP problems (SP)",
+      "Normalization & ACID",
+      "Self-introduction and project walk-through"
+    ],
+    "sample_questions": [
+      "What does this loop print: for i=1 to 5, if i%2 print i*i?",
+      "Explain ACID properties with a banking example.",
+      "Given an array, find the maximum sum subarray (Kadane).",
+      "Difference between abstract class and interface?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "zoho",
+    "name": "Zoho",
+    "role": "Member Technical Staff",
+    "summary": "Zoho is C-heavy: pointer output questions, hand-coded programs without libraries, and a long advanced programming round building a mini system.",
+    "rounds": [
+      "Written: C output / aptitude",
+      "Basic Programming (5 problems, no library functions)",
+      "Advanced Programming (design a mini app, e.g. railway booking)",
+      "Technical + HR"
+    ],
+    "skills": [
+      {
+        "name": "C & Pointers",
+        "weight": 32,
+        "keywords": [
+          "c programming",
+          "pointers",
+          "c language",
+          "embedded",
+          "lang:c",
+          "c/c++"
+        ]
+      },
+      {
+        "name": "Problem Solving (Patterns/Strings)",
+        "weight": 22,
+        "keywords": [
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces",
+          "problem solving",
+          "algorithms"
+        ]
+      },
+      {
+        "name": "Low-Level Design",
+        "weight": 18,
+        "keywords": [
+          "design",
+          "lld",
+          "system design",
+          "architecture",
+          "mvc"
+        ]
+      },
+      {
+        "name": "Puzzles",
+        "weight": 12,
+        "keywords": [
+          "puzzle",
+          "reasoning",
+          "aptitude"
+        ]
+      },
+      {
+        "name": "Memory Management",
+        "weight": 10,
+        "keywords": [
+          "memory",
+          "malloc",
+          "pointers",
+          "embedded"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 6,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      }
+    ],
+    "question_types": [
+      "Predict output of pointer arithmetic",
+      "Pattern printing & string manipulation without libraries",
+      "Build a CLI booking/inventory system",
+      "Memory leaks & dangling pointers",
+      "Lateral-thinking puzzles"
+    ],
+    "sample_questions": [
+      "What is printed by: int a[]={1,2,3}; int *p=a; printf(\"%d\", *p++ + *++p);",
+      "Print a spiral matrix without extra arrays.",
+      "Design a taxi booking system with 4 taxis and points A-F.",
+      "What is a dangling pointer and how do you avoid it?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "wipro",
+    "name": "Wipro",
+    "role": "Project Engineer (NLTH / Elite)",
+    "summary": "Wipro NLTH combines aptitude, an essay and two easy coding questions. Interviews are fundamentals-first: OOP, DBMS, networking basics.",
+    "rounds": [
+      "Aptitude + Verbal",
+      "Written Communication (essay)",
+      "Coding (2 easy problems)",
+      "Technical + HR"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 26,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Written Communication",
+        "weight": 16,
+        "keywords": [
+          "writing",
+          "blog",
+          "communication",
+          "content"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 20,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 14,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 12,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Computer Networks",
+        "weight": 12,
+        "keywords": [
+          "networking",
+          "networks",
+          "tcp",
+          "http",
+          "ccna"
+        ]
+      }
+    ],
+    "question_types": [
+      "Time & work, profit & loss",
+      "Essay on a current topic",
+      "String reversal / prime checks",
+      "OSI model layers",
+      "Primary vs foreign keys"
+    ],
+    "sample_questions": [
+      "Explain the OSI model and the protocol at each layer.",
+      "Check whether a string is a palindrome ignoring spaces.",
+      "Write 200 words on 'AI in education'.",
+      "What is the difference between TCP and UDP?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "cognizant",
+    "name": "Cognizant",
+    "role": "GenC / GenC Next / Pro",
+    "summary": "Cognizant GenC focuses on aptitude and automata-style coding; GenC Next adds DSA depth and SQL. Interviews check project understanding.",
+    "rounds": [
+      "Aptitude + Reasoning",
+      "Automata Fix / Coding",
+      "Technical Interview",
+      "HR"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 22,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Debugging (Automata Fix)",
+        "weight": 18,
+        "keywords": [
+          "debug",
+          "testing",
+          "lang:c",
+          "java",
+          "python"
+        ]
+      },
+      {
+        "name": "DSA",
+        "weight": 20,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 16,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Web Fundamentals",
+        "weight": 12,
+        "keywords": [
+          "html",
+          "css",
+          "javascript",
+          "react",
+          "node",
+          "web"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 12,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      }
+    ],
+    "question_types": [
+      "Fix the bug in given code",
+      "Arrays, sorting, hashing",
+      "SQL group by / having",
+      "REST vs SOAP, HTTP methods",
+      "Deep-dive on your project architecture"
+    ],
+    "sample_questions": [
+      "Fix this function that should return the sum of even numbers but returns 0.",
+      "Find duplicates in an array in O(n).",
+      "Write a query for departments with more than 5 employees.",
+      "What happens when you type a URL in the browser?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "accenture",
+    "name": "Accenture",
+    "role": "Associate Software Engineer / Packaged App Dev",
+    "summary": "Accenture screens with cognitive and technical MCQs (pseudocode, networking, cloud basics), then coding and a communication test. Interviews are fundamentals plus project walk-through.",
+    "rounds": [
+      "Cognitive + Technical Assessment (MCQ)",
+      "Coding (2 problems)",
+      "Communication Assessment",
+      "Technical + HR Interview"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 20,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Pseudocode & Output Prediction",
+        "weight": 18,
+        "keywords": [
+          "lang:c",
+          "c++",
+          "java",
+          "python",
+          "pseudocode"
+        ]
+      },
+      {
+        "name": "Computer Networks",
+        "weight": 14,
+        "keywords": [
+          "networking",
+          "networks",
+          "tcp",
+          "http",
+          "ccna"
+        ]
+      },
+      {
+        "name": "Cloud Fundamentals",
+        "weight": 14,
+        "keywords": [
+          "aws",
+          "azure",
+          "gcp",
+          "cloud",
+          "docker",
+          "kubernetes"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 18,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "Communication",
+        "weight": 16,
+        "keywords": [
+          "presentation",
+          "communication",
+          "public speaking",
+          "debate",
+          "lead"
+        ]
+      }
+    ],
+    "question_types": [
+      "Abstract & critical reasoning",
+      "Pseudocode output MCQs",
+      "Networking & security basics",
+      "Cloud service models (IaaS/PaaS/SaaS)",
+      "Spoken English: repeat & summarize",
+      "Project explanation"
+    ],
+    "sample_questions": [
+      "What is the difference between IaaS, PaaS and SaaS? Give one example of each.",
+      "Predict the output of a nested loop pseudocode with a break condition.",
+      "What is a firewall and how does it differ from an antivirus?",
+      "Write a program to count vowels in a string."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "capgemini",
+    "name": "Capgemini",
+    "role": "Analyst / Senior Analyst",
+    "summary": "Capgemini uses pseudocode MCQs, game-based aptitude and an English essay before a coding round. Interviews focus on OOP, DBMS and confidence in communication.",
+    "rounds": [
+      "Pseudocode + English + Aptitude",
+      "Game-based Aptitude",
+      "Behavioral Competency Profiler",
+      "Coding (Senior Analyst)",
+      "Technical + HR"
+    ],
+    "skills": [
+      {
+        "name": "Pseudocode & Output Prediction",
+        "weight": 24,
+        "keywords": [
+          "lang:c",
+          "c++",
+          "java",
+          "python",
+          "pseudocode"
+        ]
+      },
+      {
+        "name": "Aptitude",
+        "weight": 18,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Logical Reasoning",
+        "weight": 16,
+        "keywords": [
+          "reasoning",
+          "puzzle",
+          "puzzles",
+          "logical reasoning"
+        ]
+      },
+      {
+        "name": "Written Communication",
+        "weight": 14,
+        "keywords": [
+          "writing",
+          "blog",
+          "communication",
+          "content"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 16,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 12,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      }
+    ],
+    "question_types": [
+      "Pseudocode tracing",
+      "Game-based puzzles (grid, switch, deductive)",
+      "Essay writing",
+      "Easy array/string coding",
+      "OOP & DBMS basics"
+    ],
+    "sample_questions": [
+      "Trace: x=5; while x>0: x=x-2; print x. What is printed?",
+      "Write an essay on 'Remote work: boon or bane' in 150 words.",
+      "Reverse each word of a sentence in place.",
+      "What is method overloading vs overriding?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "hcltech",
+    "name": "HCLTech",
+    "role": "Graduate Engineer Trainee",
+    "summary": "HCLTech tests aptitude and core CS MCQs, followed by technical interviews that go deep on DBMS, OS and networking fundamentals.",
+    "rounds": [
+      "Aptitude + Technical MCQ",
+      "Coding",
+      "Technical Interview",
+      "HR"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 22,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 18,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 16,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Operating Systems",
+        "weight": 16,
+        "keywords": [
+          "operating system",
+          "operating systems",
+          "os concepts",
+          "linux",
+          "multithreading",
+          "process scheduling",
+          "deadlock"
+        ]
+      },
+      {
+        "name": "Computer Networks",
+        "weight": 14,
+        "keywords": [
+          "networking",
+          "networks",
+          "tcp",
+          "http",
+          "ccna"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 14,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      }
+    ],
+    "question_types": [
+      "Quantitative aptitude",
+      "Core CS MCQs",
+      "Simple coding (patterns, primes)",
+      "Deadlocks & scheduling",
+      "Keys & normalization"
+    ],
+    "sample_questions": [
+      "What are the four necessary conditions for deadlock?",
+      "Explain round-robin scheduling with an example.",
+      "Write a query to find employees who earn more than their manager.",
+      "Print all prime numbers up to N efficiently."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "tech-mahindra",
+    "name": "Tech Mahindra",
+    "role": "Associate Software Engineer",
+    "summary": "Tech Mahindra weighs aptitude, verbal ability and an essay heavily, with a psychometric test and light coding. Interviews check fundamentals and attitude.",
+    "rounds": [
+      "Aptitude + Logical + Verbal",
+      "Essay Writing",
+      "Psychometric Test",
+      "Coding (2 easy)",
+      "Technical + HR"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 24,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Logical Reasoning",
+        "weight": 20,
+        "keywords": [
+          "reasoning",
+          "puzzle",
+          "puzzles",
+          "logical reasoning"
+        ]
+      },
+      {
+        "name": "Written Communication",
+        "weight": 18,
+        "keywords": [
+          "writing",
+          "blog",
+          "communication",
+          "content"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 16,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "Communication",
+        "weight": 12,
+        "keywords": [
+          "presentation",
+          "communication",
+          "public speaking",
+          "debate",
+          "lead"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 10,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      }
+    ],
+    "question_types": [
+      "Number series, ratios",
+      "Coding-decoding, syllogisms",
+      "Essay on a social/tech topic",
+      "Psychometric personality items",
+      "String & number coding"
+    ],
+    "sample_questions": [
+      "Find the next term: 3, 8, 15, 24, 35, ?",
+      "Write an essay on 'Digital India' in 200 words.",
+      "Check whether a number is an Armstrong number.",
+      "What is the difference between DELETE, TRUNCATE and DROP?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "ltimindtree",
+    "name": "LTIMindtree",
+    "role": "Graduate Engineer Trainee",
+    "summary": "LTIMindtree combines aptitude and reasoning with a coding section of moderate DSA. Interviews cover OOP, DBMS and your projects.",
+    "rounds": [
+      "Aptitude + Reasoning + Verbal",
+      "Coding (2 problems)",
+      "Technical Interview",
+      "HR"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 20,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Logical Reasoning",
+        "weight": 16,
+        "keywords": [
+          "reasoning",
+          "puzzle",
+          "puzzles",
+          "logical reasoning"
+        ]
+      },
+      {
+        "name": "DSA",
+        "weight": 22,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 14,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 14,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 14,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      }
+    ],
+    "question_types": [
+      "Time-speed-distance, probability",
+      "Data arrangement puzzles",
+      "Arrays, hashing, two pointers",
+      "SQL queries",
+      "Project architecture deep-dive"
+    ],
+    "sample_questions": [
+      "Find the pair in an array whose sum equals K in O(n).",
+      "Two dice are rolled; what is the probability the sum is 8?",
+      "Explain the difference between clustered and non-clustered indexes.",
+      "Walk me through the database design of your project."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "amazon",
+    "name": "Amazon",
+    "role": "SDE-1 / SDE Intern",
+    "summary": "Amazon is DSA-first: an online assessment with 2 medium problems plus a work-style survey, then interviews mixing coding with Leadership Principles stories.",
+    "rounds": [
+      "Online Assessment: 2 coding problems + work simulation",
+      "Technical Interview: DSA",
+      "Technical Interview: DSA + problem solving",
+      "Bar Raiser: coding + Leadership Principles"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 40,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "Problem Solving (Patterns/Strings)",
+        "weight": 14,
+        "keywords": [
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces",
+          "problem solving",
+          "algorithms"
+        ]
+      },
+      {
+        "name": "Leadership Principles",
+        "weight": 16,
+        "keywords": [
+          "leadership",
+          "team lead",
+          "mentor",
+          "ownership",
+          "initiative",
+          "volunteer",
+          "captain"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 10,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "Operating Systems",
+        "weight": 10,
+        "keywords": [
+          "operating system",
+          "operating systems",
+          "os concepts",
+          "linux",
+          "multithreading",
+          "process scheduling",
+          "deadlock"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 10,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      }
+    ],
+    "question_types": [
+      "Trees, graphs, BFS/DFS",
+      "Sliding window & heaps",
+      "Dynamic programming",
+      "STAR stories for Leadership Principles",
+      "Complexity analysis"
+    ],
+    "sample_questions": [
+      "Given a binary tree, return its zigzag level order traversal.",
+      "Find the k most frequent words in a list.",
+      "Tell me about a time you disagreed with a teammate. What did you do?",
+      "Rotting oranges: minimum minutes until all oranges rot."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "freshworks",
+    "name": "Freshworks",
+    "role": "Software Engineer (Fresher)",
+    "summary": "Freshworks favors strong DSA plus practical engineering: machine-coding style design questions, web fundamentals and deep project discussion.",
+    "rounds": [
+      "Online Coding Test",
+      "DSA Interview",
+      "Machine Coding / Low-Level Design",
+      "Hiring Manager + HR"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 28,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "Low-Level Design",
+        "weight": 20,
+        "keywords": [
+          "design",
+          "lld",
+          "system design",
+          "architecture",
+          "mvc"
+        ]
+      },
+      {
+        "name": "Web Fundamentals",
+        "weight": 16,
+        "keywords": [
+          "html",
+          "css",
+          "javascript",
+          "react",
+          "node",
+          "web"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 12,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 12,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 12,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      }
+    ],
+    "question_types": [
+      "Medium DSA (strings, graphs)",
+      "Design a parking lot / rate limiter",
+      "REST, HTTP, browser basics",
+      "Schema design",
+      "Project trade-offs"
+    ],
+    "sample_questions": [
+      "Design classes for a parking lot with multiple floors and vehicle sizes.",
+      "Implement an LRU cache.",
+      "What happens between typing a URL and the page rendering?",
+      "Design the tables for a helpdesk ticketing system."
+    ],
+    "source": "curated"
+  }
+]

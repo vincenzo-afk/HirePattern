@@ -1,0 +1,182 @@
+[
+  {
+    "id": "infosys-01",
+    "question": "What is the output of the following pseudocode?\nInteger a = 5, b = 3, c = 0\nwhile (a > 0)\n    c = c + b\n    a = a - 1\nend while\nprint c",
+    "topic": "Predict-the-output pseudocode",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Easy",
+    "hint": "Count how many times the loop body runs.",
+    "answer": "15. The loop runs 5 times, adding 3 each time: 5 x 3 = 15."
+  },
+  {
+    "id": "infosys-02",
+    "question": "What is the output of the following pseudocode?\nInteger x = 10, y = 4\nx = x + y\ny = x - y\nx = x - y\nprint x, y",
+    "topic": "Predict-the-output pseudocode",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Easy",
+    "hint": "Trace the values of x and y line by line.",
+    "answer": "4 10. x = 14, then y = 14 - 4 = 10, then x = 14 - 10 = 4, so the values are swapped."
+  },
+  {
+    "id": "infosys-03",
+    "question": "What is the output of the following pseudocode?\nInteger fun(Integer n)\n    if (n <= 1)\n        return 1\n    return n + fun(n - 2)\nend function\nprint fun(7)",
+    "topic": "Predict-the-output pseudocode",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Medium",
+    "hint": "Expand the recursive calls until the base case.",
+    "answer": "16. fun(7) = 7 + fun(5) = 7 + 5 + fun(3) = 7 + 5 + 3 + fun(1) = 15 + 1 = 16."
+  },
+  {
+    "id": "infosys-04",
+    "question": "What is the output of the following pseudocode? (& is bitwise AND, ^ is bitwise XOR)\nInteger a = 12, b = 10\nprint (a & b) + (a ^ b)",
+    "topic": "Predict-the-output pseudocode",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Medium",
+    "hint": "Write both numbers in binary.",
+    "answer": "14. 12 = 1100 and 10 = 1010; AND = 1000 = 8 and XOR = 0110 = 6, so 8 + 6 = 14."
+  },
+  {
+    "id": "infosys-05",
+    "question": "Solve the cryptarithm SEND + MORE = MONEY, where each letter is a distinct digit and leading digits are non-zero. What number does MONEY represent?",
+    "topic": "Cryptarithmetic & data sufficiency",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Hard",
+    "hint": "The carry into the fifth column fixes M immediately.",
+    "answer": "10652. M must be 1 (carry), which forces S = 9 and O = 0; solving the remaining columns gives 9567 + 1085 = 10652."
+  },
+  {
+    "id": "infosys-06",
+    "question": "Data sufficiency: x is an integer. Is x even?\nStatement 1: x^2 is even.\nStatement 2: x + 3 is odd.\nWhich statements are sufficient to answer the question?",
+    "topic": "Cryptarithmetic & data sufficiency",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Medium",
+    "hint": "Check each statement on its own before combining.",
+    "answer": "Each statement alone is sufficient. If x^2 is even then x is even, and if x + 3 is odd then x is even."
+  },
+  {
+    "id": "infosys-07",
+    "question": "In a certain code, MANGO is written as NBOHP. How is APPLE written in that code?",
+    "topic": "Logical Reasoning",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Easy",
+    "hint": "Compare each letter with its coded letter.",
+    "answer": "BQQMF. Each letter is shifted one position forward in the alphabet."
+  },
+  {
+    "id": "infosys-08",
+    "question": "Identify and correct the error: \"Neither of the boys have completed their homework.\"",
+    "topic": "Communication",
+    "round": "Online Test: Reasoning, Maths, Verbal, Pseudocode",
+    "difficulty": "Easy",
+    "hint": "'Neither' takes a singular verb.",
+    "answer": "\"Neither of the boys has completed his homework.\" 'Neither' is singular, so the verb and pronoun should be singular."
+  },
+  {
+    "id": "infosys-09",
+    "question": "Given N meetings with start and end times, find the maximum number of meetings that can be held in one room (a meeting can start when the previous one ends). Example: start = [1, 3, 0, 5, 8, 5], end = [2, 4, 6, 7, 9, 9] -> 4.",
+    "topic": "Greedy / DP problems (SP)",
+    "round": "Coding (SP/DSE: 3 problems, medium-hard)",
+    "difficulty": "Medium",
+    "hint": "Consider which meeting to pick first so that the most room is left.",
+    "answer": "Sort meetings by end time and greedily pick each meeting whose start is >= the end of the last picked one. This is optimal because finishing earliest leaves the most time for the rest. O(N log N) time."
+  },
+  {
+    "id": "infosys-10",
+    "question": "Given an integer array (with possibly negative values), find the maximum sum of a contiguous subarray. Example: [-2, 1, -3, 4, -1, 2, 1, -5, 4] -> 6.",
+    "topic": "DSA",
+    "round": "Coding (SP/DSE: 3 problems, medium-hard)",
+    "difficulty": "Medium",
+    "hint": "Decide at each element whether to extend the current subarray or start a new one.",
+    "answer": "Use Kadane's algorithm: current = max(x, current + x) and best = max(best, current) for each element. Initialise both with the first element to handle all-negative arrays. O(N) time, O(1) space."
+  },
+  {
+    "id": "infosys-11",
+    "question": "0/1 Knapsack: given N items with weights w[i] and values v[i], and a bag of capacity W, find the maximum total value without exceeding W. Each item can be taken at most once. Example: w = [1, 3, 4, 5], v = [1, 4, 5, 7], W = 7 -> 9.",
+    "topic": "Greedy / DP problems (SP)",
+    "round": "Coding (SP/DSE: 3 problems, medium-hard)",
+    "difficulty": "Hard",
+    "hint": "Define dp[c] as the best value with capacity c and process items one at a time.",
+    "answer": "Use dp over capacity: for each item, loop c from W down to w[i] and set dp[c] = max(dp[c], dp[c - w[i]] + v[i]). Iterating downward ensures each item is used once. O(N x W) time and O(W) space; the example picks weights 3 and 4 for value 9."
+  },
+  {
+    "id": "infosys-12",
+    "question": "Given a string S, find the minimum number of characters to insert anywhere to make it a palindrome. Example: \"abcd\" -> 3, \"aba\" -> 0.",
+    "topic": "Greedy / DP problems (SP)",
+    "round": "Coding (SP/DSE: 3 problems, medium-hard)",
+    "difficulty": "Hard",
+    "hint": "Relate the answer to the longest palindromic subsequence.",
+    "answer": "Answer = length(S) - LPS(S), where LPS is the longest palindromic subsequence, computed as the LCS of S and its reverse (or a dp over intervals). For \"abcd\" the LPS is 1, so 3 insertions. O(N^2) time and space."
+  },
+  {
+    "id": "infosys-13",
+    "question": "What is the difference between 3NF and BCNF? Give an example where a table is in 3NF but not in BCNF.",
+    "topic": "Normalization & ACID",
+    "round": "Technical + HR Interview",
+    "difficulty": "Medium",
+    "hint": "BCNF requires every determinant to be a candidate key.",
+    "answer": "3NF allows a dependency X -> A if A is a prime attribute, while BCNF requires X to be a super key for every non-trivial dependency. Example: Enroll(student, subject, teacher) with each teacher teaching one subject (teacher -> subject) and key (student, subject); it is in 3NF but not BCNF because teacher is not a super key."
+  },
+  {
+    "id": "infosys-14",
+    "question": "Explain the ACID properties of a transaction with a bank transfer example.",
+    "topic": "Normalization & ACID",
+    "round": "Technical + HR Interview",
+    "difficulty": "Easy",
+    "hint": "Map each letter to what could go wrong in a money transfer.",
+    "answer": "Atomicity: debit and credit both happen or neither does. Consistency: total money stays valid before and after. Isolation: concurrent transfers do not see each other's partial state. Durability: once committed, the transfer survives a crash."
+  },
+  {
+    "id": "infosys-15",
+    "question": "Write an SQL query to find all email addresses that appear more than once in a Users(id, email) table.",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR Interview",
+    "difficulty": "Medium",
+    "hint": "Group by the column you want to check.",
+    "answer": "SELECT email FROM Users GROUP BY email HAVING COUNT(*) > 1; GROUP BY collects identical emails and HAVING filters groups after aggregation."
+  },
+  {
+    "id": "infosys-16",
+    "question": "What is the difference between an abstract class and an interface in Java? When would you use each?",
+    "topic": "OOP",
+    "round": "Technical + HR Interview",
+    "difficulty": "Medium",
+    "hint": "Think about state, constructors and multiple inheritance.",
+    "answer": "An abstract class can have state, constructors and both abstract and concrete methods, and a class can extend only one. An interface defines a contract (with default/static methods since Java 8) and a class can implement many. Use an abstract class for closely related classes sharing code, and an interface for a capability shared across unrelated classes."
+  },
+  {
+    "id": "infosys-17",
+    "question": "What is a constructor? Can a constructor be private, and why would you make it so?",
+    "topic": "OOP",
+    "round": "Technical + HR Interview",
+    "difficulty": "Medium",
+    "hint": "Think about controlling object creation.",
+    "answer": "A constructor initialises a new object and has no return type. Yes, it can be private, which prevents creating objects from outside the class; this is used in the Singleton pattern and in utility or factory classes that create instances through static methods."
+  },
+  {
+    "id": "infosys-18",
+    "question": "Introduce yourself in about one minute.",
+    "topic": "Self-introduction and project walk-through",
+    "round": "Technical + HR Interview",
+    "difficulty": "Easy",
+    "hint": "Cover education, key skills, one achievement and your goal, in that order.",
+    "answer": "A strong answer is about 60 seconds: name and degree, two or three relevant skills backed by a project or internship, one concrete achievement, and why the role fits your goals. It avoids repeating the resume line by line and speaks clearly at a steady pace."
+  },
+  {
+    "id": "infosys-19",
+    "question": "What are your strengths and weaknesses?",
+    "topic": "HR",
+    "round": "Technical + HR Interview",
+    "difficulty": "Easy",
+    "hint": "Back each strength with evidence and show action on the weakness.",
+    "answer": "A strong answer names one or two job-relevant strengths with a short example each, and a genuine but non-critical weakness. It explains the concrete steps you are taking to improve it, showing self-awareness."
+  },
+  {
+    "id": "infosys-20",
+    "question": "Infosys training takes place at its Mysuru campus and involves regular assessments you must clear. How will you prepare for it, and how do you handle learning under pressure?",
+    "topic": "HR",
+    "round": "Technical + HR Interview",
+    "difficulty": "Medium",
+    "hint": "Show a plan and evidence from past experience.",
+    "answer": "A strong answer shows willingness to relocate for training, a concrete preparation plan (revising programming and fundamentals), and an example of learning something quickly under a deadline. It conveys discipline and a positive attitude to evaluation."
+  }
+]

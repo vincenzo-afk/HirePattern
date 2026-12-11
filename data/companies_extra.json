@@ -1,0 +1,764 @@
+[
+  {
+    "slug": "google",
+    "name": "Google",
+    "role": "SWE / STEP intern",
+    "summary": "Google interviews are dominated by data structures and algorithms problems solved live in a shared doc. Interviewers look for clear reasoning, complexity analysis and clean code more than trivia.",
+    "rounds": [
+      "Online coding assessment (2 problems)",
+      "Technical interviews (2-4 rounds of DSA)",
+      "Googleyness & leadership discussion",
+      "Hiring committee review"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 45,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "Problem Solving (Patterns/Strings)",
+        "weight": 20,
+        "keywords": [
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces",
+          "problem solving",
+          "algorithms"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 10,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      },
+      {
+        "name": "System Design Basics",
+        "weight": 8,
+        "keywords": [
+          "scalability",
+          "load balancing",
+          "caching",
+          "microservices",
+          "distributed systems"
+        ]
+      },
+      {
+        "name": "Communication",
+        "weight": 10,
+        "keywords": [
+          "presentation",
+          "communication",
+          "public speaking",
+          "debate",
+          "lead"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 7,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      }
+    ],
+    "question_types": [
+      "Graphs and BFS/DFS",
+      "Dynamic programming",
+      "Arrays, hashing and two pointers",
+      "Trees and recursion",
+      "Time/space complexity analysis",
+      "Behavioural (Googleyness)"
+    ],
+    "sample_questions": [
+      "Find the number of islands in a 2D grid.",
+      "Given a stream of integers, return the median at any point.",
+      "Find the longest substring without repeating characters.",
+      "Tell me about a time you disagreed with a teammate and how you resolved it."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "microsoft",
+    "name": "Microsoft",
+    "role": "SWE / Explore intern",
+    "summary": "Microsoft runs an online coding test followed by several technical interviews focused on DSA and clean, working code. Later rounds often add OOP or design discussion and questions about your projects.",
+    "rounds": [
+      "Online coding assessment",
+      "Technical interview: DSA",
+      "Technical interview: DSA + OOP/design",
+      "AA (As Appropriate) / hiring manager round"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 40,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "Problem Solving (Patterns/Strings)",
+        "weight": 15,
+        "keywords": [
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces",
+          "problem solving",
+          "algorithms"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 12,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "Low-Level Design",
+        "weight": 10,
+        "keywords": [
+          "design",
+          "lld",
+          "system design",
+          "architecture",
+          "mvc"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 13,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      },
+      {
+        "name": "Operating Systems",
+        "weight": 10,
+        "keywords": [
+          "operating system",
+          "operating systems",
+          "os concepts",
+          "linux",
+          "multithreading",
+          "process scheduling",
+          "deadlock"
+        ]
+      }
+    ],
+    "question_types": [
+      "Linked lists and trees",
+      "Strings and arrays",
+      "Design a class / small system",
+      "OS basics (processes, memory)",
+      "Project walkthrough"
+    ],
+    "sample_questions": [
+      "Reverse a linked list in groups of k.",
+      "Find the lowest common ancestor of two nodes in a binary tree.",
+      "Design the classes for a parking lot.",
+      "What happens when you type a URL into the browser?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "flipkart",
+    "name": "Flipkart",
+    "role": "SDE-1",
+    "summary": "Flipkart's process leans heavily on DSA, with a dedicated machine-coding round where you build a working, extensible solution in about 90 minutes. A hiring-manager round covers projects and design choices.",
+    "rounds": [
+      "Online coding test (3 problems)",
+      "Machine coding round",
+      "Problem solving / DSA interview",
+      "Hiring manager round"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 40,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "Low-Level Design",
+        "weight": 20,
+        "keywords": [
+          "design",
+          "lld",
+          "system design",
+          "architecture",
+          "mvc"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 12,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "Problem Solving (Patterns/Strings)",
+        "weight": 10,
+        "keywords": [
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces",
+          "problem solving",
+          "algorithms"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 10,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 8,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      }
+    ],
+    "question_types": [
+      "Machine coding (working modular code)",
+      "Graphs, DP and heaps",
+      "Design patterns and extensibility",
+      "Project trade-offs",
+      "SQL basics"
+    ],
+    "sample_questions": [
+      "Build a working snake-and-ladder game with extensible rules in 90 minutes.",
+      "Find the minimum cost path in a grid using DP.",
+      "Design an in-memory key-value store with TTL support.",
+      "Merge k sorted lists."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "goldman-sachs",
+    "name": "Goldman Sachs",
+    "role": "Engineering Analyst",
+    "summary": "Goldman Sachs combines a coding test with quantitative and probability-style questions. Interviews cover DSA, CS fundamentals and sometimes math puzzles.",
+    "rounds": [
+      "Online assessment: coding + quant/math",
+      "Technical interview: DSA",
+      "Technical interview: CS fundamentals + puzzles",
+      "Hiring manager / HR round"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 35,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "Probability & Puzzles",
+        "weight": 20,
+        "keywords": [
+          "probability",
+          "statistics",
+          "combinatorics",
+          "mathematics",
+          "brain teasers",
+          "quantitative finance"
+        ]
+      },
+      {
+        "name": "Aptitude",
+        "weight": 10,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 10,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 10,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Operating Systems",
+        "weight": 15,
+        "keywords": [
+          "operating system",
+          "operating systems",
+          "os concepts",
+          "linux",
+          "multithreading",
+          "process scheduling",
+          "deadlock"
+        ]
+      }
+    ],
+    "question_types": [
+      "Arrays, strings and DP",
+      "Probability and expected value",
+      "Brain teasers",
+      "OOP and Java/C++ concepts",
+      "SQL and OS fundamentals"
+    ],
+    "sample_questions": [
+      "What is the expected number of coin tosses to get two heads in a row?",
+      "Find the trapped rain water between bars.",
+      "Explain the difference between a process and a thread.",
+      "You have 25 horses and a 5-lane track; find the top 3 in the fewest races."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "deloitte",
+    "name": "Deloitte",
+    "role": "Analyst / NLA",
+    "summary": "Deloitte's campus process screens on aptitude, reasoning and English before a light technical check. Interviews weigh communication, your projects and basic CS concepts.",
+    "rounds": [
+      "Online test: aptitude, reasoning, verbal",
+      "Online test: basic coding / technical MCQs",
+      "Group discussion or JAM (varies)",
+      "Technical + HR interview"
+    ],
+    "skills": [
+      {
+        "name": "Aptitude",
+        "weight": 25,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Logical Reasoning",
+        "weight": 15,
+        "keywords": [
+          "reasoning",
+          "puzzle",
+          "puzzles",
+          "logical reasoning"
+        ]
+      },
+      {
+        "name": "Communication",
+        "weight": 20,
+        "keywords": [
+          "presentation",
+          "communication",
+          "public speaking",
+          "debate",
+          "lead"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 12,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 13,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 15,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      }
+    ],
+    "question_types": [
+      "Quantitative aptitude",
+      "Verbal ability and reading comprehension",
+      "Group discussion topics",
+      "Basic programming MCQs",
+      "Project and HR questions"
+    ],
+    "sample_questions": [
+      "Walk me through your final-year project and your role in it.",
+      "Write a program to check whether a string is a palindrome.",
+      "What is normalization? Explain 1NF, 2NF and 3NF.",
+      "Why do you want to join Deloitte, and are you open to relocation?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "ibm",
+    "name": "IBM",
+    "role": "Associate System Engineer",
+    "summary": "IBM's assessment includes gamified cognitive tests, an English language test and a coding section. The interview covers basic programming, CS fundamentals and your projects.",
+    "rounds": [
+      "Cognitive ability games",
+      "English language test",
+      "Coding assessment (1-2 problems)",
+      "Technical + HR interview"
+    ],
+    "skills": [
+      {
+        "name": "Logical Reasoning",
+        "weight": 22,
+        "keywords": [
+          "reasoning",
+          "puzzle",
+          "puzzles",
+          "logical reasoning"
+        ]
+      },
+      {
+        "name": "Aptitude",
+        "weight": 18,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Communication",
+        "weight": 15,
+        "keywords": [
+          "presentation",
+          "communication",
+          "public speaking",
+          "debate",
+          "lead"
+        ]
+      },
+      {
+        "name": "Basic Coding",
+        "weight": 20,
+        "keywords": [
+          "c++",
+          "java",
+          "python",
+          "lang:c",
+          "programming"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 10,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Cloud Fundamentals",
+        "weight": 15,
+        "keywords": [
+          "aws",
+          "azure",
+          "gcp",
+          "cloud",
+          "docker",
+          "kubernetes"
+        ]
+      }
+    ],
+    "question_types": [
+      "Gamified cognitive puzzles",
+      "Numerical series and reasoning",
+      "English grammar and comprehension",
+      "Array and string coding",
+      "Cloud and DBMS basics"
+    ],
+    "sample_questions": [
+      "Write a program to find the frequency of each character in a string.",
+      "What is cloud computing? Explain IaaS, PaaS and SaaS.",
+      "Explain primary key vs foreign key.",
+      "Describe a challenge you faced in a team project."
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "oracle",
+    "name": "Oracle",
+    "role": "Associate Software Engineer / Server Technology",
+    "summary": "Oracle tests DSA alongside strong CS fundamentals, with particular depth in DBMS and SQL. Interviews also probe OS concepts and project work.",
+    "rounds": [
+      "Online assessment: aptitude + CS MCQs + coding",
+      "Technical interview: DSA",
+      "Technical interview: DBMS, OS, OOP",
+      "HR / managerial round"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 30,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 22,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Operating Systems",
+        "weight": 15,
+        "keywords": [
+          "operating system",
+          "operating systems",
+          "os concepts",
+          "linux",
+          "multithreading",
+          "process scheduling",
+          "deadlock"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 13,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "Aptitude",
+        "weight": 8,
+        "keywords": [
+          "aptitude",
+          "quantitative",
+          "quant"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 12,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      }
+    ],
+    "question_types": [
+      "Arrays, trees and linked lists",
+      "SQL queries and indexing",
+      "Transactions and ACID",
+      "OS: scheduling, memory, deadlock",
+      "OOP concepts"
+    ],
+    "sample_questions": [
+      "Write a SQL query to find employees earning more than their managers.",
+      "Explain ACID properties with an example.",
+      "Detect a cycle in a linked list.",
+      "What is a deadlock and how can it be prevented?"
+    ],
+    "source": "curated"
+  },
+  {
+    "slug": "walmart",
+    "name": "Walmart Global Tech",
+    "role": "SDE-2/Intern",
+    "summary": "Walmart Global Tech focuses on DSA in the coding test and interviews, with CS fundamentals and some design discussion. Project depth and practical engineering choices also come up.",
+    "rounds": [
+      "Online coding assessment",
+      "Technical interview: DSA",
+      "Technical interview: CS fundamentals + design",
+      "Hiring manager round"
+    ],
+    "skills": [
+      {
+        "name": "DSA",
+        "weight": 38,
+        "keywords": [
+          "data structures",
+          "algorithms",
+          "dsa",
+          "leetcode",
+          "codechef",
+          "codeforces"
+        ]
+      },
+      {
+        "name": "System Design Basics",
+        "weight": 12,
+        "keywords": [
+          "scalability",
+          "load balancing",
+          "caching",
+          "microservices",
+          "distributed systems"
+        ]
+      },
+      {
+        "name": "OOP",
+        "weight": 12,
+        "keywords": [
+          "oop",
+          "oops",
+          "object oriented",
+          "object-oriented",
+          "inheritance",
+          "polymorphism"
+        ]
+      },
+      {
+        "name": "DBMS & SQL",
+        "weight": 12,
+        "keywords": [
+          "sql",
+          "dbms",
+          "mysql",
+          "postgres",
+          "database"
+        ]
+      },
+      {
+        "name": "Operating Systems",
+        "weight": 10,
+        "keywords": [
+          "operating system",
+          "operating systems",
+          "os concepts",
+          "linux",
+          "multithreading",
+          "process scheduling",
+          "deadlock"
+        ]
+      },
+      {
+        "name": "Project Depth",
+        "weight": 16,
+        "keywords": [
+          "project",
+          "internship",
+          "deployed",
+          "github"
+        ]
+      }
+    ],
+    "question_types": [
+      "Arrays, graphs and DP",
+      "Basic system design",
+      "OOP and design patterns",
+      "SQL and DBMS",
+      "Project discussion"
+    ],
+    "sample_questions": [
+      "Find the k most frequent elements in an array.",
+      "Design a URL shortener at a high level.",
+      "Explain indexing in databases and when it helps.",
+      "Find the shortest path in an unweighted graph."
+    ],
+    "source": "curated"
+  }
+]

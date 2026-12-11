@@ -1,0 +1,182 @@
+[
+  {
+    "id": "wipro-01",
+    "question": "A and B together can complete a work in 10 days. A alone can complete it in 15 days. In how many days can B alone complete it?",
+    "topic": "Time & work, profit & loss",
+    "round": "Aptitude + Verbal",
+    "difficulty": "Easy",
+    "hint": "Subtract A's daily work from the combined daily work.",
+    "answer": "30 days. B's rate = 1/10 - 1/15 = 1/30 per day."
+  },
+  {
+    "id": "wipro-02",
+    "question": "Pipe A fills a tank in 20 minutes and pipe B in 30 minutes, while pipe C empties the full tank in 60 minutes. If all three are opened together on an empty tank, how long will it take to fill it?",
+    "topic": "Time & work, profit & loss",
+    "round": "Aptitude + Verbal",
+    "difficulty": "Medium",
+    "hint": "Add the filling rates and subtract the emptying rate.",
+    "answer": "15 minutes. Net rate = 1/20 + 1/30 - 1/60 = (3 + 2 - 1)/60 = 1/15 per minute."
+  },
+  {
+    "id": "wipro-03",
+    "question": "A man sells an article for Rs 450 at a loss of 10%. At what price should he sell it to gain 20%?",
+    "topic": "Time & work, profit & loss",
+    "round": "Aptitude + Verbal",
+    "difficulty": "Easy",
+    "hint": "Find the cost price first.",
+    "answer": "Rs 600. Cost price = 450 / 0.9 = 500, and 500 x 1.2 = 600."
+  },
+  {
+    "id": "wipro-04",
+    "question": "A shopkeeper marks goods 40% above cost price and then gives a 25% discount on the marked price. What is his profit or loss percentage?",
+    "topic": "Time & work, profit & loss",
+    "round": "Aptitude + Verbal",
+    "difficulty": "Medium",
+    "hint": "Take the cost price as 100.",
+    "answer": "5% profit. Marked price = 140, selling price = 140 x 0.75 = 105, so profit is 5%."
+  },
+  {
+    "id": "wipro-05",
+    "question": "The simple interest on a sum for 3 years at 8% per annum is Rs 1,200. Find the principal.",
+    "topic": "Aptitude",
+    "round": "Aptitude + Verbal",
+    "difficulty": "Easy",
+    "hint": "Use SI = P x R x T / 100.",
+    "answer": "Rs 5,000. P = 1200 x 100 / (8 x 3) = 5000."
+  },
+  {
+    "id": "wipro-06",
+    "question": "A train 150 m long crosses a 250 m long platform in 20 seconds. What is the speed of the train in km/h?",
+    "topic": "Aptitude",
+    "round": "Aptitude + Verbal",
+    "difficulty": "Easy",
+    "hint": "The distance covered is the train length plus the platform length.",
+    "answer": "72 km/h. Speed = (150 + 250) / 20 = 20 m/s = 20 x 18/5 = 72 km/h."
+  },
+  {
+    "id": "wipro-07",
+    "question": "Spot the error: \"He is one of the best player in the team.\"",
+    "topic": "Aptitude",
+    "round": "Aptitude + Verbal",
+    "difficulty": "Easy",
+    "hint": "'One of the' is followed by a plural noun.",
+    "answer": "\"He is one of the best players in the team.\" 'One of the' takes a plural noun."
+  },
+  {
+    "id": "wipro-08",
+    "question": "Write an essay of about 200 to 250 words on: \"Will artificial intelligence create more jobs than it replaces?\"",
+    "topic": "Essay on a current topic",
+    "round": "Written Communication (essay)",
+    "difficulty": "Hard",
+    "hint": "Plan an introduction, two or three body points and a conclusion before writing.",
+    "answer": "A strong essay has a clear thesis, balanced points (automation of routine tasks versus new roles in AI development, maintenance and oversight), a real example, and a conclusion on reskilling. It uses short paragraphs, correct grammar, and stays within the word limit."
+  },
+  {
+    "id": "wipro-09",
+    "question": "Write an essay of about 200 to 250 words on: \"Digital India: opportunities and challenges.\"",
+    "topic": "Written Communication",
+    "round": "Written Communication (essay)",
+    "difficulty": "Medium",
+    "hint": "Balance benefits against obstacles and end with a suggestion.",
+    "answer": "A strong essay introduces the initiative, covers opportunities (digital payments, e-governance, rural access to services) and challenges (connectivity gaps, digital literacy, cyber security), and ends with a constructive conclusion. It is well organised, grammatically correct and within the word count."
+  },
+  {
+    "id": "wipro-10",
+    "question": "Reverse a given string without using any built-in reverse function. Example: \"wipro\" -> \"orpiw\".",
+    "topic": "String reversal / prime checks",
+    "round": "Coding (2 easy problems)",
+    "difficulty": "Easy",
+    "hint": "Swap characters from both ends moving inward.",
+    "answer": "Use two pointers at the start and end, swap characters and move them toward each other until they meet. O(N) time and O(1) extra space (or build a new string by reading backwards)."
+  },
+  {
+    "id": "wipro-11",
+    "question": "Given an integer N, print whether it is prime. Your solution should handle N up to 10^9 efficiently.",
+    "topic": "String reversal / prime checks",
+    "round": "Coding (2 easy problems)",
+    "difficulty": "Medium",
+    "hint": "You only need to test divisors up to the square root.",
+    "answer": "Return false for N < 2, true for 2 and 3, false if divisible by 2 or 3, then test i and i + 2 for i = 5, 11, 17 ... while i x i <= N. O(sqrt N) time."
+  },
+  {
+    "id": "wipro-12",
+    "question": "Given a string, find the longest palindromic substring. Example: \"babad\" -> \"bab\" (\"aba\" is also valid).",
+    "topic": "Basic Coding",
+    "round": "Coding (2 easy problems)",
+    "difficulty": "Hard",
+    "hint": "Every palindrome has a centre; try expanding from each one.",
+    "answer": "Expand around each of the 2N - 1 centres (single characters and gaps), extending while characters on both sides match, and track the longest. O(N^2) time and O(1) space; Manacher's algorithm achieves O(N)."
+  },
+  {
+    "id": "wipro-13",
+    "question": "Name the seven layers of the OSI model and give the main function of each.",
+    "topic": "Computer Networks",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Remember the order from physical up to application.",
+    "answer": "Physical (transmits bits), Data Link (framing, MAC addressing, error detection), Network (logical addressing and routing, IP), Transport (end-to-end delivery, TCP/UDP), Session (manages sessions), Presentation (encoding, encryption, compression), Application (user-facing protocols like HTTP and SMTP)."
+  },
+  {
+    "id": "wipro-14",
+    "question": "What are the differences between TCP and UDP? Give one use case for each.",
+    "topic": "Computer Networks",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Think about reliability versus speed.",
+    "answer": "TCP is connection-oriented, reliable and ordered, with flow and congestion control, used for web pages and file transfer. UDP is connectionless with no delivery guarantee but lower overhead, used for video streaming, gaming and DNS queries."
+  },
+  {
+    "id": "wipro-15",
+    "question": "How many usable host addresses are there in a /26 subnet? What are the network and broadcast addresses for 192.168.1.70/26?",
+    "topic": "Computer Networks",
+    "round": "Technical + HR",
+    "difficulty": "Hard",
+    "hint": "A /26 leaves 6 host bits.",
+    "answer": "62 usable hosts (2^6 - 2). The block size is 64, so 192.168.1.70 lies in 192.168.1.64 to 192.168.1.127: network address 192.168.1.64 and broadcast address 192.168.1.127."
+  },
+  {
+    "id": "wipro-16",
+    "question": "What is the difference between a primary key, a foreign key and a unique key?",
+    "topic": "Primary vs foreign keys",
+    "round": "Technical + HR",
+    "difficulty": "Easy",
+    "hint": "Think about nulls, uniqueness and relationships between tables.",
+    "answer": "A primary key uniquely identifies each row and cannot be NULL; a table has only one. A unique key also enforces uniqueness but allows a NULL (depending on the database) and a table can have several. A foreign key references the primary key of another table to enforce referential integrity."
+  },
+  {
+    "id": "wipro-17",
+    "question": "Write an SQL query to show, for each department, the name of the employee with the highest salary. Tables: Employee(id, name, salary, dept_id) and Department(id, dept_name).",
+    "topic": "DBMS & SQL",
+    "round": "Technical + HR",
+    "difficulty": "Hard",
+    "hint": "Find each department's maximum salary, then join back.",
+    "answer": "SELECT d.dept_name, e.name, e.salary FROM Employee e JOIN Department d ON e.dept_id = d.id WHERE e.salary = (SELECT MAX(salary) FROM Employee WHERE dept_id = e.dept_id); this returns ties too. A window-function version uses RANK() OVER (PARTITION BY dept_id ORDER BY salary DESC) = 1."
+  },
+  {
+    "id": "wipro-18",
+    "question": "What are the types of inheritance, and why does Java not support multiple inheritance with classes?",
+    "topic": "OOP",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Think about the diamond problem.",
+    "answer": "Types are single, multilevel, hierarchical, multiple and hybrid. Java avoids multiple inheritance of classes to prevent the diamond problem, where two parents define the same method and the child's behaviour would be ambiguous; it allows multiple interfaces instead."
+  },
+  {
+    "id": "wipro-19",
+    "question": "Wipro may require a service agreement and work in any shift or location. Are you comfortable with that?",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Easy",
+    "hint": "Be honest and show commitment.",
+    "answer": "A strong answer confirms willingness, shows you understand why companies invest in training, and frames flexibility as a learning opportunity. It is honest about any genuine constraints."
+  },
+  {
+    "id": "wipro-20",
+    "question": "Tell me about a failure and what you learned from it.",
+    "topic": "HR",
+    "round": "Technical + HR",
+    "difficulty": "Medium",
+    "hint": "Pick a real failure, own it, and focus on the lesson.",
+    "answer": "A strong answer describes a real setback briefly, takes ownership without blaming others, explains what you changed afterward, and gives evidence that the change worked later."
+  }
+]
